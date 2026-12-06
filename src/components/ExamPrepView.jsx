@@ -490,7 +490,7 @@ function Hsk3List({ lessons }) {
     <section className="mt-8">
       <button onClick={() => setOpen(o => !o)} className="w-full flex items-center justify-between bg-surface-alt border border-border rounded-xl px-4 py-3 text-left hover:border-accent/40">
         <span>
-          <span className="block font-semibold text-sm hanzi-display">HSK 3 — {words.length} mots · liste du cours</span>
+          <span className="block font-semibold text-sm hanzi-display">HSK 3 — 600 mots · liste du cours</span>
           <span className="block text-xs text-muted">{seen} déjà vus dans les leçons · <span className="italic opacity-70">{seen} already met in the lessons · official HSK 3 list from class</span></span>
         </span>
         <span className="text-accent text-sm">{open ? 'Fermer' : 'Ouvrir'}</span>
