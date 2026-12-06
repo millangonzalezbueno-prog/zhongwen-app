@@ -170,12 +170,13 @@ function HomeView({ data, onSelectMode, onOpenLesson }) {
         <h2 className="text-2xl font-semibold mb-1">Évaluations</h2>
         <p className="text-muted mb-5">Révisions et entraînement pour les devoirs et les examens.</p>
         <div className="grid gap-3">
-          <EvalCard glyph="复" kicker={`Semaines 1 à ${Math.max(...data.lessons.map(l => l.week))} · L01 à L${String(data.lessons.length).padStart(2, '0')}`} title="Révisions & entraînement"
-            text={`Sujet blanc au format du partiel, ${data.lessons.length} leçons, ${HANZI.length} caractères à écrire, mes erreurs`}
+          <EvalCard glyph="期" kicker={`期末考试 · Semaines 1 à ${Math.max(...data.lessons.map(l => l.week))} · L01 à L${String(data.lessons.length).padStart(2, '0')}`} title="Examen final & révisions"
+            text={`Sujet blanc au format de l'examen final (5 sections, 20 points), entraînement par section, ${HANZI.length} caractères à écrire, mes erreurs`}
             onClick={() => onSelectMode('exam1')} highlight />
         </div>
         <p className="text-sm text-muted mt-3">
-          À venir : exposés oraux en groupe (fin novembre – début décembre) · devoir 3 (leçons 13 à 24) · test de fin de semestre.
+          À venir : test de fin de semestre (30 % de la note) — 完成句子 · 选词填空 · 阅读 · 连词 · 用汉字填空.
+          <span className="block italic opacity-70">Coming up: end-of-term test (30% of the grade).</span>
         </p>
       </section>
 

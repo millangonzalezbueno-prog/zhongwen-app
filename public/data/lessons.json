@@ -1399,7 +1399,7 @@
     "title_en": "What Does She Look Like?",
     "theme": "描写 — 正在/着/了/过, 得, 长得, AABB / Description & aspects",
     "date": "2026-10-13",
-    "hanzi": ["元", "远", "化", "花", "合", "作", "电", "影", "觉", "得", "现", "在", "里"],
+    "hanzi": ["元", "远", "化", "花", "合", "作", "电", "影", "觉", "得", "现", "在", "里", "和"],
     "reading": {
       "title": "她长得怎么样？",
       "paragraphs": [
@@ -2187,6 +2187,562 @@
         "explanation_en": "The text combines duration and 才: 马京在饭店等了三刻钟左右他的女朋友才到 — she only arrived after about 45 minutes (that's long). And 一…就: 她一看见马京就说 'sorry'.",
         "examples": [
           { "zh": "马京在饭店等了三刻钟左右，他的女朋友才到。", "pinyin": "Mǎ Jīng zài fàndiàn děng le sān kè zhōng zuǒyòu, tā de nǚpéngyou cái dào.", "fr": "Ma Jing attendit environ trois quarts d'heure au restaurant avant que sa copine n'arrive.", "en": "Ma Jing waited about 45 minutes at the restaurant before his girlfriend arrived." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "L12",
+    "week": 12,
+    "title": "的、地、得",
+    "title_fr": "Les trois « de »",
+    "title_en": "The three \"de\"",
+    "theme": "的 / 地 / 得, 就, 怎么样 — 汉字 et voyage (HSK3)",
+    "date": "2026-11-24",
+    "reading": {
+      "title": "汉字的句子",
+      "paragraphs": [
+        "甲：你为什么还没走？乙：因为这里的风景太美了，我想在这里休息，今天不想去学校了。",
+        "我很想去看这个美国新电影，所以我今天不去学校。我吃了饭就去看电影。",
+        "一个法国女青年请我今天下午去她那里，可是我今天有很多事情，也许不能去。",
+        "我星期一到星期五每天四点三刻到家。我看五个小时的电视。我只睡六个小时觉。",
+        "我和小张在树下边说话。他问我身体怎么样，我说和以前一样。",
+        "你说这辆黑车有点儿贵，可是那辆白车更贵。这件毛衣比较好看，我们买这件吧，我今天晚上穿。",
+        "我病了，姐姐每天来帮助我做饭，洗衣服。",
+        "你能不能跟张老师说，我明天不能来？我不知道他会不会说中国话。",
+        "他回家的时候，看见女儿正在认真地做作业。虽然她复习得很认真，但是前天的考试考得还是不太好。"
+      ],
+      "paragraphs_en": [
+        "A: Why haven't you left yet? B: Because the scenery here is so beautiful — I want to rest here; I don't feel like going to school today.",
+        "I really want to see this new American film, so I'm not going to school today. As soon as I've eaten, I'll go and see it.",
+        "A young Frenchwoman invited me to her place this afternoon, but I have a lot to do today; I may not be able to go.",
+        "From Monday to Friday I get home at a quarter to five every day. I watch five hours of TV. I only sleep six hours.",
+        "Xiao Zhang and I were chatting under the tree. He asked me how my health was; I said the same as before.",
+        "You say this black car is a bit expensive, but that white one is even more expensive. This sweater is rather nice — let's buy it; I'll wear it tonight.",
+        "I was ill; my older sister came every day to help me cook and wash my clothes.",
+        "Could you tell Professor Zhang that I can't come tomorrow? I don't know whether he speaks Chinese.",
+        "When he got home, he saw his daughter doing her homework carefully. Although she revised very seriously, the exam the day before yesterday still didn't go very well."
+      ]
+    },
+    "vocab": [
+      { "word": "生病", "pinyin": "shēngbìng", "gloss_fr": "tomber malade", "gloss_en": "to fall ill", "category": "révision", "example": "昨天我生病了，没去上课。", "hsk": 2, "core": true },
+      { "word": "发烧", "pinyin": "fāshāo", "gloss_fr": "avoir de la fièvre", "gloss_en": "to have a fever", "category": "révision", "example": "他发烧三十九度。", "hsk": 3, "core": true },
+      { "word": "感冒", "pinyin": "gǎnmào", "gloss_fr": "rhume ; s'enrhumer", "gloss_en": "a cold; to catch a cold", "category": "révision", "example": "我感冒了，有点儿头疼。", "hsk": 3, "core": true },
+      { "word": "药", "pinyin": "yào", "gloss_fr": "médicament", "gloss_en": "medicine", "category": "révision", "example": "这种药一天吃三次。", "hsk": 2, "core": true },
+      { "word": "疼", "pinyin": "téng", "gloss_fr": "avoir mal", "gloss_en": "to hurt", "category": "révision", "example": "我肚子疼，不想吃饭。", "hsk": 3, "core": true },
+      { "word": "照顾", "pinyin": "zhàogù", "gloss_fr": "s'occuper de", "gloss_en": "to look after", "category": "révision", "example": "我儿子生病了，我要在家照顾他。", "hsk": 3, "core": true },
+      { "word": "聪明", "pinyin": "cōngming", "gloss_fr": "intelligent", "gloss_en": "clever", "category": "révision", "example": "这个孩子又聪明又可爱。", "hsk": 3, "core": true },
+      { "word": "可爱", "pinyin": "kě'ài", "gloss_fr": "mignon, adorable", "gloss_en": "cute, lovely", "category": "révision", "example": "熊猫非常可爱。", "hsk": 3, "core": true },
+      { "word": "方便", "pinyin": "fāngbiàn", "gloss_fr": "pratique", "gloss_en": "convenient", "category": "révision", "example": "学校离地铁站很近，坐地铁很方便。", "hsk": 3, "core": true },
+      { "word": "新鲜", "pinyin": "xīnxiān", "gloss_fr": "frais", "gloss_en": "fresh", "category": "révision", "example": "这家超市的水果很新鲜。", "hsk": 3, "core": true },
+      { "word": "舒服", "pinyin": "shūfu", "gloss_fr": "confortable ; se sentir bien", "gloss_en": "comfortable; to feel well", "category": "révision", "example": "我今天有点儿不舒服。", "hsk": 3, "core": true },
+      { "word": "决定", "pinyin": "juédìng", "gloss_fr": "décider ; décision", "gloss_en": "to decide; decision", "category": "révision", "example": "我决定明年去中国学习。", "hsk": 3, "core": true },
+      { "word": "告诉", "pinyin": "gàosu", "gloss_fr": "dire, informer", "gloss_en": "to tell, to let know", "category": "révision", "example": "请你告诉我他的电话号码。", "hsk": 2, "core": true },
+      { "word": "一样", "pinyin": "yíyàng", "gloss_fr": "pareil, identique", "gloss_en": "the same", "category": "révision", "example": "我跟我姐姐一样高。", "hsk": 3, "core": true },
+      { "word": "邮件", "pinyin": "yóujiàn", "gloss_fr": "courrier ; e-mail (电子邮件)", "gloss_en": "mail; email (电子邮件)", "category": "révision", "example": "我每天都给他发电子邮件。", "hsk": 3, "core": true },
+      { "word": "熊猫", "pinyin": "xióngmāo", "gloss_fr": "panda", "gloss_en": "panda", "category": "révision", "example": "四川有大熊猫。", "hsk": 3, "core": true },
+      { "word": "机会", "pinyin": "jīhuì", "gloss_fr": "occasion, chance", "gloss_en": "opportunity, chance", "category": "révision", "example": "谢谢你给我这个机会。", "hsk": 3, "core": true },
+      { "word": "新闻", "pinyin": "xīnwén", "gloss_fr": "informations, actualités", "gloss_en": "news", "category": "révision", "example": "我每天晚上看电视新闻。", "hsk": 3, "core": true },
+      { "word": "首都", "pinyin": "shǒudū", "gloss_fr": "capitale", "gloss_en": "capital city", "category": "texte", "example": "北京是中国的首都。" },
+      { "word": "舌头", "pinyin": "shétou", "gloss_fr": "langue (organe)", "gloss_en": "tongue", "category": "texte", "example": "我想吃牛舌头，你们有吗？" },
+      { "word": "中国话", "pinyin": "Zhōngguóhuà", "gloss_fr": "la langue chinoise (parlée)", "gloss_en": "Chinese (spoken)", "category": "texte", "example": "我不知道他会不会说中国话。" },
+      { "word": "青年", "pinyin": "qīngnián", "gloss_fr": "jeune (personne), jeunesse", "gloss_en": "young person, youth", "category": "texte", "example": "一个法国女青年请我去她那里。" },
+      { "word": "事情", "pinyin": "shìqing", "gloss_fr": "affaire, chose à faire", "gloss_en": "matter, thing to do", "category": "texte", "example": "我今天有很多事情。", "hsk": 3 },
+      { "word": "也许", "pinyin": "yěxǔ", "gloss_fr": "peut-être", "gloss_en": "perhaps", "category": "texte", "example": "我今天有很多事情，也许不能去。" },
+      { "word": "风景", "pinyin": "fēngjǐng", "gloss_fr": "paysage", "gloss_en": "scenery", "category": "texte", "example": "这里的风景太美了。" },
+      { "word": "比较", "pinyin": "bǐjiào", "gloss_fr": "assez, relativement ; comparer", "gloss_en": "rather, fairly; to compare", "category": "texte", "example": "这件毛衣比较好看。", "hsk": 3 },
+      { "word": "帮助", "pinyin": "bāngzhù", "gloss_fr": "aider ; aide", "gloss_en": "to help; help", "category": "texte", "example": "姐姐每天来帮助我做饭。", "hsk": 3 },
+      { "word": "树", "pinyin": "shù", "gloss_fr": "arbre", "gloss_en": "tree", "category": "texte", "example": "我和小张在树下边说话。", "hsk": 3 },
+      { "word": "认真", "pinyin": "rènzhēn", "gloss_fr": "sérieux, consciencieux", "gloss_en": "serious, conscientious", "category": "texte", "example": "你们学习得很认真。", "hsk": 3 },
+      { "word": "一动不动", "pinyin": "yí dòng bú dòng", "gloss_fr": "sans bouger", "gloss_en": "motionless", "category": "的地得", "example": "我一动不动地坐着。" },
+      { "word": "旧", "pinyin": "jiù", "gloss_fr": "vieux, usé (objet)", "gloss_en": "old, worn (object)", "category": "的地得", "example": "这本书旧得不能看了。", "hsk": 3 },
+      { "word": "重", "pinyin": "zhòng", "gloss_fr": "lourd ; grave", "gloss_en": "heavy; serious", "category": "的地得", "example": "听说小李病得很重。" },
+      { "word": "打的", "pinyin": "dǎdī", "gloss_fr": "prendre un taxi", "gloss_en": "to take a taxi", "category": "的地得", "example": "太晚了，我们打的回家吧。" },
+      { "word": "目的", "pinyin": "mùdì", "gloss_fr": "but, objectif", "gloss_en": "purpose, goal", "category": "的地得", "example": "你来中国的目的是什么？" },
+      { "word": "不得了", "pinyin": "bùdéliǎo", "gloss_fr": "terrible ; extrêmement", "gloss_en": "terrible; extremely", "category": "的地得", "example": "他高兴得不得了。" },
+      { "word": "慢慢", "pinyin": "mànmàn", "gloss_fr": "lentement", "gloss_en": "slowly", "category": "的地得", "example": "从巴黎来的火车慢慢地开进了火车站。" },
+      { "word": "什么样", "pinyin": "shénmeyàng", "gloss_fr": "quel genre de", "gloss_en": "what kind of", "category": "的地得", "example": "你的书包是什么样的？" },
+      { "word": "旅游", "pinyin": "lǚyóu", "gloss_fr": "voyager ; tourisme", "gloss_en": "to travel; tourism", "category": "旅游 HSK3", "example": "我们打算夏天去云南旅游。", "hsk": 2 },
+      { "word": "地图", "pinyin": "dìtú", "gloss_fr": "carte (géographique)", "gloss_en": "map", "category": "旅游 HSK3", "example": "我的手机上有电子地图。", "hsk": 3 },
+      { "word": "行李箱", "pinyin": "xínglixiāng", "gloss_fr": "valise", "gloss_en": "suitcase", "category": "旅游 HSK3", "example": "爸爸手里拿着一个行李箱。", "hsk": 3 },
+      { "word": "信", "pinyin": "xìn", "gloss_fr": "lettre ; croire, avoir confiance", "gloss_en": "letter; to believe, trust", "category": "旅游 HSK3", "example": "我想去银行办一张信用卡。", "hsk": 3 },
+      { "word": "票", "pinyin": "piào", "gloss_fr": "billet, ticket", "gloss_en": "ticket", "category": "旅游 HSK3", "example": "我要去火车站买车票。", "hsk": 2 },
+      { "word": "钱", "pinyin": "qián", "gloss_fr": "argent", "gloss_en": "money", "category": "旅游 HSK3", "example": "这件衣服多少钱？", "hsk": 1 },
+      { "word": "元", "pinyin": "yuán", "gloss_fr": "yuan (unité monétaire)", "gloss_en": "yuan (currency unit)", "category": "旅游 HSK3", "example": "这块手表六百元。", "hsk": 2 },
+      { "word": "角", "pinyin": "jiǎo", "gloss_fr": "angle, coin ; 1/10 de yuan", "gloss_en": "corner; 0.1 yuan", "category": "旅游 HSK3", "example": "桌子上有五角钱。", "hsk": 3 },
+      { "word": "照相机", "pinyin": "zhàoxiàngjī", "gloss_fr": "appareil photo", "gloss_en": "camera", "category": "旅游 HSK3", "example": "我新买了一个照相机。", "hsk": 3 },
+      { "word": "照片", "pinyin": "zhàopiàn", "gloss_fr": "photo", "gloss_en": "photo", "category": "旅游 HSK3", "example": "这是我小时候的照片。", "hsk": 3 },
+      { "word": "电脑", "pinyin": "diànnǎo", "gloss_fr": "ordinateur", "gloss_en": "computer", "category": "旅游 HSK3", "example": "你帮我看看，我的电脑为什么不好用了。", "hsk": 1 },
+      { "word": "手机", "pinyin": "shǒujī", "gloss_fr": "téléphone portable", "gloss_en": "mobile phone", "category": "旅游 HSK3", "example": "这个手机一千元。", "hsk": 2 },
+      { "word": "手表", "pinyin": "shǒubiǎo", "gloss_fr": "montre", "gloss_en": "watch", "category": "旅游 HSK3", "example": "这块手表很贵。", "hsk": 2 },
+      { "word": "护照", "pinyin": "hùzhào", "gloss_fr": "passeport", "gloss_en": "passport", "category": "旅游 HSK3", "example": "对不起，我忘记带护照了。", "hsk": 3 },
+      { "word": "礼物", "pinyin": "lǐwù", "gloss_fr": "cadeau", "gloss_en": "gift", "category": "旅游 HSK3", "example": "奶奶非常喜欢我们送的礼物。", "hsk": 3 },
+      { "word": "飞机", "pinyin": "fēijī", "gloss_fr": "avion", "gloss_en": "plane", "category": "旅游 HSK3", "example": "我是坐飞机来中国的。", "hsk": 1 },
+      { "word": "出租车", "pinyin": "chūzūchē", "gloss_fr": "taxi", "gloss_en": "taxi", "category": "旅游 HSK3", "example": "我们坐出租车去火车站。", "hsk": 1 },
+      { "word": "自行车", "pinyin": "zìxíngchē", "gloss_fr": "vélo", "gloss_en": "bicycle", "category": "旅游 HSK3", "example": "今天我骑自行车去学校。", "hsk": 2 },
+      { "word": "船", "pinyin": "chuán", "gloss_fr": "bateau", "gloss_en": "boat", "category": "旅游 HSK3", "example": "我喜欢坐船旅游。", "hsk": 2 },
+      { "word": "地铁", "pinyin": "dìtiě", "gloss_fr": "métro", "gloss_en": "metro, subway", "category": "旅游 HSK3", "example": "请问，附近有地铁站吗？", "hsk": 3 },
+      { "word": "公共汽车", "pinyin": "gōnggòng qìchē", "gloss_fr": "bus", "gloss_en": "bus", "category": "旅游 HSK3", "example": "我们可以坐十路公共汽车去。", "hsk": 2 },
+      { "word": "辆", "pinyin": "liàng", "gloss_fr": "clf. des véhicules", "gloss_en": "clf. for vehicles", "category": "旅游 HSK3", "example": "这辆车是我新买的。", "hsk": 3 },
+      { "word": "上网", "pinyin": "shàngwǎng", "gloss_fr": "aller sur Internet", "gloss_en": "to go online", "category": "旅游 HSK3", "example": "用手机上网非常方便。", "hsk": 3 },
+      { "word": "住", "pinyin": "zhù", "gloss_fr": "habiter, loger", "gloss_en": "to live, to stay", "category": "旅游 HSK3", "example": "我在北京住了很多年。", "hsk": 1 },
+      { "word": "了解", "pinyin": "liǎojiě", "gloss_fr": "connaître, comprendre (en profondeur)", "gloss_en": "to know about, understand", "category": "旅游 HSK3", "example": "关于这个地方的历史，我了解得不多。", "hsk": 3 },
+      { "word": "知道", "pinyin": "zhīdào", "gloss_fr": "savoir, être au courant", "gloss_en": "to know", "category": "旅游 HSK3", "example": "我不知道他现在在哪儿。", "hsk": 2 }
+    ],
+    "grammar": [
+      {
+        "pattern": "的 / 地 / 得 : les trois « de »",
+        "explanation_fr": "Trois caractères, une même prononciation neutre « de », trois fonctions. 的 relie un déterminant au NOM qui suit : 我的书, 妈妈给我新买的书包, 不错的天气. 地 relie un adjectif ou un adverbe au VERBE qui suit (complément de manière) : 高兴地说, 认真地做作业, 慢慢地开进火车站. 得 se place APRÈS le verbe ou l'adjectif et introduit un complément de degré : 说得很好, 雨下得太大了, 病得很重. Mémo du cours : 怎么样 + 的 + 东西 ; 怎么样 + 地 + 做 ; 做 + 得 + 怎么样.",
+        "explanation_en": "Three characters, one neutral-tone \"de\", three jobs. 的 links a modifier to the NOUN that follows: 我的书, 妈妈给我新买的书包, 不错的天气. 地 links an adjective or adverb to the VERB that follows (manner): 高兴地说, 认真地做作业, 慢慢地开进火车站. 得 comes AFTER the verb or adjective and introduces a degree complement: 说得很好, 雨下得太大了, 病得很重. Class mnemonic: 怎么样 + 的 + thing; 怎么样 + 地 + do; do + 得 + 怎么样.",
+        "examples": [
+          { "zh": "这是妈妈给我新买的书包。", "pinyin": "Zhè shì māma gěi wǒ xīn mǎi de shūbāo.", "fr": "C'est le cartable que maman vient de m'acheter.", "en": "This is the schoolbag Mum has just bought me." },
+          { "zh": "他们正高兴地玩儿呢。", "pinyin": "Tāmen zhèng gāoxìng de wánr ne.", "fr": "Ils sont en train de jouer joyeusement.", "en": "They're happily playing." },
+          { "zh": "下午的雨下得太大了。", "pinyin": "Xiàwǔ de yǔ xià de tài dà le.", "fr": "La pluie de l'après-midi était bien trop forte.", "en": "The afternoon rain was far too heavy." }
+        ]
+      },
+      {
+        "pattern": "Lectures de 的 / 地 / 得 (多音字)",
+        "explanation_fr": "Ces trois caractères ont d'autres lectures. 的 : de (particule), dī dans 打的 (prendre un taxi), dì dans 目的 (but). 地 : de (particule), dì dans 地方, 地铁, 地图. 得 (= 彳 + 日 + 一 + 寸) : de (complément de degré : 你们说汉语说得很好), děi (devoir : 明天我得去看我妈妈), dé (obtenir : 昨天的考试，他得了20分 ; 不得了 bùdéliǎo, terrible / extrêmement).",
+        "explanation_en": "These three characters have other readings. 的: de (particle), dī in 打的 (take a taxi), dì in 目的 (goal). 地: de (particle), dì in 地方, 地铁, 地图. 得 (= 彳 + 日 + 一 + 寸): de (degree complement: 你们说汉语说得很好), děi (must: 明天我得去看我妈妈), dé (obtain: 昨天的考试，他得了20分; 不得了 bùdéliǎo, terrible / extremely).",
+        "examples": [
+          { "zh": "明天我得去看我妈妈。", "pinyin": "Míngtiān wǒ děi qù kàn wǒ māma.", "fr": "Demain je dois aller voir ma mère.", "en": "Tomorrow I have to go and see my mum." },
+          { "zh": "昨天的考试，他得了二十分。", "pinyin": "Zuótiān de kǎoshì, tā déle èrshí fēn.", "fr": "À l'examen d'hier, il a eu 20.", "en": "In yesterday's exam he got 20 points." },
+          { "zh": "太晚了，我们打的回家吧。", "pinyin": "Tài wǎn le, wǒmen dǎdī huí jiā ba.", "fr": "Il est trop tard, rentrons en taxi.", "en": "It's too late — let's take a taxi home." }
+        ]
+      },
+      {
+        "pattern": "Adj + 地 + V ou V + 得 + Adj : manière ou appréciation",
+        "explanation_fr": "认真地学习 = étudier sérieusement : 地 DÉCRIT la manière dont l'action se fait. 学习得很认真 = être très sérieux dans ses études : 得 porte un JUGEMENT sur le résultat observable, le degré de réussite. De même 快走 ! = « dépêche-toi ! » (ordre, action à venir) mais 走得快 = « marcher vite » (appréciation). Avec 得, l'adjectif est presque toujours précédé de 很, 不, 太, 非常… : 学得很快, 写得不好.",
+        "explanation_en": "认真地学习 = study seriously: 地 DESCRIBES how the action is done. 学习得很认真 = be very serious in one's studies: 得 passes a JUDGEMENT on the observable result. Likewise 快走! = \"hurry up!\" (an order) but 走得快 = \"walk fast\" (assessment). With 得 the adjective nearly always takes 很, 不, 太, 非常…: 学得很快, 写得不好.",
+        "examples": [
+          { "zh": "他回家的时候，看见女儿正在认真地做作业。", "pinyin": "Tā huí jiā de shíhou, kànjiàn nǚ'ér zhèngzài rènzhēn de zuò zuòyè.", "fr": "En rentrant, il a vu sa fille faire sérieusement ses devoirs.", "en": "When he got home he saw his daughter carefully doing her homework." },
+          { "zh": "这个学期，你们学习得很认真。", "pinyin": "Zhège xuéqī, nǐmen xuéxí de hěn rènzhēn.", "fr": "Ce semestre, vous avez étudié très sérieusement.", "en": "This term you've studied very seriously." },
+          { "zh": "快走吧，电影要开始了！", "pinyin": "Kuài zǒu ba, diànyǐng yào kāishǐ le!", "fr": "Dépêchons-nous, le film va commencer !", "en": "Hurry up, the film is about to start!" }
+        ]
+      },
+      {
+        "pattern": "Le complément de degré : objet, question, négation",
+        "explanation_fr": "S + V + 得 + 很 / 不 + Adj. Avec un objet, on répète le verbe : 你说汉语说得很好, ou on place l'objet en tête : 你汉语说得很好 — jamais *你说汉语得很好. Questions : 你说汉语说得怎么样 ? / 说得好吗 ? / 说得好不好 ? Négation : 说得不好 (la négation suit 得). Le verbe ne prend pas 了 dans cette structure.",
+        "explanation_en": "S + V + 得 + 很 / 不 + Adj. With an object, repeat the verb: 你说汉语说得很好, or put the object first: 你汉语说得很好 — never *你说汉语得很好. Questions: 你说汉语说得怎么样? / 说得好吗? / 说得好不好? Negation: 说得不好 (the negation follows 得). The verb takes no 了 here.",
+        "examples": [
+          { "zh": "你说汉语说得怎么样？", "pinyin": "Nǐ shuō Hànyǔ shuō de zěnmeyàng?", "fr": "Comment parles-tu chinois ?", "en": "How well do you speak Chinese?" },
+          { "zh": "她汉字写得漂亮极了。", "pinyin": "Tā Hànzì xiě de piàoliang jí le.", "fr": "Elle écrit les caractères magnifiquement.", "en": "She writes characters beautifully." },
+          { "zh": "虽然他复习得很认真，但是考试考得还是不太好。", "pinyin": "Suīrán tā fùxí de hěn rènzhēn, dànshì kǎoshì kǎo de háishi bú tài hǎo.", "fr": "Bien qu'il ait révisé sérieusement, l'examen ne s'est quand même pas très bien passé.", "en": "Although he revised seriously, the exam still didn't go very well." }
+        ]
+      },
+      {
+        "pattern": "多吃 / 吃多了 : conseil ou constat",
+        "explanation_fr": "多 / 少 + V (avant le verbe) = faire davantage / moins : un CONSEIL, une action à venir — 你生病了，要多吃水果 ; 要多喝水，少吃零食. V + 多了 (après le verbe) = avoir trop fait : un CONSTAT sur une action passée — 我今天晚饭吃多了. Comparer aussi 好多了 (« beaucoup mieux ») : 我前几天有点儿发烧，现在好多了.",
+        "explanation_en": "多 / 少 + V (before the verb) = do more / less: ADVICE, a future action — 你生病了，要多吃水果; 要多喝水，少吃零食. V + 多了 (after the verb) = have overdone it: an OBSERVATION about the past — 我今天晚饭吃多了. Compare 好多了 (\"much better\"): 我前几天有点儿发烧，现在好多了.",
+        "examples": [
+          { "zh": "你生病了，要多吃水果。", "pinyin": "Nǐ shēngbìng le, yào duō chī shuǐguǒ.", "fr": "Tu es malade, il faut manger plus de fruits.", "en": "You're ill — you should eat more fruit." },
+          { "zh": "我肚子疼，因为我今天晚饭吃多了。", "pinyin": "Wǒ dùzi téng, yīnwèi wǒ jīntiān wǎnfàn chī duō le.", "fr": "J'ai mal au ventre, j'ai trop mangé ce soir.", "en": "My stomach hurts because I ate too much at dinner." },
+          { "zh": "我前几天有点儿发烧，现在好多了。", "pinyin": "Wǒ qián jǐ tiān yǒudiǎnr fāshāo, xiànzài hǎo duō le.", "fr": "J'avais un peu de fièvre ces derniers jours, ça va beaucoup mieux.", "en": "I had a slight fever a few days ago; I'm much better now." }
+        ]
+      },
+      {
+        "pattern": "就 : un adverbe, cinq emplois",
+        "explanation_fr": "就 marque toujours un rapport direct, immédiat entre deux choses. 1) Actions consécutives : 我吃了饭就走. 2) Conséquence d'une condition : (如果 / 要是) 你去，我就去. 3) « C'est justement… » : 她就是我们的老师. 4) Futur proche : 他就要走了. 5) Action jugée tôt : 我们今天三点就下课了 (≠ 才, jugé tard). 就 se place après le sujet, devant le verbe.",
+        "explanation_en": "就 always marks a direct, immediate link between two things. 1) Consecutive actions: 我吃了饭就走. 2) Result of a condition: (如果 / 要是) 你去，我就去. 3) \"Precisely, none other than\": 她就是我们的老师. 4) Near future: 他就要走了. 5) Earlier than expected: 我们今天三点就下课了 (≠ 才, later than expected). 就 goes after the subject, before the verb.",
+        "examples": [
+          { "zh": "我吃了饭就去看电影。", "pinyin": "Wǒ chīle fàn jiù qù kàn diànyǐng.", "fr": "Dès que j'ai mangé, je vais voir le film.", "en": "Once I've eaten I'll go to the film." },
+          { "zh": "她就是我们的老师。", "pinyin": "Tā jiù shì wǒmen de lǎoshī.", "fr": "C'est elle, notre professeur.", "en": "She's our teacher — that's her." },
+          { "zh": "我们今天三点就下课了。", "pinyin": "Wǒmen jīntiān sān diǎn jiù xiàkè le.", "fr": "Aujourd'hui nous avons fini dès trois heures.", "en": "We finished class as early as three today." }
+        ]
+      },
+      {
+        "pattern": "怎么 / 怎么样 / 什么样",
+        "explanation_fr": "怎么 + V : la manière (你们怎么去巴黎 ? 这个字怎么写 ?) ou l'étonnement, « pourquoi donc » (你怎么不吃了 ? 今天怎么这么热 ? 你怎么不高兴了 ?). 怎么样 : demander un avis ou un état (你觉得这本小说怎么样 ?), ou après 得 (你写字写得怎么样 ?). 什么样(的) + N : quel genre de, à quoi ressemble (你的书包是什么样的 ?).",
+        "explanation_en": "怎么 + V: manner (你们怎么去巴黎? 这个字怎么写?) or surprise, \"how come\" (你怎么不吃了? 今天怎么这么热? 你怎么不高兴了?). 怎么样: asks for an opinion or a state (你觉得这本小说怎么样?), or after 得 (你写字写得怎么样?). 什么样(的) + N: what kind of, what it looks like (你的书包是什么样的?).",
+        "examples": [
+          { "zh": "你们怎么去巴黎？", "pinyin": "Nǐmen zěnme qù Bālí?", "fr": "Comment allez-vous à Paris ?", "en": "How are you getting to Paris?" },
+          { "zh": "你觉得这本小说怎么样？", "pinyin": "Nǐ juéde zhè běn xiǎoshuō zěnmeyàng?", "fr": "Que penses-tu de ce roman ?", "en": "What do you think of this novel?" },
+          { "zh": "今天的羊肉很好吃，你怎么不吃了？", "pinyin": "Jīntiān de yángròu hěn hǎochī, nǐ zěnme bù chī le?", "fr": "Le mouton est très bon aujourd'hui, pourquoi tu n'en manges plus ?", "en": "The lamb is delicious today — how come you've stopped eating?" }
+        ]
+      }
+    ],
+    "hanzi": ["知", "道", "首", "舌", "话", "身", "体", "青", "请", "情", "事", "因", "为", "所", "每", "更", "比", "穿", "帮", "助"]
+  },
+  {
+    "id": "L13",
+    "week": 13,
+    "title": "准备生日晚会",
+    "title_fr": "On prépare une fête d'anniversaire",
+    "title_en": "Getting a birthday party ready",
+    "theme": "把, 来 / 去 directionnels, 除了, 还 — Nourriture (HSK3)",
+    "date": "2026-11-25",
+    "reading": {
+      "title": "准备生日晚会",
+      "paragraphs": [
+        "今天是李园的生日，我们一起为她准备生日晚会。我们先把桌子和椅子搬到教室里，然后再把生日蛋糕放在桌子上，把果汁放在蛋糕旁边。最后，我们把花、生日卡和生日礼物送给她。",
+        "老师说：“请把椅子搬到教室后面。请把你的名字写在黑板上。请把你们的作业交给老师。请把老师的杯子送给别的同学。”",
+        "你们先下去，我打完电话就下去，好吗？你感冒了，今天别出去。我们在外边儿等了很长时间了，她为什么还不出来？你进去找她吧。请进来吧，外边很冷。",
+        "她把牛奶从冰箱里拿出来了。他把奶奶从火车站接回来了。老师把作业还给学生们了。他把孩子送到学校。她把肉切成片。",
+        "糟糕的一天：早上我的手机因为没电关机了。我在地铁上发现，小偷把我的钱包偷走了。晚上回家，弟弟又把我的电脑弄坏了！",
+        "明月几时有？把酒问青天。——苏轼（宋朝）"
+      ],
+      "paragraphs_en": [
+        "Today is Li Yuan's birthday, and together we're getting a birthday party ready for her. First we move the tables and chairs into the classroom, then we put the birthday cake on the table and the fruit juice next to the cake. Finally we give her the flowers, the birthday card and the presents.",
+        "The teacher says: \"Please move the chairs to the back of the classroom. Please write your name on the board. Please hand your homework to the teacher. Please give the teacher's cup to another student.\"",
+        "You go down first; I'll come down as soon as I've finished my call, OK? You've got a cold — don't go out today. We've been waiting outside for ages; why isn't she coming out? Go in and find her. Please come in — it's cold outside.",
+        "She took the milk out of the fridge. He picked Grandma up from the station and brought her back. The teacher gave the homework back to the students. He takes the child to school. She cuts the meat into slices.",
+        "A terrible day: in the morning my phone died because the battery ran out. On the metro I discovered that a thief had stolen my wallet. Back home in the evening, my little brother broke my computer too!",
+        "\"When did the bright moon first appear? Cup in hand, I ask the blue sky.\" — Su Shi (Song dynasty)"
+      ]
+    },
+    "vocab": [
+      { "word": "晚会", "pinyin": "wǎnhuì", "gloss_fr": "soirée, fête", "gloss_en": "evening party", "category": "生日", "example": "我们参加了新生晚会。" },
+      { "word": "蛋糕", "pinyin": "dàngāo", "gloss_fr": "gâteau", "gloss_en": "cake", "category": "生日", "example": "这是妈妈做的生日蛋糕。", "hsk": 2 },
+      { "word": "果汁", "pinyin": "guǒzhī", "gloss_fr": "jus de fruit", "gloss_en": "fruit juice", "category": "生日", "example": "服务员，请给我一杯新鲜的果汁。", "hsk": 2 },
+      { "word": "礼物", "pinyin": "lǐwù", "gloss_fr": "cadeau", "gloss_en": "present, gift", "category": "生日", "example": "这是我送给你的生日礼物。", "hsk": 3 },
+      { "word": "卡", "pinyin": "kǎ", "gloss_fr": "carte", "gloss_en": "card", "category": "生日", "example": "买东西的时候，你可以用现金，也可以刷卡。" },
+      { "word": "为", "pinyin": "wèi", "gloss_fr": "pour (but, bénéficiaire)", "gloss_en": "for (purpose, beneficiary)", "category": "生日", "example": "听说你通过了考试，我真为你高兴！", "hsk": 3 },
+      { "word": "搬", "pinyin": "bān", "gloss_fr": "déplacer, transporter ; déménager (搬家)", "gloss_en": "to move, carry; move house (搬家)", "category": "生日", "example": "我们先把桌子搬到教室里。", "hsk": 3 },
+      { "word": "送", "pinyin": "sòng", "gloss_fr": "offrir ; accompagner", "gloss_en": "to give (a gift); to see off, take", "category": "生日", "example": "我送妹妹去机场。", "hsk": 2 },
+      { "word": "上班", "pinyin": "shàngbān", "gloss_fr": "aller au travail", "gloss_en": "to go to work", "category": "生日", "example": "我爸爸每天骑自行车上班。", "hsk": 3 },
+      { "word": "发现", "pinyin": "fāxiàn", "gloss_fr": "découvrir, s'apercevoir", "gloss_en": "to discover, notice", "category": "生日", "example": "我发现她最近不高兴。", "hsk": 3 },
+      { "word": "弄坏", "pinyin": "nònghuài", "gloss_fr": "abîmer, casser", "gloss_en": "to break, damage", "category": "生日", "example": "弟弟把我的电脑弄坏了。" },
+      { "word": "关机", "pinyin": "guānjī", "gloss_fr": "éteindre (appareil)", "gloss_en": "to switch off (device)", "category": "生日", "example": "手机因为没电关机了。" },
+      { "word": "偷", "pinyin": "tōu", "gloss_fr": "voler, dérober", "gloss_en": "to steal", "category": "生日", "example": "小偷把他的钱包偷走了。" },
+      { "word": "小偷", "pinyin": "xiǎotōu", "gloss_fr": "voleur", "gloss_en": "thief", "category": "生日", "example": "地铁上有小偷，你要小心。" },
+      { "word": "糟糕", "pinyin": "zāogāo", "gloss_fr": "zut ! ; très mauvais", "gloss_en": "oh no!; terrible", "category": "生日", "example": "糟糕，我的手机没电了！" },
+      { "word": "刷卡", "pinyin": "shuākǎ", "gloss_fr": "payer par carte", "gloss_en": "to pay by card", "category": "生日", "example": "这家商店可以刷卡吗？" },
+      { "word": "现金", "pinyin": "xiànjīn", "gloss_fr": "espèces, liquide", "gloss_en": "cash", "category": "生日", "example": "我没带现金，可以刷卡吗？" },
+      { "word": "放", "pinyin": "fàng", "gloss_fr": "poser, mettre", "gloss_en": "to put, place", "category": "把", "example": "请把书放在桌子上。", "hsk": 3 },
+      { "word": "拿", "pinyin": "ná", "gloss_fr": "prendre, tenir", "gloss_en": "to take, hold", "category": "把", "example": "她把牛奶从冰箱里拿出来了。", "hsk": 3 },
+      { "word": "接", "pinyin": "jiē", "gloss_fr": "aller chercher, accueillir", "gloss_en": "to pick up, meet", "category": "把", "example": "他把奶奶从火车站接回来了。", "hsk": 3 },
+      { "word": "冰箱", "pinyin": "bīngxiāng", "gloss_fr": "réfrigérateur", "gloss_en": "fridge", "category": "把", "example": "冰箱里还有牛奶吗？", "hsk": 3 },
+      { "word": "切", "pinyin": "qiē", "gloss_fr": "couper, trancher", "gloss_en": "to cut, slice", "category": "把", "example": "她把肉切成片。" },
+      { "word": "片", "pinyin": "piàn", "gloss_fr": "tranche ; clf. objets plats et fins", "gloss_en": "slice; clf. for thin flat things", "category": "把", "example": "妈妈把苹果切成了小片。" },
+      { "word": "交", "pinyin": "jiāo", "gloss_fr": "remettre, rendre (un devoir)", "gloss_en": "to hand in", "category": "把", "example": "请把你们的作业交给老师。" },
+      { "word": "还", "pinyin": "huán", "gloss_fr": "rendre (多音字 : hái « encore »)", "gloss_en": "to give back (多音字: hái \"still\")", "category": "把", "example": "我要去图书馆还一本书。", "hsk": 3 },
+      { "word": "翻译", "pinyin": "fānyì", "gloss_fr": "traduire ; traducteur", "gloss_en": "to translate; translator", "category": "把", "example": "他把这本小说翻译成了法文。" },
+      { "word": "换", "pinyin": "huàn", "gloss_fr": "changer, échanger", "gloss_en": "to change, exchange", "category": "把", "example": "我要把美元换成欧元。", "hsk": 3 },
+      { "word": "念", "pinyin": "niàn", "gloss_fr": "lire à voix haute", "gloss_en": "to read aloud", "category": "把", "example": "他把“工”字念成了“土”。" },
+      { "word": "分", "pinyin": "fēn", "gloss_fr": "diviser, répartir", "gloss_en": "to divide", "category": "把", "example": "学校把学生分成了三个班。" },
+      { "word": "忘", "pinyin": "wàng", "gloss_fr": "oublier", "gloss_en": "to forget", "category": "把", "example": "他经常把手机忘在教室里。", "hsk": 3 },
+      { "word": "黑板", "pinyin": "hēibǎn", "gloss_fr": "tableau noir", "gloss_en": "blackboard", "category": "把", "example": "请把你的名字写在黑板上。", "hsk": 3 },
+      { "word": "雨伞", "pinyin": "yǔsǎn", "gloss_fr": "parapluie", "gloss_en": "umbrella", "category": "把", "example": "下雨了，你还是带把伞吧。", "hsk": 3 },
+      { "word": "钱包", "pinyin": "qiánbāo", "gloss_fr": "porte-monnaie", "gloss_en": "wallet", "category": "把", "example": "小偷把他的钱包偷走了。" },
+      { "word": "进来", "pinyin": "jìnlai", "gloss_fr": "entrer (vers le locuteur)", "gloss_en": "to come in", "category": "directionnels", "example": "请进来吧，外边很冷。" },
+      { "word": "出去", "pinyin": "chūqu", "gloss_fr": "sortir (en s'éloignant)", "gloss_en": "to go out", "category": "directionnels", "example": "你感冒了，今天别出去。" },
+      { "word": "下去", "pinyin": "xiàqu", "gloss_fr": "descendre (en s'éloignant)", "gloss_en": "to go down", "category": "directionnels", "example": "你们先下去，我打完电话就下去。" },
+      { "word": "上来", "pinyin": "shànglai", "gloss_fr": "monter (vers le locuteur)", "gloss_en": "to come up", "category": "directionnels", "example": "我在楼上，你上来吧。" },
+      { "word": "回来", "pinyin": "huílai", "gloss_fr": "revenir", "gloss_en": "to come back", "category": "directionnels", "example": "他下个月才回来。" },
+      { "word": "过去", "pinyin": "guòqu", "gloss_fr": "passer, aller (de l'autre côté)", "gloss_en": "to go over", "category": "directionnels", "example": "马路那边有一个商店，我们过去看看吧。" },
+      { "word": "起来", "pinyin": "qǐlai", "gloss_fr": "se lever ; (mouvement vers le haut)", "gloss_en": "to get up; (upward movement)", "category": "directionnels", "example": "七点了，快起来吧！" },
+      { "word": "除了", "pinyin": "chúle", "gloss_fr": "sauf ; en plus de", "gloss_en": "except; besides", "category": "除了", "example": "除了小张，大家都去。", "hsk": 3 },
+      { "word": "以外", "pinyin": "yǐwài", "gloss_fr": "en dehors de (除了…以外)", "gloss_en": "apart from (除了…以外)", "category": "除了", "example": "除了数学以外，我都喜欢。" },
+      { "word": "香水", "pinyin": "xiāngshuǐ", "gloss_fr": "parfum", "gloss_en": "perfume", "category": "除了", "example": "除了香水，他还买了一条裤子。" },
+      { "word": "垃圾", "pinyin": "lājī", "gloss_fr": "ordures, déchets", "gloss_en": "rubbish", "category": "除了", "example": "垃圾要分类。" },
+      { "word": "分类", "pinyin": "fēnlèi", "gloss_fr": "trier, classer", "gloss_en": "to sort, classify", "category": "除了", "example": "在中国，很多城市都要垃圾分类。" },
+      { "word": "垃圾桶", "pinyin": "lājītǒng", "gloss_fr": "poubelle", "gloss_en": "bin", "category": "除了", "example": "请把垃圾放进垃圾桶里。" },
+      { "word": "食品", "pinyin": "shípǐn", "gloss_fr": "aliments, denrées", "gloss_en": "food products", "category": "食品 HSK3", "example": "这家超市的食品很新鲜。", "hsk": 3 },
+      { "word": "水果", "pinyin": "shuǐguǒ", "gloss_fr": "fruit", "gloss_en": "fruit", "category": "食品 HSK3", "example": "我想去商店买水果。", "hsk": 2 },
+      { "word": "苹果", "pinyin": "píngguǒ", "gloss_fr": "pomme", "gloss_en": "apple", "category": "食品 HSK3", "example": "你想不想吃个苹果？", "hsk": 2 },
+      { "word": "葡萄", "pinyin": "pútao", "gloss_fr": "raisin", "gloss_en": "grape", "category": "食品 HSK3", "example": "葡萄五元钱一斤。", "hsk": 2 },
+      { "word": "香蕉", "pinyin": "xiāngjiāo", "gloss_fr": "banane", "gloss_en": "banana", "category": "食品 HSK3", "example": "我喜欢吃香蕉。", "hsk": 2 },
+      { "word": "西瓜", "pinyin": "xīguā", "gloss_fr": "pastèque", "gloss_en": "watermelon", "category": "食品 HSK3", "example": "这个西瓜真甜啊！", "hsk": 2 },
+      { "word": "水", "pinyin": "shuǐ", "gloss_fr": "eau", "gloss_en": "water", "category": "食品 HSK3", "example": "我想喝水。", "hsk": 1 },
+      { "word": "茶", "pinyin": "chá", "gloss_fr": "thé", "gloss_en": "tea", "category": "食品 HSK3", "example": "您想喝咖啡还是茶？", "hsk": 1 },
+      { "word": "糖", "pinyin": "táng", "gloss_fr": "sucre ; bonbon", "gloss_en": "sugar; sweet", "category": "食品 HSK3", "example": "我想吃块儿糖。", "hsk": 2 },
+      { "word": "牛奶", "pinyin": "niúnǎi", "gloss_fr": "lait", "gloss_en": "milk", "category": "食品 HSK3", "example": "我每天早上喝一杯牛奶。", "hsk": 2 },
+      { "word": "咖啡", "pinyin": "kāfēi", "gloss_fr": "café", "gloss_en": "coffee", "category": "食品 HSK3", "example": "一杯咖啡多少钱？", "hsk": 2 },
+      { "word": "啤酒", "pinyin": "píjiǔ", "gloss_fr": "bière", "gloss_en": "beer", "category": "食品 HSK3", "example": "我们今天喝点儿啤酒吧。", "hsk": 3 },
+      { "word": "菜", "pinyin": "cài", "gloss_fr": "légume ; plat", "gloss_en": "vegetable; dish", "category": "食品 HSK3", "example": "今天我做了三个菜。", "hsk": 1 },
+      { "word": "鸡蛋", "pinyin": "jīdàn", "gloss_fr": "œuf", "gloss_en": "egg", "category": "食品 HSK3", "example": "我每天早上都要吃一个鸡蛋。", "hsk": 2 },
+      { "word": "米", "pinyin": "mǐ", "gloss_fr": "riz ; mètre", "gloss_en": "rice; metre", "category": "食品 HSK3", "example": "我吃米饭，你呢？", "hsk": 3 },
+      { "word": "米饭", "pinyin": "mǐfàn", "gloss_fr": "riz cuit", "gloss_en": "cooked rice", "category": "食品 HSK3", "example": "您做的米饭真好吃。", "hsk": 1 },
+      { "word": "面包", "pinyin": "miànbāo", "gloss_fr": "pain", "gloss_en": "bread", "category": "食品 HSK3", "example": "这里的面包已经卖完了。", "hsk": 3 },
+      { "word": "面条", "pinyin": "miàntiáo", "gloss_fr": "nouilles", "gloss_en": "noodles", "category": "食品 HSK3", "example": "服务员，我要一碗面条。", "hsk": 2 },
+      { "word": "羊肉", "pinyin": "yángròu", "gloss_fr": "viande de mouton", "gloss_en": "lamb, mutton", "category": "食品 HSK3", "example": "服务员，我们要一盘羊肉。", "hsk": 2 },
+      { "word": "吃", "pinyin": "chī", "gloss_fr": "manger", "gloss_en": "to eat", "category": "食品 HSK3", "example": "北京的小吃非常有名。", "hsk": 1 },
+      { "word": "喝", "pinyin": "hē", "gloss_fr": "boire", "gloss_en": "to drink", "category": "食品 HSK3", "example": "请喝杯茶吧。", "hsk": 1 },
+      { "word": "饱", "pinyin": "bǎo", "gloss_fr": "rassasié", "gloss_en": "full (after eating)", "category": "食品 HSK3", "example": "我已经吃饱了。", "hsk": 3 },
+      { "word": "饿", "pinyin": "è", "gloss_fr": "avoir faim", "gloss_en": "hungry", "category": "食品 HSK3", "example": "我一个人吃了两份饭，太饿了。", "hsk": 3 },
+      { "word": "好吃", "pinyin": "hǎochī", "gloss_fr": "bon (à manger)", "gloss_en": "tasty", "category": "食品 HSK3", "example": "羊肉真好吃！", "hsk": 1 },
+      { "word": "渴", "pinyin": "kě", "gloss_fr": "avoir soif", "gloss_en": "thirsty", "category": "食品 HSK3", "example": "我渴了，想喝点儿水。", "hsk": 3 },
+      { "word": "甜", "pinyin": "tián", "gloss_fr": "sucré, doux", "gloss_en": "sweet", "category": "食品 HSK3", "example": "这种苹果非常甜。", "hsk": 3 },
+      { "word": "碗", "pinyin": "wǎn", "gloss_fr": "bol", "gloss_en": "bowl", "category": "食品 HSK3", "example": "您想再喝一碗汤吗？", "hsk": 3 },
+      { "word": "杯子", "pinyin": "bēizi", "gloss_fr": "verre, tasse", "gloss_en": "glass, cup", "category": "食品 HSK3", "example": "桌子上有六个杯子。", "hsk": 1 },
+      { "word": "盘子", "pinyin": "pánzi", "gloss_fr": "assiette, plat", "gloss_en": "plate", "category": "食品 HSK3", "example": "盘子里有鱼，请慢慢吃。", "hsk": 3 },
+      { "word": "筷子", "pinyin": "kuàizi", "gloss_fr": "baguettes", "gloss_en": "chopsticks", "category": "食品 HSK3", "example": "我来中国一个月了，已经会用筷子了。", "hsk": 3 },
+      { "word": "菜单", "pinyin": "càidān", "gloss_fr": "menu, carte", "gloss_en": "menu", "category": "食品 HSK3", "example": "服务员，请给我菜单。", "hsk": 3 }
+    ],
+    "grammar": [
+      {
+        "pattern": "把 : S + 把 + CO + V + complément",
+        "explanation_fr": "把 avance le complément d'objet (CO) devant le verbe : 她吃了我的面包 → 她把我的面包吃了. La phrase en 把 souligne ce qu'on FAIT DE l'objet : un changement d'état, un déplacement, un transfert. Ordre : sujet + 把 + objet + verbe + quelque chose après le verbe (résultatif, 了, lieu, destinataire…). Dans certains cas 把 n'est pas obligatoire, mais plus naturel : 我把这本书看完了 / 我把饭做好了 / 他把他的车卖了.",
+        "explanation_en": "把 moves the object before the verb: 她吃了我的面包 → 她把我的面包吃了. A 把 sentence stresses what is DONE TO the object: a change of state, a move, a transfer. Order: subject + 把 + object + verb + something after the verb (result, 了, place, recipient…). 把 isn't always compulsory, but it is often more natural: 我把这本书看完了 / 我把饭做好了 / 他把他的车卖了.",
+        "examples": [
+          { "zh": "她把我的面包吃了。", "pinyin": "Tā bǎ wǒ de miànbāo chī le.", "fr": "Elle a mangé mon pain.", "en": "She ate my bread." },
+          { "zh": "我把这本书看完了。", "pinyin": "Wǒ bǎ zhè běn shū kànwán le.", "fr": "J'ai fini de lire ce livre.", "en": "I've finished reading this book." },
+          { "zh": "我们先把桌子和椅子搬到教室里。", "pinyin": "Wǒmen xiān bǎ zhuōzi hé yǐzi bāndào jiàoshì li.", "fr": "D'abord on déplace les tables et les chaises dans la salle.", "en": "First we move the tables and chairs into the classroom." }
+        ]
+      },
+      {
+        "pattern": "把 + V + 在 / 到 / 给 / 成 : où, vers où, à qui, en quoi",
+        "explanation_fr": "Quatre compléments très fréquents après le verbe : V + 在 + lieu (où l'objet se retrouve : 把书放在桌子上) ; V + 到 + lieu (jusqu'où il est déplacé : 他把孩子送到学校) ; V + 给 + personne (à qui il est transmis : 他把花送给他的女朋友了 ; 老师把作业还给学生们了) ; V + 成 + B (transformation de A en B : 她把肉切成片 ; 我要把美元换成欧元 ; 他把这本小说翻译成了法文 ; 你把“工”字写成了“土”字 ; 我把他看成我最好的朋友). Verbes typiques : 放, 送, 带, 搬, 切, 交, 还, 写, 翻译, 换.",
+        "explanation_en": "Four very common complements after the verb: V + 在 + place (where the object ends up: 把书放在桌子上); V + 到 + place (where it is moved to: 他把孩子送到学校); V + 给 + person (who receives it: 他把花送给他的女朋友了; 老师把作业还给学生们了); V + 成 + B (A turned into B: 她把肉切成片; 我要把美元换成欧元; 他把这本小说翻译成了法文; 你把“工”字写成了“土”字; 我把他看成我最好的朋友). Typical verbs: 放, 送, 带, 搬, 切, 交, 还, 写, 翻译, 换.",
+        "examples": [
+          { "zh": "她把鞋放在包里了。", "pinyin": "Tā bǎ xié fàng zài bāo li le.", "fr": "Elle a mis ses chaussures dans le sac.", "en": "She put her shoes in the bag." },
+          { "zh": "她把朋友送到飞机场。", "pinyin": "Tā bǎ péngyou sòngdào fēijīchǎng.", "fr": "Elle accompagne son amie à l'aéroport.", "en": "She takes her friend to the airport." },
+          { "zh": "学校把学生分成了三个班。", "pinyin": "Xuéxiào bǎ xuésheng fēnchéngle sān ge bān.", "fr": "L'école a réparti les élèves en trois classes.", "en": "The school divided the students into three classes." }
+        ]
+      },
+      {
+        "pattern": "Les conditions du 把 (et les erreurs à éviter)",
+        "explanation_fr": "1) Le verbe est transitif et exprime une action sur l'objet : pas de 知道, 喜欢, 是, 有, 觉得… (*妈妈把这件事知道了). 2) L'objet est DÉFINI, connu des interlocuteurs : 把这本书, 把我的面包 — pas *把一本书. 3) Le verbe n'est jamais seul : il faut 完, 在, 到, 给, 成, un directionnel, ou au moins 了 (*我把饭吃 → 我把饭吃了). 4) Pas de complément potentiel (*我把这本书看得懂). 5) Pas de complément de degré « jugement » (*他把作业做得很认真 → 他作业做得很认真). Les corrections du cours : 下课后把作业交给老师 ; 他经常把自己的手机忘在教室里.",
+        "explanation_en": "1) The verb is transitive and acts on the object: no 知道, 喜欢, 是, 有, 觉得… (*妈妈把这件事知道了). 2) The object is DEFINITE, known to both speakers: 把这本书, 把我的面包 — not *把一本书. 3) The verb never stands alone: it needs 完, 在, 到, 给, 成, a directional, or at least 了 (*我把饭吃 → 我把饭吃了). 4) No potential complement (*我把这本书看得懂). 5) No judgement-type degree complement (*他把作业做得很认真 → 他作业做得很认真). Corrections from class: 下课后把作业交给老师; 他经常把自己的手机忘在教室里.",
+        "examples": [
+          { "zh": "下课后，请把作业交给老师。", "pinyin": "Xiàkè hòu, qǐng bǎ zuòyè jiāo gěi lǎoshī.", "fr": "Après le cours, rendez vos devoirs au professeur.", "en": "After class, please hand your homework to the teacher." },
+          { "zh": "他经常把自己的手机忘在教室里。", "pinyin": "Tā jīngcháng bǎ zìjǐ de shǒujī wàng zài jiàoshì li.", "fr": "Il oublie souvent son portable dans la salle.", "en": "He often leaves his phone behind in the classroom." },
+          { "zh": "我把衣服洗干净了。", "pinyin": "Wǒ bǎ yīfu xǐ gānjìng le.", "fr": "J'ai lavé les vêtements (ils sont propres).", "en": "I washed the clothes clean." }
+        ]
+      },
+      {
+        "pattern": "Compléments directionnels : V + 来 / 去",
+        "explanation_fr": "来 = mouvement vers le locuteur, 去 = mouvement qui s'en éloigne. Ils se combinent avec 进 (entrer), 出 (sortir), 上 (monter), 下 (descendre), 过 (passer), 回 (revenir), 起 (se lever) : 进来 / 进去, 出来 / 出去, 上来 / 上去, 下来 / 下去, 过来 / 过去, 回来 / 回去, 起来 (pas de *起去). Le choix dépend de l'endroit où se trouve celui qui parle : à l'intérieur on dit 请进来 ; dehors, on dit 你进去找她吧. Un lieu se place avant 来 / 去 : 进教室来, 回家去.",
+        "explanation_en": "来 = movement towards the speaker, 去 = movement away. They combine with 进 (enter), 出 (exit), 上 (up), 下 (down), 过 (across), 回 (back), 起 (up from lying/sitting): 进来 / 进去, 出来 / 出去, 上来 / 上去, 下来 / 下去, 过来 / 过去, 回来 / 回去, 起来 (no *起去). It depends where the speaker is: inside you say 请进来; outside you say 你进去找她吧. A place goes before 来 / 去: 进教室来, 回家去.",
+        "examples": [
+          { "zh": "你们先下去，我打完电话就下去，好吗？", "pinyin": "Nǐmen xiān xiàqu, wǒ dǎwán diànhuà jiù xiàqu, hǎo ma?", "fr": "Descendez d'abord, je descends dès que j'ai fini mon appel, d'accord ?", "en": "You go down first; I'll come down once I've finished my call, OK?" },
+          { "zh": "她为什么还不出来？你进去找她吧。", "pinyin": "Tā wèishénme hái bù chūlai? Nǐ jìnqu zhǎo tā ba.", "fr": "Pourquoi ne sort-elle toujours pas ? Entre la chercher.", "en": "Why isn't she coming out? Go in and find her." },
+          { "zh": "请进来吧，外边很冷。", "pinyin": "Qǐng jìnlai ba, wàibian hěn lěng.", "fr": "Entrez donc, il fait froid dehors.", "en": "Please come in, it's cold outside." }
+        ]
+      },
+      {
+        "pattern": "把 + V + directionnel : 拿出来, 接回来, 搬上去",
+        "explanation_fr": "Le directionnel joue le rôle du « complément » obligatoire de la phrase en 把. Le point de départ se met avec 从 avant le verbe : 她把牛奶从冰箱里拿出来了 ; 他把奶奶从火车站接回来了. Autres exemples : 那个电视机，我们把它搬上去了 ; 请把茶放进杯子里 ; 水开了，再把饺子放进去.",
+        "explanation_en": "The directional is the compulsory complement of the 把 sentence. The starting point takes 从 before the verb: 她把牛奶从冰箱里拿出来了; 他把奶奶从火车站接回来了. More: 那个电视机，我们把它搬上去了; 请把茶放进杯子里; 水开了，再把饺子放进去.",
+        "examples": [
+          { "zh": "她把牛奶从冰箱里拿出来了。", "pinyin": "Tā bǎ niúnǎi cóng bīngxiāng li ná chūlai le.", "fr": "Elle a sorti le lait du frigo.", "en": "She took the milk out of the fridge." },
+          { "zh": "他把奶奶从火车站接回来了。", "pinyin": "Tā bǎ nǎinai cóng huǒchēzhàn jiē huílai le.", "fr": "Il a ramené grand-mère de la gare.", "en": "He picked Grandma up at the station and brought her home." },
+          { "zh": "水开了，再把饺子放进去。", "pinyin": "Shuǐ kāi le, zài bǎ jiǎozi fàng jìnqu.", "fr": "Quand l'eau bout, on met les raviolis dedans.", "en": "When the water boils, put the dumplings in." }
+        ]
+      },
+      {
+        "pattern": "把 : verbe, préposition, classificateur",
+        "explanation_fr": "Le caractère 把 représente une main qui saisit : « tenir en main ». D'où : le classificateur des objets à manche ou à poignée (一把伞, 一把椅子, 一把刀) ; le verbe « tenir, saisir » (把酒问青天, Su Shi ; 把住 = attraper fermement) ; et la préposition grammaticale qui « saisit » l'objet et l'avance devant le verbe. Ne pas confondre : 你还是带把伞吧 (clf.) / 请把伞带上 (préposition).",
+        "explanation_en": "The character 把 shows a hand gripping: \"hold in the hand\". Hence: the classifier for things with a handle (一把伞, 一把椅子, 一把刀); the verb \"hold, grip\" (把酒问青天, Su Shi; 把住 = grab firmly); and the grammatical preposition that \"grabs\" the object and puts it before the verb. Don't mix up: 你还是带把伞吧 (classifier) / 请把伞带上 (preposition).",
+        "examples": [
+          { "zh": "下雨了，你还是带把伞吧。", "pinyin": "Xià yǔ le, nǐ háishi dài bǎ sǎn ba.", "fr": "Il pleut, tu ferais mieux de prendre un parapluie.", "en": "It's raining — you'd better take an umbrella." },
+          { "zh": "明月几时有？把酒问青天。", "pinyin": "Míngyuè jǐ shí yǒu? Bǎ jiǔ wèn qīngtiān.", "fr": "Depuis quand brille la lune ? Levant mon verre, je questionne le ciel bleu.", "en": "When did the bright moon first appear? Cup in hand, I ask the blue sky." },
+          { "zh": "教室里有二十把椅子。", "pinyin": "Jiàoshì li yǒu èrshí bǎ yǐzi.", "fr": "Il y a vingt chaises dans la salle.", "en": "There are twenty chairs in the classroom." }
+        ]
+      },
+      {
+        "pattern": "除了…(以外)，还 / 也 … : en plus de",
+        "explanation_fr": "除了 A (以外)，S + 还 / 也 + V = « en plus de A, aussi B » : A est INCLUS et on ajoute B. 除了英国，他还去过法国和日本 ; 除了唱歌，她也喜欢跳舞 ; 除了咖啡，你们还要什么 ? 以外 est facultatif. 还 / 也 se placent après le sujet de la deuxième partie.",
+        "explanation_en": "除了 A (以外)，S + 还 / 也 + V = \"besides A, also B\": A is INCLUDED and B is added. 除了英国，他还去过法国和日本; 除了唱歌，她也喜欢跳舞; 除了咖啡，你们还要什么? 以外 is optional. 还 / 也 go after the subject of the second clause.",
+        "examples": [
+          { "zh": "除了英国，他还去过法国和日本。", "pinyin": "Chúle Yīngguó, tā hái qùguo Fǎguó hé Rìběn.", "fr": "En plus de l'Angleterre, il est allé en France et au Japon.", "en": "Besides Britain, he's also been to France and Japan." },
+          { "zh": "除了香水，他还买了一条裤子。", "pinyin": "Chúle xiāngshuǐ, tā hái mǎile yì tiáo kùzi.", "fr": "En plus du parfum, il a acheté un pantalon.", "en": "As well as the perfume, he bought a pair of trousers." },
+          { "zh": "除了英语，我也会说法语和西班牙语。", "pinyin": "Chúle Yīngyǔ, wǒ yě huì shuō Fǎyǔ hé Xībānyáyǔ.", "fr": "En plus de l'anglais, je parle aussi français et espagnol.", "en": "Besides English, I also speak French and Spanish." }
+        ]
+      },
+      {
+        "pattern": "除了…(以外)，都 … : sauf, excepté",
+        "explanation_fr": "除了 A (以外)，(B) + 都 + V = « sauf A, tous / tout » : A est EXCLU. 除了小张，大家都去 ; 除了政治新闻（以外），别的新闻我都看. Avec une négation et 什么 : 除了牛肉，他什么都吃 (il mange de tout) ; 除了“你好”，他什么都不懂 (il ne comprend rien d'autre) ; 除了饺子，他什么中国菜都不喜欢吃. Attention : 都 annonce l'exclusion, 还 / 也 l'ajout.",
+        "explanation_en": "除了 A (以外)，(B) + 都 + V = \"except A, all / everything\": A is EXCLUDED. 除了小张，大家都去; 除了政治新闻（以外），别的新闻我都看. With 什么 and a negation: 除了牛肉，他什么都吃 (he eats everything else); 除了“你好”，他什么都不懂 (he understands nothing else); 除了饺子，他什么中国菜都不喜欢吃. Careful: 都 signals exclusion, 还 / 也 addition.",
+        "examples": [
+          { "zh": "除了小张，大家都去。", "pinyin": "Chúle Xiǎo Zhāng, dàjiā dōu qù.", "fr": "Tout le monde y va, sauf Xiao Zhang.", "en": "Everyone's going except Xiao Zhang." },
+          { "zh": "除了牛肉，他什么都吃。", "pinyin": "Chúle niúròu, tā shénme dōu chī.", "fr": "Il mange de tout sauf du bœuf.", "en": "He eats everything except beef." },
+          { "zh": "除了看电影，我周末什么事情都不想做。", "pinyin": "Chúle kàn diànyǐng, wǒ zhōumò shénme shìqing dōu bù xiǎng zuò.", "fr": "À part aller au cinéma, je ne veux rien faire ce week-end.", "en": "Apart from seeing a film, I don't want to do anything this weekend." }
+        ]
+      },
+      {
+        "pattern": "多音字 还 : hái / huán",
+        "explanation_fr": "还 hái (adverbe) : « encore, en plus » (除了汉语，我还会说英语) ; « toujours, encore » (你们还很年轻) ; 还是 dans une question « ou bien » (坐公共汽车还是坐出租车 ?) ; 还是 « il vaudrait mieux » (下雨了，你还是带把伞吧). 还 huán (verbe) : « rendre » (我要去图书馆还一本书 ; 老师把作业还给学生们了).",
+        "explanation_en": "还 hái (adverb): \"also, in addition\" (除了汉语，我还会说英语); \"still\" (你们还很年轻); 还是 in a question, \"or\" (坐公共汽车还是坐出租车?); 还是 \"had better\" (下雨了，你还是带把伞吧). 还 huán (verb): \"give back\" (我要去图书馆还一本书; 老师把作业还给学生们了).",
+        "examples": [
+          { "zh": "我们走路，坐公共汽车还是坐出租车？", "pinyin": "Wǒmen zǒulù, zuò gōnggòng qìchē háishi zuò chūzūchē?", "fr": "On marche, on prend le bus ou un taxi ?", "en": "Shall we walk, take the bus or take a taxi?" },
+          { "zh": "你们还很年轻。", "pinyin": "Nǐmen hái hěn niánqīng.", "fr": "Vous êtes encore très jeunes.", "en": "You're still very young." },
+          { "zh": "我要去图书馆还一本书。", "pinyin": "Wǒ yào qù túshūguǎn huán yì běn shū.", "fr": "Je dois aller rendre un livre à la bibliothèque.", "en": "I need to return a book to the library." }
+        ]
+      },
+      {
+        "pattern": "Révision : résultatifs et potentiels",
+        "explanation_fr": "Résultatif V + R : 看见 (voir), 看到 / 听到 (voir, entendre — avec effort), 看懂 / 听懂 (comprendre), 看完 (finir de lire), 说完, 说下去 (continuer à parler), 考上 (réussir un concours), 吃饱 (manger à sa faim), 写错 (mal écrire), 找到 (trouver), 想起 (se rappeler), 学会 (apprendre, maîtriser). Potentiel V + 得 / 不 + R : 看得见, 看不到, 看得懂, 看得完, 听不见, 听得到, 听不懂, 说不完, 说不下去, 考不上, 吃得饱, 写不对, 找不到, 想不起. Révision aussi de 是…的 (我是在北京学的汉语) et du comparatif (A 比 B + Adj ; A 跟 B 一样 + Adj ; A 没有 B + Adj).",
+        "explanation_en": "Resultative V + R: 看见 (see), 看到 / 听到 (see, hear — with effort), 看懂 / 听懂 (understand), 看完 (finish reading), 说完, 说下去 (keep talking), 考上 (pass an entrance exam), 吃饱 (eat one's fill), 写错 (write wrongly), 找到 (find), 想起 (remember), 学会 (learn, master). Potential V + 得 / 不 + R: 看得见, 看不到, 看得懂, 看得完, 听不见, 听得到, 听不懂, 说不完, 说不下去, 考不上, 吃得饱, 写不对, 找不到, 想不起. Also revised: 是…的 (我是在北京学的汉语) and comparison (A 比 B + Adj; A 跟 B 一样 + Adj; A 没有 B + Adj).",
+        "examples": [
+          { "zh": "我想不起他的名字了。", "pinyin": "Wǒ xiǎng bu qǐ tā de míngzi le.", "fr": "Je n'arrive plus à me rappeler son nom.", "en": "I can't remember his name." },
+          { "zh": "他考上了北京大学。", "pinyin": "Tā kǎoshàngle Běijīng Dàxué.", "fr": "Il a été admis à l'université de Pékin.", "en": "He got into Peking University." },
+          { "zh": "我是在北京学的汉语。", "pinyin": "Wǒ shì zài Běijīng xué de Hànyǔ.", "fr": "C'est à Pékin que j'ai appris le chinois.", "en": "It was in Beijing that I learned Chinese." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "L14",
+    "week": 14,
+    "title": "骑马看“花”",
+    "title_fr": "Voir les « fleurs » à cheval",
+    "title_en": "Looking at \"flowers\" on horseback",
+    "theme": "把 en pratique, 什么都 / 谁都, 除了 — Les gens (HSK3)",
+    "date": "2026-12-02",
+    "reading": {
+      "title": "骑马看“花”",
+      "paragraphs": [
+        "一个男孩子和一个女孩子约会。可是男孩子的腿有问题，女孩子的鼻子不好看。约会的时候，男孩子骑着马，女孩子带着花，她把花放在鼻子前面。他们聊得很高兴，两个人都没发现问题，都很满意。他们结婚以后才发现了问题。",
+        "你会包饺子吗？先把饺子皮儿、饺子馅儿准备好。包饺子的时候，把饺子馅儿放在饺子皮儿的中间，不要放得太多，然后把两边合上。先捏中间，再捏两边，就包好了。一定要捏紧了，要是不捏紧，一煮就破了。煮饺子的时候，先放水，水开了，再把饺子放进去。等饺子都浮上来了，就熟了。",
+        "我做完了这个项目。→ 我把这个项目做完了。请你们写一下你们的意见和建议。→ 请你们把你们的意见和建议写一下。那个电视机，我们搬上去了。→ 我们把那个电视机搬上去了。你可以告诉他这个消息吗？→ 你可以把这个消息告诉他吗？今天我没有带我的护照来。→ 今天我没把我的护照带来。",
+        "我谁都不喜欢，我只喜欢你。我什么也不想做。什么时候都可以。我哪儿都不想去，只想跟你在一起。这个孩子怎么也不睡觉。除了“你好”，他什么都不懂。"
+      ],
+      "paragraphs_en": [
+        "A boy and a girl went on a date. But the boy had a problem with his leg, and the girl's nose wasn't pretty. On the date the boy rode a horse and the girl carried flowers, which she held in front of her nose. They chatted happily; neither noticed anything wrong, and both were very pleased. Only after they got married did they discover the problems.",
+        "Can you make dumplings? First get the wrappers and the filling ready. When wrapping, put the filling in the middle of the wrapper — not too much — then bring the two edges together. Pinch the middle first, then both sides, and it's done. Pinch it tight, or it will burst as soon as it's boiled. To cook them, first put the water on; when it boils, put the dumplings in. Once they all float to the top, they're cooked.",
+        "Class exercise — turning sentences into 把 sentences: \"I finished this project\" → 把这个项目做完了; \"please write down your opinions and suggestions\"; \"we carried that TV upstairs\"; \"can you tell him this news?\"; \"I didn't bring my passport today\" → 今天我没把我的护照带来.",
+        "I don't like anybody — I only like you. I don't want to do anything. Any time is fine. I don't want to go anywhere; I just want to be with you. This child just won't go to sleep. Apart from \"hello\", he doesn't understand anything."
+      ]
+    },
+    "vocab": [
+      { "word": "约会", "pinyin": "yuēhuì", "gloss_fr": "rendez-vous (amoureux) ; avoir un rendez-vous", "gloss_en": "date; to go on a date", "category": "lecture", "example": "晚上他跟他的女朋友有一个约会。", "hsk": 3 },
+      { "word": "腿", "pinyin": "tuǐ", "gloss_fr": "jambe", "gloss_en": "leg", "category": "lecture", "example": "男孩子的腿有问题。", "hsk": 3 },
+      { "word": "问题", "pinyin": "wèntí", "gloss_fr": "problème ; question", "gloss_en": "problem; question", "category": "lecture", "example": "两个人都没发现问题。", "hsk": 2 },
+      { "word": "鼻子", "pinyin": "bízi", "gloss_fr": "nez", "gloss_en": "nose", "category": "lecture", "example": "她把花放在鼻子前面。", "hsk": 3 },
+      { "word": "骑", "pinyin": "qí", "gloss_fr": "monter (à cheval, à vélo)", "gloss_en": "to ride", "category": "lecture", "example": "约会的时候，男孩子骑着马。", "hsk": 3 },
+      { "word": "马", "pinyin": "mǎ", "gloss_fr": "cheval", "gloss_en": "horse", "category": "lecture", "example": "他会骑马。", "hsk": 3 },
+      { "word": "聊", "pinyin": "liáo", "gloss_fr": "bavarder", "gloss_en": "to chat", "category": "lecture", "example": "他们聊得很高兴。" },
+      { "word": "满意", "pinyin": "mǎnyì", "gloss_fr": "satisfait", "gloss_en": "satisfied", "category": "lecture", "example": "两个人都很满意。", "hsk": 3 },
+      { "word": "结婚", "pinyin": "jiéhūn", "gloss_fr": "se marier", "gloss_en": "to get married", "category": "lecture", "example": "他们结婚以后才发现了问题。", "hsk": 3 },
+      { "word": "离婚", "pinyin": "líhūn", "gloss_fr": "divorcer", "gloss_en": "to divorce", "category": "lecture", "example": "他们结婚三年以后离婚了。" },
+      { "word": "包饺子", "pinyin": "bāo jiǎozi", "gloss_fr": "faire des raviolis", "gloss_en": "to make dumplings", "category": "饺子", "example": "你会包饺子吗？" },
+      { "word": "皮", "pinyin": "pí", "gloss_fr": "peau ; pâte (饺子皮儿)", "gloss_en": "skin; wrapper (饺子皮儿)", "category": "饺子", "example": "先把饺子皮儿准备好。" },
+      { "word": "馅儿", "pinyin": "xiànr", "gloss_fr": "farce", "gloss_en": "filling", "category": "饺子", "example": "不要放太多馅儿。" },
+      { "word": "合上", "pinyin": "héshang", "gloss_fr": "refermer", "gloss_en": "to close (two sides together)", "category": "饺子", "example": "然后把两边合上。" },
+      { "word": "捏", "pinyin": "niē", "gloss_fr": "pincer (avec les doigts)", "gloss_en": "to pinch", "category": "饺子", "example": "先捏中间，再捏两边。" },
+      { "word": "紧", "pinyin": "jǐn", "gloss_fr": "serré, ferme", "gloss_en": "tight", "category": "饺子", "example": "一定要捏紧了。" },
+      { "word": "煮", "pinyin": "zhǔ", "gloss_fr": "faire bouillir, cuire à l'eau", "gloss_en": "to boil", "category": "饺子", "example": "煮饺子的时候，先放水。" },
+      { "word": "破", "pinyin": "pò", "gloss_fr": "cassé, déchiré", "gloss_en": "broken, burst", "category": "饺子", "example": "要是不捏紧，一煮就破了。" },
+      { "word": "浮", "pinyin": "fú", "gloss_fr": "flotter", "gloss_en": "to float", "category": "饺子", "example": "等饺子都浮上来了，就熟了。" },
+      { "word": "熟", "pinyin": "shú", "gloss_fr": "cuit ; mûr", "gloss_en": "cooked; ripe", "category": "饺子", "example": "饺子浮上来了，就熟了。" },
+      { "word": "开", "pinyin": "kāi", "gloss_fr": "bouillir (水开了) ; ouvrir", "gloss_en": "to boil (水开了); to open", "category": "饺子", "example": "水开了，再把饺子放进去。", "hsk": 1 },
+      { "word": "项目", "pinyin": "xiàngmù", "gloss_fr": "projet", "gloss_en": "project", "category": "把", "example": "我把这个项目做完了。" },
+      { "word": "意见", "pinyin": "yìjiàn", "gloss_fr": "avis, opinion", "gloss_en": "opinion, view", "category": "把", "example": "请你们写一下你们的意见。" },
+      { "word": "建议", "pinyin": "jiànyì", "gloss_fr": "proposer ; suggestion", "gloss_en": "to suggest; suggestion", "category": "把", "example": "你有什么建议吗？" },
+      { "word": "消息", "pinyin": "xiāoxi", "gloss_fr": "nouvelle, information", "gloss_en": "news, information", "category": "把", "example": "你可以把这个消息告诉他吗？" },
+      { "word": "墙", "pinyin": "qiáng", "gloss_fr": "mur", "gloss_en": "wall", "category": "把", "example": "我想把这张画挂在房间的墙上。" },
+      { "word": "挂", "pinyin": "guà", "gloss_fr": "accrocher, suspendre", "gloss_en": "to hang", "category": "把", "example": "请把衣服挂好。" },
+      { "word": "画", "pinyin": "huà", "gloss_fr": "tableau, dessin ; dessiner", "gloss_en": "painting, drawing; to draw", "category": "把", "example": "这张画是我妹妹画的。", "hsk": 3 },
+      { "word": "花瓶", "pinyin": "huāpíng", "gloss_fr": "vase", "gloss_en": "vase", "category": "把", "example": "爸爸没有把花瓶放在房间里。" },
+      { "word": "花", "pinyin": "huā", "gloss_fr": "dépenser (temps, argent)", "gloss_en": "to spend (time, money)", "category": "把", "example": "他把我的钱花完了。", "hsk": 3 },
+      { "word": "拿走", "pinyin": "názǒu", "gloss_fr": "emporter", "gloss_en": "to take away", "category": "把", "example": "他把我的书拿走了。" },
+      { "word": "食堂", "pinyin": "shítáng", "gloss_fr": "cantine", "gloss_en": "canteen", "category": "把", "example": "我在食堂吃饺子。" },
+      { "word": "办公室", "pinyin": "bàngōngshì", "gloss_fr": "bureau", "gloss_en": "office", "category": "把", "example": "你把他带到办公室吧。", "hsk": 3 },
+      { "word": "散步", "pinyin": "sànbù", "gloss_fr": "se promener", "gloss_en": "to go for a walk", "category": "pronoms", "example": "我不知道他早上去哪儿散步。" },
+      { "word": "好像", "pinyin": "hǎoxiàng", "gloss_fr": "il semble que, on dirait", "gloss_en": "it seems, as if", "category": "pronoms", "example": "这个人我好像在哪儿见过。" },
+      { "word": "种", "pinyin": "zhǒng", "gloss_fr": "sorte, espèce", "gloss_en": "kind, type", "category": "pronoms", "example": "那时候人们不知道哪种草能吃。", "hsk": 3 },
+      { "word": "草", "pinyin": "cǎo", "gloss_fr": "herbe", "gloss_en": "grass", "category": "pronoms", "example": "马在吃草。", "hsk": 3 },
+      { "word": "年轻", "pinyin": "niánqīng", "gloss_fr": "jeune", "gloss_en": "young", "category": "pronoms", "example": "你们还很年轻。", "hsk": 3 },
+      { "word": "期末", "pinyin": "qīmò", "gloss_fr": "fin de semestre", "gloss_en": "end of term", "category": "examen", "example": "期末考试快要到了。" },
+      { "word": "成绩", "pinyin": "chéngjì", "gloss_fr": "note, résultat", "gloss_en": "grade, result", "category": "examen", "example": "我希望能有一个好成绩。", "hsk": 3 },
+      { "word": "阅读", "pinyin": "yuèdú", "gloss_fr": "lecture ; lire", "gloss_en": "reading; to read", "category": "examen", "example": "阅读，回答问题。" },
+      { "word": "连词", "pinyin": "liáncí", "gloss_fr": "conjonction, connecteur", "gloss_en": "conjunction", "category": "examen", "example": "用适当的连词连接句子。" },
+      { "word": "适当", "pinyin": "shìdàng", "gloss_fr": "approprié", "gloss_en": "appropriate", "category": "examen", "example": "用适当的连词连接所给的句子。" },
+      { "word": "连接", "pinyin": "liánjiē", "gloss_fr": "relier", "gloss_en": "to link, join", "category": "examen", "example": "用适当的连词连接所给的句子。" },
+      { "word": "课堂表现", "pinyin": "kètáng biǎoxiàn", "gloss_fr": "participation en classe", "gloss_en": "class participation", "category": "examen", "example": "课堂表现占期末成绩的百分之十。" },
+      { "word": "爸爸", "pinyin": "bàba", "gloss_fr": "papa", "gloss_en": "dad", "category": "人物 HSK3", "example": "我爸爸是医生。", "hsk": 1 },
+      { "word": "妈妈", "pinyin": "māma", "gloss_fr": "maman", "gloss_en": "mum", "category": "人物 HSK3", "example": "我妈妈在看电视呢。", "hsk": 1 },
+      { "word": "爷爷", "pinyin": "yéye", "gloss_fr": "grand-père (paternel)", "gloss_en": "grandpa (father's side)", "category": "人物 HSK3", "example": "爷爷，请您坐这儿吧。", "hsk": 3 },
+      { "word": "奶奶", "pinyin": "nǎinai", "gloss_fr": "grand-mère (paternelle)", "gloss_en": "grandma (father's side)", "category": "人物 HSK3", "example": "奶奶经常给我讲过去的事情。", "hsk": 3 },
+      { "word": "孩子", "pinyin": "háizi", "gloss_fr": "enfant", "gloss_en": "child", "category": "人物 HSK3", "example": "我有三个孩子。", "hsk": 2 },
+      { "word": "儿子", "pinyin": "érzi", "gloss_fr": "fils", "gloss_en": "son", "category": "人物 HSK3", "example": "他儿子今年八岁了。", "hsk": 1 },
+      { "word": "女儿", "pinyin": "nǚ'ér", "gloss_fr": "fille", "gloss_en": "daughter", "category": "人物 HSK3", "example": "你女儿真漂亮！", "hsk": 1 },
+      { "word": "哥哥", "pinyin": "gēge", "gloss_fr": "grand frère", "gloss_en": "older brother", "category": "人物 HSK3", "example": "我哥哥开了一家公司。", "hsk": 2 },
+      { "word": "姐姐", "pinyin": "jiějie", "gloss_fr": "grande sœur", "gloss_en": "older sister", "category": "人物 HSK3", "example": "我有一个姐姐，一个妹妹。", "hsk": 2 },
+      { "word": "弟弟", "pinyin": "dìdi", "gloss_fr": "petit frère", "gloss_en": "younger brother", "category": "人物 HSK3", "example": "哥哥比弟弟高。", "hsk": 2 },
+      { "word": "妹妹", "pinyin": "mèimei", "gloss_fr": "petite sœur", "gloss_en": "younger sister", "category": "人物 HSK3", "example": "我家有妈妈、爸爸、妹妹和我。", "hsk": 2 },
+      { "word": "丈夫", "pinyin": "zhàngfu", "gloss_fr": "mari", "gloss_en": "husband", "category": "人物 HSK3", "example": "我丈夫在医院工作。", "hsk": 2 },
+      { "word": "妻子", "pinyin": "qīzi", "gloss_fr": "épouse", "gloss_en": "wife", "category": "人物 HSK3", "example": "我妻子上班去了。", "hsk": 2 },
+      { "word": "阿姨", "pinyin": "āyí", "gloss_fr": "tante ; madame (appellation)", "gloss_en": "auntie; ma'am (form of address)", "category": "人物 HSK3", "example": "阿姨，附近有地铁站吗？", "hsk": 3 },
+      { "word": "叔叔", "pinyin": "shūshu", "gloss_fr": "oncle ; monsieur (appellation)", "gloss_en": "uncle; sir (form of address)", "category": "人物 HSK3", "example": "叔叔，你喜欢这本书吗？", "hsk": 3 },
+      { "word": "男人", "pinyin": "nánrén", "gloss_fr": "homme", "gloss_en": "man", "category": "人物 HSK3", "example": "我不认识那个男人。", "hsk": 2 },
+      { "word": "女人", "pinyin": "nǚrén", "gloss_fr": "femme", "gloss_en": "woman", "category": "人物 HSK3", "example": "那两个女人在商店买东西。", "hsk": 2 },
+      { "word": "老师", "pinyin": "lǎoshī", "gloss_fr": "professeur", "gloss_en": "teacher", "category": "人物 HSK3", "example": "那些学生不听老师讲课。", "hsk": 1 },
+      { "word": "学生", "pinyin": "xuésheng", "gloss_fr": "étudiant, élève", "gloss_en": "student", "category": "人物 HSK3", "example": "你们学校有多少学生？", "hsk": 1 },
+      { "word": "同学", "pinyin": "tóngxué", "gloss_fr": "camarade de classe", "gloss_en": "classmate", "category": "人物 HSK3", "example": "她放学后跟同学去打球。", "hsk": 1 },
+      { "word": "朋友", "pinyin": "péngyou", "gloss_fr": "ami", "gloss_en": "friend", "category": "人物 HSK3", "example": "他是我的好朋友。", "hsk": 1 },
+      { "word": "先生", "pinyin": "xiānsheng", "gloss_fr": "monsieur ; mari", "gloss_en": "Mr; husband", "category": "人物 HSK3", "example": "请问，您是白先生吗？", "hsk": 1 },
+      { "word": "同事", "pinyin": "tóngshì", "gloss_fr": "collègue", "gloss_en": "colleague", "category": "人物 HSK3", "example": "我跟同事一起吃午饭。", "hsk": 3 },
+      { "word": "小姐", "pinyin": "xiǎojiě", "gloss_fr": "mademoiselle", "gloss_en": "Miss", "category": "人物 HSK3", "example": "小姐，请问可以帮您吗？", "hsk": 1 },
+      { "word": "服务员", "pinyin": "fúwùyuán", "gloss_fr": "serveur, employé", "gloss_en": "waiter, attendant", "category": "人物 HSK3", "example": "我在饭馆做服务员。", "hsk": 2 },
+      { "word": "医生", "pinyin": "yīshēng", "gloss_fr": "médecin", "gloss_en": "doctor", "category": "人物 HSK3", "example": "他是这个医院的医生。", "hsk": 1 },
+      { "word": "经理", "pinyin": "jīnglǐ", "gloss_fr": "directeur, gérant", "gloss_en": "manager", "category": "人物 HSK3", "example": "他是我们公司的经理。", "hsk": 3 },
+      { "word": "客人", "pinyin": "kèrén", "gloss_fr": "invité, client", "gloss_en": "guest, customer", "category": "人物 HSK3", "example": "春节的时候，家里会来很多客人。", "hsk": 3 },
+      { "word": "邻居", "pinyin": "línjū", "gloss_fr": "voisin", "gloss_en": "neighbour", "category": "人物 HSK3", "example": "我跟邻居们的关系非常好。", "hsk": 3 },
+      { "word": "司机", "pinyin": "sījī", "gloss_fr": "chauffeur", "gloss_en": "driver", "category": "人物 HSK3", "example": "这位司机开出租车开了五年多了。", "hsk": 3 },
+      { "word": "校长", "pinyin": "xiàozhǎng", "gloss_fr": "directeur d'école, président d'université", "gloss_en": "head teacher, president (university)", "category": "人物 HSK3", "example": "张校长正在办公室跟老师们开会。", "hsk": 3 },
+      { "word": "关系", "pinyin": "guānxi", "gloss_fr": "relation ; concerner", "gloss_en": "relationship; to concern", "category": "人物 HSK3", "example": "这件事，跟我没关系。", "hsk": 3 }
+    ],
+    "grammar": [
+      {
+        "pattern": "把 et la négation, les modaux : 没 / 别 / 应该 / 想 + 把",
+        "explanation_fr": "La négation et les verbes modaux se placent AVANT 把, jamais devant le verbe : 他没把手机弄坏 (*他把手机没弄坏) ; 我还没把作业写完 ; 他没把他的电脑给我 ; 你别把这些钱交给他 ; 你应该把护照带来 ; 明天我得把作业交给老师 ; 我想把这张画挂在墙上. Question : 他没把东西给你吗 ?",
+        "explanation_en": "Negation and modal verbs go BEFORE 把, never before the verb: 他没把手机弄坏 (*他把手机没弄坏); 我还没把作业写完; 他没把他的电脑给我; 你别把这些钱交给他; 你应该把护照带来; 明天我得把作业交给老师; 我想把这张画挂在墙上. Question: 他没把东西给你吗?",
+        "examples": [
+          { "zh": "他没把手机弄坏。", "pinyin": "Tā méi bǎ shǒujī nònghuài.", "fr": "Il n'a pas abîmé le portable.", "en": "He didn't break the phone." },
+          { "zh": "我还没把作业写完。", "pinyin": "Wǒ hái méi bǎ zuòyè xiěwán.", "fr": "Je n'ai pas encore fini mes devoirs.", "en": "I haven't finished my homework yet." },
+          { "zh": "我想把这张画挂在房间的墙上。", "pinyin": "Wǒ xiǎng bǎ zhè zhāng huà guà zài fángjiān de qiáng shang.", "fr": "Je veux accrocher ce tableau au mur de la chambre.", "en": "I want to hang this painting on the bedroom wall." }
+        ]
+      },
+      {
+        "pattern": "Transformer une phrase en 把",
+        "explanation_fr": "Méthode : 1) repérer l'objet défini (这个项目, 那个电视机, 这个消息…) ; 2) le placer après 把 ; 3) garder après le verbe le complément (完, 上去, 给 + personne, 来…) ; 4) mettre négation / modal avant 把. 我做完了这个项目 → 我把这个项目做完了 ; 你可以告诉他这个消息吗 → 你可以把这个消息告诉他吗 ? ; 今天我没有带我的护照来 → 今天我没把我的护照带来. À partir de mots donnés : 请把茶放进杯子里 ; 你把这个字写错了 ; 他把我的书拿走了 ; 你把他带到办公室 ; 他把我的钱花完了.",
+        "explanation_en": "Method: 1) find the definite object (这个项目, 那个电视机, 这个消息…); 2) put it after 把; 3) keep the complement after the verb (完, 上去, 给 + person, 来…); 4) put any negation / modal before 把. 我做完了这个项目 → 我把这个项目做完了; 你可以告诉他这个消息吗 → 你可以把这个消息告诉他吗?; 今天我没有带我的护照来 → 今天我没把我的护照带来. From given words: 请把茶放进杯子里; 你把这个字写错了; 他把我的书拿走了; 你把他带到办公室; 他把我的钱花完了.",
+        "examples": [
+          { "zh": "你可以把这个消息告诉他吗？", "pinyin": "Nǐ kěyǐ bǎ zhège xiāoxi gàosu tā ma?", "fr": "Peux-tu lui annoncer cette nouvelle ?", "en": "Can you tell him this news?" },
+          { "zh": "他把我的钱花完了。", "pinyin": "Tā bǎ wǒ de qián huāwán le.", "fr": "Il a dépensé tout mon argent.", "en": "He spent all my money." },
+          { "zh": "图书馆已经把这些书还给我们了。", "pinyin": "Túshūguǎn yǐjīng bǎ zhèxiē shū huán gěi wǒmen le.", "fr": "La bibliothèque nous a déjà rendu ces livres.", "en": "The library has already given these books back to us." }
+        ]
+      },
+      {
+        "pattern": "Phrase ordinaire ou phrase en 把 ?",
+        "explanation_fr": "Une phrase ordinaire décrit une action : 我在食堂吃饺子 (où je mange — 在 + lieu AVANT le verbe). La phrase en 把 dit ce qui arrive à l'objet : 我把饺子放在桌子上了 (où finissent les raviolis — 在 + lieu APRÈS le verbe). Le résultat peut aussi être un état : 孩子把故事听高兴了 (l'histoire a rendu l'enfant joyeux — exemple du cours) ; 我把衣服洗干净了. Sans changement d'état de l'objet, pas de 把 : 我喜欢饺子, 我看见了他.",
+        "explanation_en": "An ordinary sentence describes an action: 我在食堂吃饺子 (where I eat — 在 + place BEFORE the verb). A 把 sentence says what happens to the object: 我把饺子放在桌子上了 (where the dumplings end up — 在 + place AFTER the verb). The result can also be a state: 孩子把故事听高兴了 (example from class); 我把衣服洗干净了. If the object doesn't change, no 把: 我喜欢饺子, 我看见了他.",
+        "examples": [
+          { "zh": "我在食堂吃饺子。", "pinyin": "Wǒ zài shítáng chī jiǎozi.", "fr": "Je mange des raviolis à la cantine.", "en": "I eat dumplings in the canteen." },
+          { "zh": "我把饺子放在桌子上了。", "pinyin": "Wǒ bǎ jiǎozi fàng zài zhuōzi shang le.", "fr": "J'ai posé les raviolis sur la table.", "en": "I put the dumplings on the table." },
+          { "zh": "你把这个字写错了。", "pinyin": "Nǐ bǎ zhège zì xiěcuò le.", "fr": "Tu as mal écrit ce caractère.", "en": "You wrote this character wrongly." }
+        ]
+      },
+      {
+        "pattern": "什么 / 谁 / 哪儿 / 怎么 / 什么时候 à sens indéfini",
+        "explanation_fr": "Dans une phrase affirmative (pas une question), les interrogatifs prennent un sens indéfini : 我不知道你想吃什么菜 (« quel plat ») ; 我不知道他早上去哪儿散步 ; 我不知道他什么时候才能回来 ; 我不知道怎么去电影院 ; 那时候人们不知道哪种草能吃 ; 让我看看冰箱里有什么 ; 这个人我好像在哪儿见过 (« quelque part »). En paire, ils se répondent : 谁会开车，谁就送你回家 (« celui qui sait conduire te ramène »).",
+        "explanation_en": "In a statement (not a question), question words become indefinite: 我不知道你想吃什么菜 (\"which dish\"); 我不知道他早上去哪儿散步; 我不知道他什么时候才能回来; 我不知道怎么去电影院; 那时候人们不知道哪种草能吃; 让我看看冰箱里有什么; 这个人我好像在哪儿见过 (\"somewhere\"). In pairs they echo each other: 谁会开车，谁就送你回家 (\"whoever can drive takes you home\").",
+        "examples": [
+          { "zh": "我不知道他什么时候才能回来。", "pinyin": "Wǒ bù zhīdào tā shénme shíhou cái néng huílai.", "fr": "Je ne sais pas quand il pourra revenir.", "en": "I don't know when he'll be able to come back." },
+          { "zh": "这个人我好像在哪儿见过。", "pinyin": "Zhège rén wǒ hǎoxiàng zài nǎr jiànguo.", "fr": "Il me semble avoir déjà vu cette personne quelque part.", "en": "I think I've seen this person somewhere." },
+          { "zh": "谁会开车，谁就送你回家。", "pinyin": "Shéi huì kāichē, shéi jiù sòng nǐ huí jiā.", "fr": "Celui qui sait conduire te ramène.", "en": "Whoever can drive will take you home." }
+        ]
+      },
+      {
+        "pattern": "什么都 / 谁都 / 哪儿都 / 怎么也 : tout, personne, nulle part",
+        "explanation_fr": "Interrogatif + 都 / 也 = « en totalité ». Affirmatif : 什么时候都可以 (n'importe quand), 这些苹果很甜，吃哪个都可以, 谁都喜欢吃好吃的东西. Avec négation : 我什么也不想做 (rien), 我谁都不喜欢 (personne), 我哪儿都不想去 (nulle part), 这个孩子怎么也不睡觉 (d'aucune façon), 上个周末我什么都没做, 他怎么也找不到他的手机. 哪个人都 / 哪个都 = n'importe lequel. L'objet se place AVANT le verbe, avec 都 / 也.",
+        "explanation_en": "Question word + 都 / 也 = \"totality\". Positive: 什么时候都可以 (any time), 这些苹果很甜，吃哪个都可以, 谁都喜欢吃好吃的东西. With a negation: 我什么也不想做 (nothing), 我谁都不喜欢 (nobody), 我哪儿都不想去 (nowhere), 这个孩子怎么也不睡觉 (no way), 上个周末我什么都没做, 他怎么也找不到他的手机. 哪个人都 / 哪个都 = any one at all. The object comes BEFORE the verb, with 都 / 也.",
+        "examples": [
+          { "zh": "上个周末，我什么都没做。", "pinyin": "Shàng ge zhōumò, wǒ shénme dōu méi zuò.", "fr": "Le week-end dernier, je n'ai rien fait.", "en": "Last weekend I didn't do anything." },
+          { "zh": "这些苹果很甜，吃哪个都可以。", "pinyin": "Zhèxiē píngguǒ hěn tián, chī nǎge dōu kěyǐ.", "fr": "Ces pommes sont très sucrées, tu peux prendre n'importe laquelle.", "en": "These apples are very sweet — you can have any of them." },
+          { "zh": "他怎么也找不到他的手机。", "pinyin": "Tā zěnme yě zhǎo bu dào tā de shǒujī.", "fr": "Il n'arrive absolument pas à retrouver son portable.", "en": "He just can't find his phone anywhere." }
+        ]
+      },
+      {
+        "pattern": "Le récit : 着, 了 et 以后才",
+        "explanation_fr": "Dans 骑马看“花”, chaque marque a son rôle. V + 着 décrit un état qui dure, une manière, le décor : 男孩子骑着马，女孩子带着花. V + 了 / résultatif marque l'événement accompli : 她把花放在鼻子前面 ; 发现了问题. 以后才 = « ce n'est qu'après que… » (plus tard que prévu) : 他们结婚以后才发现了问题. 聊得很高兴 : complément de degré. 都没发现 : négation du passé.",
+        "explanation_en": "In 骑马看“花”, each marker has a job. V + 着 describes a lasting state, a manner, the backdrop: 男孩子骑着马，女孩子带着花. V + 了 / a resultative marks the completed event: 她把花放在鼻子前面; 发现了问题. 以后才 = \"only after…\" (later than expected): 他们结婚以后才发现了问题. 聊得很高兴: degree complement. 都没发现: negated past.",
+        "examples": [
+          { "zh": "约会的时候，男孩子骑着马，女孩子带着花。", "pinyin": "Yuēhuì de shíhou, nánháizi qízhe mǎ, nǚháizi dàizhe huā.", "fr": "Au rendez-vous, le garçon était à cheval et la fille tenait des fleurs.", "en": "On the date, the boy was on horseback and the girl carried flowers." },
+          { "zh": "他们聊得很高兴，两个人都没发现问题。", "pinyin": "Tāmen liáo de hěn gāoxìng, liǎng ge rén dōu méi fāxiàn wèntí.", "fr": "Ils ont bavardé joyeusement ; aucun des deux n'a vu le problème.", "en": "They chatted happily; neither of them noticed the problem." },
+          { "zh": "他们结婚以后才发现了问题。", "pinyin": "Tāmen jiéhūn yǐhòu cái fāxiànle wèntí.", "fr": "Ce n'est qu'après leur mariage qu'ils ont découvert le problème.", "en": "Only after they married did they discover the problem." }
+        ]
+      },
+      {
+        "pattern": "Expliquer une recette : 先…再…, 把, 一…就, 要是不…",
+        "explanation_fr": "Le texte 你会包饺子吗 ? enchaîne les structures du semestre : 先把饺子皮儿准备好 (先 + 把) ; 先捏中间，再捏两边 (先…再…) ; 不要放得太多 (degré au négatif) ; 一定要捏紧了 ; 要是不捏紧，一煮就破了 (condition + 一…就) ; 水开了，再把饺子放进去 (directionnel) ; 等饺子都浮上来了，就熟了 (等… 就…). Réutilisez-les pour expliquer comment faire n'importe quoi.",
+        "explanation_en": "The text 你会包饺子吗? chains the term's structures: 先把饺子皮儿准备好 (先 + 把); 先捏中间，再捏两边 (先…再…); 不要放得太多 (negative degree); 一定要捏紧了; 要是不捏紧，一煮就破了 (condition + 一…就); 水开了，再把饺子放进去 (directional); 等饺子都浮上来了，就熟了 (等… 就…). Reuse them to explain how to do anything.",
+        "examples": [
+          { "zh": "先捏中间，再捏两边，就包好了。", "pinyin": "Xiān niē zhōngjiān, zài niē liǎngbiān, jiù bāohǎo le.", "fr": "On pince d'abord le milieu, puis les deux côtés, et c'est fait.", "en": "Pinch the middle first, then both sides, and it's done." },
+          { "zh": "要是不捏紧，一煮就破了。", "pinyin": "Yàoshi bù niējǐn, yì zhǔ jiù pò le.", "fr": "Si on ne pince pas bien, ils éclatent dès qu'on les fait cuire.", "en": "If you don't pinch them tight, they burst as soon as you boil them." },
+          { "zh": "等饺子都浮上来了，就熟了。", "pinyin": "Děng jiǎozi dōu fú shànglai le, jiù shú le.", "fr": "Quand tous les raviolis remontent à la surface, ils sont cuits.", "en": "Once all the dumplings float up, they're done." }
         ]
       }
     ]

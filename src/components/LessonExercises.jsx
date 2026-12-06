@@ -1428,6 +1428,7 @@ function ExerciseCard({ exercise, state, onAnswer }) {
     case 'open-answer': return <OpenAnswer ex={exercise} state={state} onAnswer={onAnswer} />;
     case 'dnd-fill': return <DndFill ex={exercise} state={state} onAnswer={onAnswer} />;
     case 'hanzi-write': return <HanziWrite ex={exercise} state={state} onAnswer={onAnswer} />;
+    case 'connect': return <ConnectExercise ex={exercise} state={state} onAnswer={onAnswer} />;
     default: return null;
   }
 }
@@ -1590,7 +1591,7 @@ function ReadingMCQ({ ex, state, onAnswer }) {
   const handlePick = (opt) => { if (state !== 'answering') return; onAnswer(opt === ex.correct); };
   return (
     <div className="text-center">
-      <p className="text-xs text-muted mb-1 uppercase tracking-wider">Compréhension du texte · Reading</p>
+      <p className="text-xs text-muted mb-1 uppercase tracking-wider">Compréhension du texte · Reading{ex.part ? ` · question ${ex.part}` : ''}</p>
       {ex.passage && (
         <p className="text-left text-base hanzi-display leading-loose bg-border/20 rounded-xl p-4 mb-4"><Zh text={ex.passage} /></p>
       )}
@@ -1658,8 +1659,12 @@ function OrderExercise({ ex, state, onAnswer }) {
   return (
     <div className="text-center">
       <p className="text-xs text-muted mb-1 uppercase tracking-wider">Remettez dans l'ordre · Put in order</p>
-      <p className={`text-base font-medium ${ex.en ? 'mb-0.5' : 'mb-6'}`}>{ex.fr}</p>
-      {ex.en && <p className="text-sm text-muted/70 italic mb-6">{ex.en}</p>}
+      {ex.hideFr && state === 'answering'
+        ? <p className="text-sm text-muted italic mb-6">Traduction masquée : formez une phrase correcte. <span className="opacity-70">Translation hidden: build a correct sentence.</span></p>
+        : <>
+          <p className={`text-base font-medium ${ex.en ? 'mb-0.5' : 'mb-6'}`}>{ex.fr}</p>
+          {ex.en && <p className="text-sm text-muted/70 italic mb-6">{ex.en}</p>}
+        </>}
 
       <div className={`flex flex-wrap gap-2 justify-center min-h-[56px] p-3 rounded-xl border-2 mb-4 transition-colors ${
         state === 'correct' ? 'bg-success/10 border-success/40' :
@@ -1694,7 +1699,8 @@ function OrderExercise({ ex, state, onAnswer }) {
       )}
 
       {state !== 'answering' && (
-        <Feedback correct={state === 'correct'} answer={ex.answer} explanation_fr={ex.explanation_fr} explanation_en={ex.explanation_en} />
+        <Feedback correct={state === 'correct'} answer={ex.answer} extra={ex.alts?.length ? `Aussi correct · Also correct : ${ex.alts.join(' / ')}` : null}
+          explanation_fr={ex.explanation_fr} explanation_en={ex.explanation_en} />
       )}
     </div>
   );
@@ -1732,9 +1738,18 @@ function GrammarMCQ({ ex, state, onAnswer }) {
   );
 }
 
+// One slot per blank: an item has one blank (`answer`) or several (`answers`, in order).
+function dndBlanks(items) {
+  return items.flatMap((it, i) => (it.answers || [it.answer]).map((answer, k) => ({
+    item: i, answer, accept: it.answers ? (it.accept?.[k] || []) : (it.accept || []),
+  })));
+}
+
 function DndFill({ ex, state, onAnswer }) {
   const tiles = useMemo(() => ex.bank.map((text, id) => ({ id, text })), [ex]);
-  const [slots, setSlots] = useState(() => ex.items.map(() => null));
+  const blanks = useMemo(() => dndBlanks(ex.items), [ex]);
+  const firstBlank = useMemo(() => ex.items.map((_, i) => blanks.findIndex(b => b.item === i)), [ex, blanks]);
+  const [slots, setSlots] = useState(() => blanks.map(() => null));
   const [selected, setSelected] = useState(null);
   const [dragOver, setDragOver] = useState(null);
   const [ghost, setGhost] = useState(null);
@@ -1776,9 +1791,9 @@ function DndFill({ ex, state, onAnswer }) {
 
   const placedIds = new Set(slots.filter(v => v !== null));
   const free = tiles.filter(t => !placedIds.has(t.id));
-  const isRight = (i) => {
-    const t = slots[i] === null ? null : tiles[slots[i]].text;
-    return t !== null && (t === ex.items[i].answer || (ex.items[i].accept || []).includes(t));
+  const isRight = (b) => {
+    const t = slots[b] === null ? null : tiles[slots[b]].text;
+    return t !== null && (t === blanks[b].answer || blanks[b].accept.includes(t));
   };
 
   const place = (slotIdx, tileId) => {
@@ -1792,10 +1807,31 @@ function DndFill({ ex, state, onAnswer }) {
     setSlots(prev => prev.map((v, i) => (i === slotIdx ? null : v)));
   };
   const check = () => {
-    const right = ex.items.filter((_, i) => isRight(i)).length;
-    onAnswer(right / ex.items.length);
+    const right = blanks.filter((_, b) => isRight(b)).length;
+    onAnswer(right / blanks.length);
   };
-  const rightCount = ex.items.filter((_, i) => isRight(i)).length;
+  const rightCount = blanks.filter((_, b) => isRight(b)).length;
+  const renderSlot = (b) => {
+    const filled = slots[b] !== null;
+    const ok = done && isRight(b);
+    return (
+      <span key={`slot-${b}`}>
+        <span data-slot={b}
+          onClick={() => (filled ? clearSlot(b) : place(b, selected))}
+          role="button" tabIndex={done ? -1 : 0}
+          onKeyDown={(e) => { if (e.key !== 'Enter') return; if (filled) clearSlot(b); else place(b, selected); }}
+          className={`inline-flex items-center justify-center min-w-[2.6em] mx-1 px-2 rounded-md border-2 align-middle transition-colors ${
+            done ? (ok ? 'border-success text-success' : 'border-primary text-primary line-through decoration-1')
+              : dragOver === b ? 'border-accent bg-accent/10'
+              : filled ? 'border-accent text-accent cursor-pointer'
+              : selected !== null ? 'border-dashed border-accent cursor-pointer' : 'border-dashed border-border'
+          }`}>
+          {filled ? tiles[slots[b]].text : '　'}
+        </span>
+        {done && !ok && <span className="text-success font-medium mr-1"><Zh text={blanks[b].answer} /></span>}
+      </span>
+    );
+  };
 
   return (
     <div>
@@ -1824,9 +1860,9 @@ function DndFill({ ex, state, onAnswer }) {
 
       <ol className="space-y-2">
         {ex.items.map((item, i) => {
-          const [before, after] = item.sentence.split('___');
-          const filled = slots[i] !== null;
-          const ok = done && isRight(i);
+          const pieces = item.sentence.split('___');
+          const own = blanks.map((bl, b) => (bl.item === i ? b : -1)).filter(b => b >= 0);
+          const ok = done && own.every(isRight);
           return (
             <li key={i} className={`rounded-xl px-3 py-2 border ${
               done ? (ok ? 'border-success/40 bg-success/5' : 'border-primary/40 bg-primary/5') : 'border-border bg-white/60'
@@ -1834,21 +1870,12 @@ function DndFill({ ex, state, onAnswer }) {
               <div className="flex items-baseline gap-2">
                 <span className="text-xs text-muted tabular-nums w-5 shrink-0">{i + 1}.</span>
                 <p className="hanzi-display text-lg leading-loose flex-1">
-                  <Zh text={before} />
-                  <span data-slot={i}
-                    onClick={() => (filled ? clearSlot(i) : place(i, selected))}
-                    role="button" tabIndex={done ? -1 : 0}
-                    onKeyDown={(e) => { if (e.key !== 'Enter') return; if (filled) clearSlot(i); else place(i, selected); }}
-                    className={`inline-flex items-center justify-center min-w-[2.6em] mx-1 px-2 rounded-md border-2 align-middle transition-colors ${
-                      done ? (ok ? 'border-success text-success' : 'border-primary text-primary line-through decoration-1')
-                        : dragOver === i ? 'border-accent bg-accent/10'
-                        : filled ? 'border-accent text-accent cursor-pointer'
-                        : selected !== null ? 'border-dashed border-accent cursor-pointer' : 'border-dashed border-border'
-                    }`}>
-                    {filled ? tiles[slots[i]].text : '　'}
-                  </span>
-                  {done && !ok && <span className="text-success font-medium mr-1"><Zh text={item.answer} /></span>}
-                  <Zh text={after} />
+                  {pieces.map((piece, k) => (
+                    <span key={k}>
+                      {piece && <Zh text={piece} />}
+                      {k < pieces.length - 1 && renderSlot(firstBlank[i] + k)}
+                    </span>
+                  ))}
                 </p>
               </div>
               {done && (item.explanation_fr || item.explanation_en) && (
@@ -1875,8 +1902,101 @@ function DndFill({ ex, state, onAnswer }) {
         </button>
       )}
       {done && (
-        <Feedback correct={state === 'correct'} answer={`${rightCount} / ${ex.items.length}`} />
+        <Feedback correct={state === 'correct'} answer={`${rightCount} / ${blanks.length}`} />
       )}
+    </div>
+  );
+}
+
+// Final exam, section 4: join the given sentences with the right connector (tiles, or typed).
+const normConnect = (s) => s.replace(/[\s。？！，、；：?!,.“”"'‘’…]/g, '');
+
+function ConnectExercise({ ex, state, onAnswer }) {
+  const [typing, setTyping] = useState(false);
+  const [input, setInput] = useState('');
+  const [hint, setHint] = useState(false);
+  const [placed, setPlaced] = useState([]);
+  const [available, setAvailable] = useState(() => ex.chunks.map((c, i) => ({ id: i, text: c })));
+  const done = state !== 'answering';
+
+  const move = (item, from) => {
+    if (done) return;
+    if (from === 'available') {
+      setAvailable(prev => prev.filter(i => i.id !== item.id));
+      setPlaced(prev => [...prev, item]);
+    } else {
+      setPlaced(prev => prev.filter(i => i.id !== item.id));
+      setAvailable(prev => [...prev, item]);
+    }
+  };
+  const user = typing ? input : placed.map(i => i.text).join('');
+  const check = () => onAnswer([ex.answer, ...(ex.alts || [])].some(a => normConnect(user) === normConnect(a)));
+
+  return (
+    <div className="text-center">
+      <p className="text-xs text-muted mb-1 uppercase tracking-wider">连词 — Reliez les phrases · Join the sentences</p>
+      <div className="flex flex-wrap items-center justify-center gap-2 mb-3">
+        {ex.parts.map((p, i) => (
+          <span key={i} className="flex items-center gap-2">
+            {i > 0 && <span className="text-muted">/</span>}
+            <span className="px-3 py-1.5 rounded-lg bg-border/30 hanzi-display text-lg"><Zh text={p} /></span>
+          </span>
+        ))}
+      </div>
+      {ex.list && (
+        <p className="text-xs text-muted mb-1">Connecteurs de la section · Section connectors : <span className="hanzi-display text-ink">{ex.list.join(' · ')}</span></p>
+      )}
+      {!done && (hint
+        ? <p className="text-sm text-accent mb-4 hanzi-display">{ex.connector.label} — {ex.connector.fr} <span className="italic opacity-70">· {ex.connector.en}</span></p>
+        : <button onClick={() => setHint(true)} className="text-xs text-accent hover:underline mb-4">Indice : quel connecteur ? · Hint</button>)}
+
+      {!typing ? (<>
+        <div className={`flex flex-wrap gap-2 justify-center min-h-[56px] p-3 rounded-xl border-2 mb-4 transition-colors ${
+          state === 'correct' ? 'bg-success/10 border-success/40' : state === 'wrong' ? 'bg-primary/10 border-primary/40' : 'bg-border/20 border-dashed border-border'
+        }`}>
+          {placed.length === 0 && <span className="text-muted text-sm self-center">Cliquez les morceaux · Tap the pieces</span>}
+          {placed.map(item => (
+            <button key={item.id} onClick={() => move(item, 'placed')} disabled={done}
+              className="px-3 py-2 bg-white shadow-sm border border-border rounded-lg font-medium hanzi-display text-lg hover:bg-primary-light transition-colors">
+              <Zh text={item.text} gloss={false} />
+            </button>
+          ))}
+        </div>
+        {!done && (
+          <div className="flex flex-wrap gap-2 justify-center min-h-[44px] mb-2">
+            {available.map(item => (
+              <button key={item.id} onClick={() => move(item, 'available')}
+                className="px-3 py-2 bg-surface-alt border border-border rounded-lg font-medium hanzi-display text-lg hover:border-accent/50 hover:bg-accent/5 transition-colors">
+                <Zh text={item.text} gloss={false} />
+              </button>
+            ))}
+          </div>
+        )}
+        {!done && <p className="text-xs text-muted mb-4">Certains morceaux sont en trop. <span className="italic opacity-70">Some pieces are extra.</span></p>}
+      </>) : (
+        !done && <input type="text" value={input} onChange={e => setInput(e.target.value)} autoFocus
+          onKeyDown={(e) => { if (e.key === 'Enter' && input.trim()) check(); }}
+          placeholder="Écrivez la phrase complète…"
+          className="w-full mb-4 px-4 py-3 rounded-xl border border-border bg-white focus:border-accent focus:outline-none text-center text-lg hanzi-display" />
+      )}
+
+      {!done && (
+        <div className="space-y-2">
+          <button onClick={check} disabled={!normConnect(user)}
+            className="w-full py-3 bg-ink text-white rounded-xl font-medium hover:bg-ink/90 transition-colors disabled:opacity-40">
+            Vérifier
+          </button>
+          <button onClick={() => setTyping(t => !t)} className="text-xs text-accent hover:underline">
+            {typing ? 'Revenir aux étiquettes · Use tiles' : 'Écrire au clavier (comme à l\'examen) · Type it'}
+          </button>
+        </div>
+      )}
+      {done && (<>
+        {typing && <p className="text-sm text-muted mt-2">Votre réponse : <span className="hanzi-display text-ink">{input}</span></p>}
+        <Feedback correct={state === 'correct'} answer={ex.answer}
+          extra={`${ex.connector.label} — ${ex.connector.fr}${ex.alts?.length ? ` · Aussi correct : ${ex.alts.join(' / ')}` : ''}`}
+          explanation_fr={ex.fr} explanation_en={ex.en} />
+      </>)}
     </div>
   );
 }
@@ -1933,7 +2053,9 @@ function HanziWrite({ ex, state, onAnswer }) {
       <p className="text-xs text-muted mb-1 uppercase tracking-wider">汉字 — Écrivez de mémoire · Write from memory</p>
       {contextParts ? (
         <p className="text-xl hanzi-display font-medium leading-relaxed mb-4">
-          {contextParts[0]}<span className="text-accent">□（{ex.contextPinyin || ex.pinyin}）</span>{contextParts.slice(1).join('___')}
+          {contextParts.map((part, i) => (
+            <span key={i}>{part}{i < contextParts.length - 1 && <span className="text-accent">□（{ex.contextPinyin || ex.pinyin}）</span>}</span>
+          ))}
         </p>
       ) : (<>
         <p className="text-3xl hanzi-display font-medium mb-1">{prompt}</p>
@@ -1961,7 +2083,7 @@ function HanziWrite({ ex, state, onAnswer }) {
       ) : (
         <>
           <button onClick={replay} className="mt-3 text-sm text-accent hover:underline">Revoir l'ordre des traits</button>
-          <Feedback correct={state === 'correct'} answer={ex.context ? ex.context.replace('___', ex.char) : `${ex.char} — ${ex.word}`}
+          <Feedback correct={state === 'correct'} answer={ex.context ? ex.context.split('___').join(ex.char) : `${ex.char} — ${ex.word}`}
             extra={mistakes === null ? 'Réponse montrée.' : `${mistakes} erreur${mistakes > 1 ? 's' : ''} de trait${hintedRef.current ? ' · indice utilisé' : ''}`}
             explanation_fr={[ex.parts && `${ex.char} = ${ex.parts}`, ex.sentence].filter(Boolean).join(' · ')}
             explanation_en={ex.en} />

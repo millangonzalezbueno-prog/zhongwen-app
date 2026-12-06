@@ -2,6 +2,8 @@ import {
   HANZI, CLASSIFIERS, WORD_BANKS, GRAMMAR_FILLS, GRAMMAR_MCQ, ERROR_CORRECTIONS,
   ORDERS, TRANSLATIONS, READINGS, OPEN_QUESTIONS, L05_TRUE_FALSE, TOPICS,
 } from '../data/examPrep.js';
+import { FINAL_ORDERS, FINAL_BANKS, FINAL_READINGS, CONNECTORS, CONNECT_ITEMS, HANZI_CONTEXTS } from '../data/finalExam.js';
+import { contextPinyin } from './gloss.js';
 
 export function shuffle(arr) {
   const a = [...arr];
@@ -67,11 +69,16 @@ export function hanziWrite(h) {
   return { type: 'hanzi-write', ...h };
 }
 
-// The character to write inside its example sentence, as on the 14 October paper.
-export function hanziInContext(h) {
-  const reading = h.pinyin.split(' / ')[0];
-  return { type: 'hanzi-write', ...h, context: h.sentence.replace(h.char, '___'), contextPinyin: reading };
+// The character to write inside a sentence, from its pinyin (format of both exams). With `vary`,
+// the sentence is drawn from the extra contexts too; the reading is the one used in that sentence.
+export function hanziInContext(h, { vary = false } = {}) {
+  const pool = [[h.sentence], ...(vary ? HANZI_CONTEXTS[h.char] || [] : [])];
+  const [sentence, py] = pool[Math.floor(Math.random() * pool.length)];
+  const idx = sentence.indexOf(h.char);
+  const reading = py || (sentence === h.sentence ? h.pinyin.split(' / ')[0] : contextPinyin(sentence)[idx]) || h.pinyin.split(' / ')[0];
+  return { type: 'hanzi-write', ...h, context: sentence.split(h.char).join('___'), contextPinyin: reading };
 }
+const hanziVaried = (h) => hanziInContext(h, { vary: true });
 
 export function vocabMcq(lessons, n) {
   const pool = lessons.flatMap(l => l.vocab.map(v => ({ ...v, lesson: l.id })))
@@ -307,24 +314,115 @@ export function lessonFromBank(lesson) {
   const own = (q) => q.l === lesson.id;
   const chars = (lesson.hanzi || []).map(ch => HANZI.find(h => h.char === ch)).filter(Boolean);
   const banks = WORD_BANKS.filter(own);
+  const finalBanks = FINAL_BANKS.filter(own);
+  const finalReadings = FINAL_READINGS.filter(own);
   return {
     rounds: [
       { title: 'Évaluation', subtitle: 'Vocabulaire et textes', exercises: shuffle([
         ...vocabMcq([lesson], 6),
         ...pick(READINGS.filter(own), 3),
+        ...(finalReadings.length ? readingQuestions(pick(finalReadings, 1)[0]) : []),
       ]) },
       { title: 'Renforcement', subtitle: 'Grammaire de la leçon', exercises: shuffle([
         ...pick(GRAMMAR_FILLS.filter(own), 8).map(prepOptions),
         ...pick(ERROR_CORRECTIONS.filter(own), 3),
         ...(banks.length ? [wordBankDnd(pick(banks, 1)[0])] : []),
+        ...(finalBanks.length ? [finalBankDnd(pick(finalBanks, 1)[0])] : []),
         ...pick(chars, 2).map(hanziInContext),
       ]) },
       { title: 'Défi', subtitle: 'Ordre, traduction, production', exercises: shuffle([
         ...pick(ORDERS.filter(own), 4).map(prepOrder),
+        ...pick(FINAL_ORDERS.filter(own), 2).map(prepFinalOrder),
         ...pick(GRAMMAR_MCQ.filter(own), 3).map(prepOptions),
         ...pick(TRANSLATIONS.filter(own), 3),
         ...pick(OPEN_QUESTIONS.filter(own), 1),
       ]) },
     ].filter(r => r.exercises.length > 0),
   };
+}
+
+// ---------- Examen de fin de semestre (期末考试) ----------
+
+const lessonNum = (q) => Number((q.l || 'L00').slice(1));
+
+// 选词填空 with several blanks per sentence: the bank holds every answer once.
+export function finalBankDnd(set, label = '选词填空') {
+  return {
+    type: 'dnd-fill',
+    label: `${label} — ${set.title}`,
+    instruction: 'Six mots, chacun une seule fois ; certaines phrases ont plusieurs blancs.',
+    instruction_en: `${set.title_en && !set.example ? set.title_en + ' — ' : ''}Six words, each used once; some sentences have several blanks.`,
+    items: shuffle(set.items),
+    bank: shuffle(set.items.flatMap(i => i.answers)),
+  };
+}
+
+const readingQuestions = (p) => p.questions.map((q, i) => ({
+  type: 'reading-mcq', topic: 'final-reading', l: p.l, passage: p.passage, ...q, options: shuffle(q.options), part: `${i + 1} / ${p.questions.length}`,
+}));
+
+// Section 4: the connector tiles of the answer, plus the pieces of another connector as distractors.
+export function connectExercise(item, list) {
+  const conn = CONNECTORS.find(c => c.id === item.c);
+  const others = CONNECTORS.filter(c => c.id !== item.c && c.pieces.some(p => !conn.pieces.includes(p)));
+  const other = pick(others, 1)[0];
+  const distractors = other.pieces.filter(p => !conn.pieces.includes(p));
+  return { type: 'connect', topic: 'final-connect', ...item, connector: conn, list, chunks: shuffle([...item.chunks, ...distractors]) };
+}
+
+const prepFinalOrder = (q) => ({ ...q, chunks: shuffle(q.chunks) });
+
+// One connector of each kind, n kinds.
+function connectSet(n) {
+  const kinds = pick(CONNECTORS, n);
+  const list = kinds.map(k => k.label);
+  return kinds.map(k => connectExercise(pick(CONNECT_ITEMS.filter(i => i.c === k.id), 1)[0], list));
+}
+
+function finalHanzi(n, nRecent) {
+  const recent = pick(HANZI.filter(h => h.week >= 12), nRecent);
+  const older = pick(HANZI.filter(h => h.week < 12), n - nRecent);
+  return shuffle([...recent, ...older]).map(hanziVaried);
+}
+
+// Mock paper in the format given in class: 6 / 6 / 8 / 5 / 5 items for 3 / 3 / 4 / 5 / 5 points.
+export function finalExam() {
+  const recent = (q) => lessonNum(q) >= 12;
+  return {
+    timeLimit: 60,
+    rounds: [
+      { title: '1 — 完成句子', subtitle: 'Remettez les mots dans l\'ordre (6 phrases)', subtitle_en: 'Put the words in order (6 sentences)', points: 3,
+        exercises: shuffle([...pick(FINAL_ORDERS.filter(recent), 3), ...pick(FINAL_ORDERS.filter(q => !recent(q)), 3)]).map(prepFinalOrder) },
+      { title: '2 — 选词填空', subtitle: 'Six mots, plusieurs blancs possibles par phrase', subtitle_en: 'Six words, sometimes several blanks per sentence', points: 3,
+        exercises: [finalBankDnd(pick(FINAL_BANKS, 1)[0])] },
+      { title: '3 — 阅读，回答问题', subtitle: '4 textes, 8 questions', subtitle_en: '4 texts, 8 questions', points: 4,
+        exercises: pick(FINAL_READINGS, 4).flatMap(readingQuestions) },
+      { title: '4 — 用适当的连词连接所给的句子', subtitle: 'Reliez les phrases (5 connecteurs)', subtitle_en: 'Join the sentences (5 connectors)', points: 5,
+        exercises: connectSet(5) },
+      { title: '5 — 用汉字填空', subtitle: 'Écrivez le caractère d\'après le pinyin (5 caractères)', subtitle_en: 'Write the character from its pinyin (5 characters)', points: 5,
+        exercises: finalHanzi(5, 2) },
+    ],
+  };
+}
+
+export const FINAL_DRILLS = [
+  { id: 'order', zh: '完成句子', fr: 'Ordre des mots', en: 'Word order', n: 10 },
+  { id: 'bank', zh: '选词填空', fr: 'Banques de six mots', en: 'Six-word banks', n: 3 },
+  { id: 'reading', zh: '阅读', fr: 'Lecture', en: 'Reading', n: 10 },
+  { id: 'connect', zh: '连词', fr: 'Connecteurs', en: 'Connectors', n: 11 },
+  { id: 'hanzi', zh: '汉字', fr: 'Caractères en contexte', en: 'Characters in context', n: 10 },
+];
+
+export function finalDrill(section) {
+  const d = FINAL_DRILLS.find(x => x.id === section);
+  let exercises = [];
+  switch (section) {
+    case 'order': exercises = pick(FINAL_ORDERS, 10).map(prepFinalOrder); break;
+    case 'bank': exercises = pick(FINAL_BANKS, 3).map(s => finalBankDnd(s)); break;
+    case 'reading': exercises = pick(FINAL_READINGS, 5).flatMap(readingQuestions); break;
+    case 'connect': exercises = connectSet(CONNECTORS.length); break;
+    case 'hanzi': exercises = finalHanzi(10, 5); break;
+    default: break;
+  }
+  return { rounds: [{ title: `${d.zh} — ${d.fr}`, subtitle: 'Entraînement au format de l\'examen final', subtitle_en: `${d.en} — final-exam format`, exercises }] };
 }

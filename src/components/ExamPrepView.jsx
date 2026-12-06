@@ -3,11 +3,14 @@ import LessonExercises from './LessonExercises';
 import Zh from './Zh';
 import HanziStudio from './HanziStudio';
 import { EXAM_DATE, HANZI, TOPICS } from '../data/examPrep';
-import { mockExam, topicSession, mistakesSession, shuffle } from '../lib/examSessions';
+import { mockExam, topicSession, mistakesSession, shuffle, finalExam, finalDrill, FINAL_DRILLS } from '../lib/examSessions';
+import { FINAL_FORMAT, FINAL_WEIGHTS } from '../data/finalExam';
+import { HSK3 } from '../data/hsk3';
 
 const CHECK_KEY = 'zw-exam-checklist-v1';
 const MISTAKES_KEY = 'zw-exam-mistakes-v1';
 const HISTORY_KEY = 'zw-exam-history-v1';
+const FINAL_HISTORY_KEY = 'zw-final-history-v1';
 
 function loadJson(key, fallback) {
   try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; }
@@ -37,7 +40,8 @@ function useMistakes() {
 }
 
 const TABS = [
-  { id: 'exam', label: 'Examen blanc', en: 'Mock exam' },
+  { id: 'final', label: 'Examen final', en: 'Final exam' },
+  { id: 'exam', label: 'Partiel (oct.)', en: 'Midterm format' },
   { id: 'train', label: 'Entraînement', en: 'Practice' },
   { id: 'hanzi', label: '汉字 à tracer', en: 'Characters' },
   { id: 'mistakes', label: 'Mes erreurs', en: 'My mistakes' },
@@ -45,8 +49,10 @@ const TABS = [
 ];
 
 export default function ExamPrepView({ data }) {
-  const [tab, setTab] = useState('exam');
+  const [tab, setTab] = useState('final');
+  const [trainTopic, setTrainTopic] = useState(null);
   const mistakes = useMistakes();
+  const openTopic = (id) => { setTrainTopic(id); setTab('train'); };
   const today = new Date();
   today.setHours(0, 0, 0, 0);
   const daysLeft = Math.round((EXAM_DATE - today) / 86400000);
@@ -55,21 +61,21 @@ export default function ExamPrepView({ data }) {
     <div>
       <div className="mb-6">
         <p className="text-xs font-semibold text-primary uppercase tracking-wider mb-1">
-          {daysLeft >= 0 ? 'Examen — semaines 1 à 5 · 1 heure' : `Révisions — ${data.lessons.length} leçons`}
+          {daysLeft >= 0 ? 'Examen — semaines 1 à 5 · 1 heure' : `期末考试 · Fin de semestre — ${data.lessons.length} leçons`}
         </p>
-        <h2 className="text-2xl font-semibold">{daysLeft >= 0 ? 'Préparation à l\'examen du 14 octobre' : 'Révisions & entraînement'}</h2>
-        <p className="text-sm text-muted/70 italic">{daysLeft >= 0 ? 'Preparing for the 14 October exam' : 'Revision & practice'}</p>
+        <h2 className="text-2xl font-semibold">{daysLeft >= 0 ? 'Préparation à l\'examen du 14 octobre' : 'Révisions & examen final'}</h2>
+        <p className="text-sm text-muted/70 italic">{daysLeft >= 0 ? 'Preparing for the 14 October exam' : 'Revision & final exam'}</p>
         <p className="text-sm text-muted">
           Leçons L01 à L{String(data.lessons.length).padStart(2, '0')} et les {HANZI.length} caractères à savoir écrire
           {daysLeft >= 0 && <> ·{' '}
             <span className={`font-semibold ${daysLeft <= 3 ? 'text-primary' : 'text-accent'}`}>
               {daysLeft > 0 ? `J-${daysLeft}` : 'c\'est aujourd\'hui !'}
             </span></>}
-          {daysLeft < 0 && ' · le sujet blanc suit le format du partiel du 14 octobre'}
+          {daysLeft < 0 && ' · l\'examen final blanc suit le format présenté en cours'}
         </p>
         <p className="text-sm text-muted/70 italic">
           Lessons L01 to L{String(data.lessons.length).padStart(2, '0')} and the {HANZI.length} characters to write
-          {daysLeft < 0 && ' · the mock exam follows the format of the 14 October midterm'}
+          {daysLeft < 0 && ' · the mock final follows the format shown in class'}
         </p>
       </div>
 
@@ -89,11 +95,153 @@ export default function ExamPrepView({ data }) {
         ))}
       </div>
 
+      {tab === 'final' && <FinalExamTab onResult={mistakes.onResult} onTopic={openTopic} />}
       {tab === 'exam' && <MockExamTab lessons={data.lessons} onResult={mistakes.onResult} />}
-      {tab === 'train' && <TrainingTab lessons={data.lessons} onResult={mistakes.onResult} />}
+      {tab === 'train' && <TrainingTab key={trainTopic || 'none'} initialTopic={trainTopic} lessons={data.lessons} onResult={mistakes.onResult} />}
       {tab === 'hanzi' && <HanziStudio onResult={mistakes.onResult} />}
       {tab === 'mistakes' && <MistakesTab mistakes={mistakes} />}
       {tab === 'program' && <ProgramTab lessons={data.lessons} />}
+    </div>
+  );
+}
+
+// ---------- Examen final (format donné en cours) ----------
+
+const NEW_TOPICS = ['dede', 'ba', 'chule'];
+
+function FinalExamTab({ onResult, onTopic }) {
+  const [mode, setMode] = useState(null); // null | 'exam' | drill id
+  const [runId, setRunId] = useState(0);
+  const [running, setRunning] = useState(false);
+  const [history, setHistory] = useState(() => loadJson(FINAL_HISTORY_KEY, []));
+  const build = useCallback(() => (mode === 'exam' ? finalExam() : finalDrill(mode)), [mode]);
+
+  const start = (m) => { setMode(m); setRunId(r => r + 1); setRunning(m === 'exam'); };
+  const onFinish = useCallback((summary) => {
+    setRunning(false);
+    if (mode !== 'exam' || summary.score === null) return;
+    setHistory(prev => {
+      const next = [{ at: Date.now(), score: Math.round(summary.score * 2) / 2, rounds: summary.rounds.map(r => Math.round((r.total ? r.correct / r.total : 0) * 100)) }, ...prev].slice(0, 20);
+      saveJson(FINAL_HISTORY_KEY, next);
+      return next;
+    });
+  }, [mode]);
+
+  if (mode) {
+    const drill = FINAL_DRILLS.find(d => d.id === mode);
+    return (
+      <div>
+        {mode === 'exam' && <ExamTimer key={`ftimer-${runId}`} minutes={60} running={running} />}
+        <div className="flex items-center justify-between mb-3">
+          <button onClick={() => { setMode(null); setRunning(false); }} className="text-sm text-accent hover:underline">&larr; Examen final</button>
+          <p className="text-sm font-medium hanzi-display">{mode === 'exam' ? '期末考试 — sujet blanc' : `${drill.zh} · ${drill.fr}`}</p>
+          <button onClick={() => start(mode)} className="text-sm text-accent hover:underline">{mode === 'exam' ? 'Nouveau sujet ↻' : 'Nouvelle série ↻'}</button>
+        </div>
+        <LessonExercises key={`final-${mode}-${runId}`} buildSession={build} onResult={onResult} onFinish={onFinish} />
+      </div>
+    );
+  }
+
+  const best = history.length ? Math.max(...history.map(h => h.score)) : null;
+  return (
+    <div className="max-w-2xl mx-auto space-y-4">
+      <div className="bg-surface-alt border border-border rounded-2xl p-6">
+        <p className="text-xs font-semibold text-primary uppercase tracking-wider mb-1">期末考试 · Test de fin de semestre · 30 %</p>
+        <h3 className="font-semibold text-lg mb-1">Sujet blanc au format de l'examen final</h3>
+        <p className="text-sm text-muted/70 italic mb-3">Mock paper in the final-exam format</p>
+        <p className="text-sm text-muted mb-1">Cinq sections, 20 points, comme sur la diapositive « 期末考试 » du cours. Toutes les leçons (L01 à L14) ; les phrases sont tirées au hasard d'une banque inspirée du vocabulaire du semestre.</p>
+        <p className="text-sm text-muted/70 italic mb-4">Five sections, 20 points, as on the 期末考试 slide from class. All lessons (L01 to L14); sentences are drawn at random from a bank built on the term's vocabulary.</p>
+        <table className="w-full text-sm mb-4">
+          <thead>
+            <tr className="text-xs text-muted uppercase tracking-wider">
+              <th className="text-left font-semibold pb-1" colSpan={2}>Section</th>
+              <th className="text-right font-semibold pb-1">Format</th>
+              <th className="text-right font-semibold pb-1">Points</th>
+            </tr>
+          </thead>
+          <tbody>
+            {FINAL_FORMAT.map((f, i) => (
+              <tr key={f.zh} className="border-t border-border/60">
+                <td className="py-2 pr-2 text-muted tabular-nums align-top">{i + 1}</td>
+                <td className="py-2 pr-3"><span className="font-medium hanzi-display">{f.zh}</span><span className="block text-xs text-muted">{f.fr}</span><span className="block text-xs text-muted/70 italic">{f.en}</span></td>
+                <td className="py-2 text-right text-xs align-top whitespace-nowrap">{f.n}<span className="block text-muted/70 italic">{f.n_en}</span></td>
+                <td className="py-2 text-right tabular-nums align-top font-medium">{f.pts}</td>
+              </tr>
+            ))}
+            <tr className="border-t border-border">
+              <td colSpan={3} className="py-2 text-right text-xs text-muted uppercase tracking-wider">Total</td>
+              <td className="py-2 text-right tabular-nums font-semibold">20</td>
+            </tr>
+          </tbody>
+        </table>
+        <p className="text-xs text-muted mb-4">La durée de l'épreuve n'est pas indiquée sur les diapositives : le chronomètre propose 60 minutes, comme au partiel.<br /><span className="italic opacity-70">The slides don't give the duration: the timer is set to 60 minutes, as for the midterm.</span></p>
+        <button onClick={() => start('exam')}
+          className="w-full py-3 bg-accent text-white rounded-xl font-medium hover:bg-accent/90 transition-colors">
+          Commencer un sujet (60 min) · Start a paper
+        </button>
+      </div>
+
+      <div className="bg-surface-alt border border-border rounded-2xl p-5">
+        <h3 className="font-semibold mb-1 text-sm">S'entraîner section par section <span className="font-normal text-muted italic opacity-70">· Practise one section at a time</span></h3>
+        <p className="text-xs text-muted mb-3">Sans chronomètre ; les erreurs vont dans « Mes erreurs ». <span className="italic opacity-70">No timer; mistakes go to "My mistakes".</span></p>
+        <div className="grid gap-2 sm:grid-cols-5">
+          {FINAL_DRILLS.map((d, i) => (
+            <button key={d.id} onClick={() => start(d.id)}
+              className="rounded-xl border border-border bg-white/60 p-3 text-left hover:border-accent/50 hover:shadow-sm transition-all">
+              <span className="block text-xs text-muted tabular-nums">{i + 1}</span>
+              <span className="block font-medium hanzi-display">{d.zh}</span>
+              <span className="block text-xs text-muted">{d.fr}</span>
+              <span className="block text-xs text-muted/70 italic">{d.en}</span>
+            </button>
+          ))}
+        </div>
+      </div>
+
+      <div className="bg-surface-alt border border-border rounded-2xl p-5">
+        <h3 className="font-semibold mb-1 text-sm">Grammaire des dernières semaines <span className="font-normal text-muted italic opacity-70">· Latest grammar</span></h3>
+        <p className="text-xs text-muted mb-3">Semaines 12 à 14 : 的/地/得, 把, 除了, pronoms indéfinis. <span className="italic opacity-70">Weeks 12 to 14.</span></p>
+        <div className="grid gap-2 sm:grid-cols-3">
+          {TOPICS.filter(t => NEW_TOPICS.includes(t.id)).map(t => (
+            <button key={t.id} onClick={() => onTopic(t.id)}
+              className="rounded-xl border border-border bg-white/60 p-3 text-left hover:border-accent/50 hover:shadow-sm transition-all flex items-center gap-3">
+              <span className="w-9 h-9 shrink-0 rounded-lg bg-accent/10 text-accent hanzi-display text-lg font-semibold flex items-center justify-center">{t.badge}</span>
+              <span className="min-w-0">
+                <span className="block font-medium hanzi-display text-sm">{t.title}</span>
+                {t.desc_en && <span className="block text-xs text-muted/70 italic">{t.desc_en}</span>}
+              </span>
+            </button>
+          ))}
+        </div>
+      </div>
+
+      {history.length > 0 && (
+        <div className="bg-surface-alt border border-border rounded-2xl p-5">
+          <h3 className="font-semibold mb-2 text-sm">Mes sujets blancs <span className="font-normal text-muted italic opacity-70">· My mock finals</span>{best !== null && <span className="font-normal text-muted"> · meilleure note {best} / 20</span>}</h3>
+          <ul className="space-y-1.5">
+            {history.slice(0, 8).map(h => (
+              <li key={h.at} className="flex items-center gap-3 text-sm">
+                <span className="text-muted w-24 shrink-0 tabular-nums">{new Date(h.at).toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' })} {new Date(h.at).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })}</span>
+                <span className="flex-1 bg-border rounded-full h-1.5"><span className={`block h-1.5 rounded-full ${h.score >= 16 ? 'bg-success' : h.score >= 10 ? 'bg-accent' : 'bg-primary'}`} style={{ width: `${(h.score / 20) * 100}%` }} /></span>
+                <span className="font-semibold tabular-nums w-14 text-right">{h.score} / 20</span>
+              </li>
+            ))}
+          </ul>
+          <p className="text-xs text-muted mt-2">Dernier sujet, par section : {history[0].rounds.map((r, i) => `${FINAL_FORMAT[i]?.zh ?? i + 1} ${r} %`).join(' · ')}</p>
+        </div>
+      )}
+
+      <div className="bg-surface-alt border border-border rounded-2xl p-5">
+        <h3 className="font-semibold mb-2 text-sm">Calcul de la note finale <span className="font-normal text-muted italic opacity-70">· How the final grade is made</span></h3>
+        <ul className="space-y-1.5">
+          {FINAL_WEIGHTS.map(w => (
+            <li key={w.zh} className="flex items-center gap-3 text-sm">
+              <span className="w-28 shrink-0 hanzi-display">{w.zh}</span>
+              <span className="flex-1 min-w-0 text-muted">{w.fr} <span className="italic opacity-70">· {w.en}</span></span>
+              <span className="font-semibold tabular-nums">{w.pct} %</span>
+            </li>
+          ))}
+        </ul>
+      </div>
     </div>
   );
 }
@@ -219,8 +367,8 @@ function MockExamTab({ lessons, onResult }) {
 
 // ---------- Entraînement par thème ----------
 
-function TrainingTab({ lessons, onResult }) {
-  const [topic, setTopic] = useState(null);
+function TrainingTab({ lessons, onResult, initialTopic = null }) {
+  const [topic, setTopic] = useState(initialTopic);
   const [runId, setRunId] = useState(0);
   const build = useCallback(() => topicSession(topic, lessons), [topic, lessons]);
 
@@ -270,6 +418,7 @@ function TrainingTab({ lessons, onResult }) {
 const TYPE_LABELS = {
   'fill-mcq': 'Choix', 'grammar-mcq': 'Grammaire', 'error-correction': 'Correction', order: 'Ordre des mots',
   'hanzi-write': '汉字', translate: 'Traduction', 'reading-mcq': 'Lecture', 'vocab-mcq': 'Vocabulaire', 'true-false': 'Vrai/faux',
+  connect: 'Connecteurs',
 };
 
 function MistakesTab({ mistakes }) {
@@ -332,6 +481,48 @@ function MistakesTab({ mistakes }) {
 
 // ---------- Programme (checklist) ----------
 
+function Hsk3List({ lessons }) {
+  const [open, setOpen] = useState(false);
+  const known = new Set(lessons.flatMap(l => l.vocab.map(v => v.word)));
+  const words = HSK3.flatMap(p => p.groups.flat());
+  const seen = words.filter(w => w.split(/\.\.\.|…/).every(part => known.has(part))).length;
+  return (
+    <section className="mt-8">
+      <button onClick={() => setOpen(o => !o)} className="w-full flex items-center justify-between bg-surface-alt border border-border rounded-xl px-4 py-3 text-left hover:border-accent/40">
+        <span>
+          <span className="block font-semibold text-sm hanzi-display">HSK 3 — {words.length} mots · liste du cours</span>
+          <span className="block text-xs text-muted">{seen} déjà vus dans les leçons · <span className="italic opacity-70">{seen} already met in the lessons · official HSK 3 list from class</span></span>
+        </span>
+        <span className="text-accent text-sm">{open ? 'Fermer' : 'Ouvrir'}</span>
+      </button>
+      {open && (
+        <div className="mt-3 space-y-4">
+          <p className="text-xs text-muted">Touchez un mot pour sa traduction. En vert : mots déjà vus dans une leçon. <span className="italic opacity-70">Tap a word for its meaning. Green: words already met in a lesson.</span></p>
+          {HSK3.map(p => (
+            <div key={p.zh}>
+              <p className="text-xs font-semibold text-accent uppercase tracking-wider mb-1.5"><span className="hanzi-display">{p.zh}</span> · {p.fr} <span className="normal-case font-normal text-muted italic opacity-70">· {p.en}</span> · {p.groups.flat().length}</p>
+              <div className="space-y-1.5">
+                {p.groups.map((g, gi) => (
+                  <div key={gi} className="flex flex-wrap gap-1.5">
+                    {g.map(w => {
+                      const k = w.split(/\.\.\.|…/).every(part => known.has(part));
+                      return (
+                        <span key={w} className={`px-2 py-0.5 rounded-md border text-base hanzi-display ${k ? 'border-success/40 bg-success/5' : 'border-border bg-white/60'}`}>
+                          <Zh text={w.replace('...', '…')} />
+                        </span>
+                      );
+                    })}
+                  </div>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      )}
+    </section>
+  );
+}
+
 function ProgramTab({ lessons }) {
   const [checked, setChecked] = useState(() => loadJson(CHECK_KEY, {}));
   const [open, setOpen] = useState(null);
@@ -391,6 +582,7 @@ function ProgramTab({ lessons }) {
           </section>
         ))}
       </div>
+      <Hsk3List lessons={lessons} />
     </div>
   );
 }

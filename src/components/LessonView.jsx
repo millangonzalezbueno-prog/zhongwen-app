@@ -75,6 +75,9 @@ const CATEGORY_LABELS = {
   verbe: 'Verbes', achats: 'Achats', couleurs: 'Couleurs', fruits: 'Fruits', maison: 'Maison (HSK3)', sport: 'Sport (HSK3)',
   transport: 'Transports', études: 'Études', aspect: 'Aspects', degré: 'Degré', trajet: 'Trajets', repas: 'Repas & famille', nature: 'Nature (HSK3)',
   actions: 'Actions', culture: 'Culture & 汉字', description: 'Description', voyage: 'Voyage', résultatif: 'Résultatifs', '动物': 'Animaux (HSK3)', fêtes: 'Fêtes', 'rendez-vous': 'Rendez-vous', '就/才': '就 / 才', Pangu: 'Légende de Pangu', '活动 HSK3': 'Activités (HSK3)', comparaison: 'Comparaison', âge: 'Âge & calendrier', prépositions: 'Prépositions', 'vie quotidienne': 'Vie quotidienne (HSK3)', texte: 'Texte', '又…又': '又…又', '新闻': 'Actualités', santé: 'Santé', 'émotions HSK3': 'Émotions (HSK3)',
+  '的地得': '的 / 地 / 得', '旅游 HSK3': 'Voyage (HSK3)', '生日': 'Anniversaire', '把': 'Phrases en 把', directionnels: 'Directionnels',
+  '除了': '除了 & divers', '食品 HSK3': 'Nourriture (HSK3)', lecture: 'Texte 骑马看“花”', '饺子': 'Raviolis', pronoms: 'Pronoms indéfinis',
+  examen: 'Examen final', '人物 HSK3': 'Les gens (HSK3)',
 };
 const getCategory = (v) => {
   if (v.category) return v.category;
