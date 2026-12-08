@@ -409,7 +409,7 @@ export const FINAL_DRILLS = [
   { id: 'order', zh: '完成句子', fr: 'Ordre des mots', en: 'Word order', n: 10 },
   { id: 'bank', zh: '选词填空', fr: 'Banques de six mots', en: 'Six-word banks', n: 3 },
   { id: 'reading', zh: '阅读', fr: 'Lecture', en: 'Reading', n: 10 },
-  { id: 'connect', zh: '连词', fr: 'Connecteurs', en: 'Connectors', n: 11 },
+  { id: 'connect', zh: '连词', fr: 'Connecteurs', en: 'Connectors', n: 12 },
   { id: 'hanzi', zh: '汉字', fr: 'Caractères en contexte', en: 'Characters in context', n: 10 },
 ];
 

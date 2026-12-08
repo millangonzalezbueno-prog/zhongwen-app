@@ -78,6 +78,7 @@ const CATEGORY_LABELS = {
   '的地得': '的 / 地 / 得', '旅游 HSK3': 'Voyage (HSK3)', '生日': 'Anniversaire', '把': 'Phrases en 把', directionnels: 'Directionnels',
   '除了': '除了 & divers', '食品 HSK3': 'Nourriture (HSK3)', lecture: 'Texte 骑马看“花”', '饺子': 'Raviolis', pronoms: 'Pronoms indéfinis',
   examen: 'Examen final', '人物 HSK3': 'Les gens (HSK3)',
+  '被': 'Passif 被', '重叠': 'Redoublement', '离合词': 'Verbes sécables', '汉字': 'Caractères',
 };
 const getCategory = (v) => {
   if (v.category) return v.category;

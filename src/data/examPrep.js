@@ -73,6 +73,18 @@ export const HANZI = [
   { char: '穿', pinyin: 'chuān', fr: 'porter (vêtement), enfiler', en: 'to wear, put on', parts: '穴 + 牙', word: '穿衣服', wordPinyin: 'chuān yīfu', sentence: '这件毛衣比较好看，我今天晚上穿。', week: 12 },
   { char: '帮', pinyin: 'bāng', fr: 'aider — 帮助, 帮忙', en: 'to help — 帮助, 帮忙', parts: '丰 + 阝 + 巾', word: '帮助', wordPinyin: 'bāngzhù', sentence: '我病了，姐姐每天来帮助我做饭，洗衣服。', week: 12 },
   { char: '助', pinyin: 'zhù', fr: 'aider — 帮助', en: 'to help — 帮助', parts: '且 + 力', word: '帮助', wordPinyin: 'bāngzhù', sentence: '我病了，姐姐每天来帮助我做饭，洗衣服。', week: 12 },
+  // Semaine 15 (cours du 8 décembre)
+  { char: '交', pinyin: 'jiāo', fr: 'remettre ; se lier — 交朋友, 交作业', en: 'hand in; make (friends) — 交朋友, 交作业', parts: '亠 + 父', word: '交朋友', wordPinyin: 'jiāo péngyou', sentence: '我在学校交了一个中国朋友。', week: 15 },
+  { char: '饺', pinyin: 'jiǎo', fr: 'ravioli — 饺子', en: 'dumpling — 饺子', parts: '饣 + 交', word: '饺子', wordPinyin: 'jiǎozi', sentence: '他教我包饺子。', week: 15 },
+  { char: '校', pinyin: 'xiào', fr: 'école — 学校, 校长', en: 'school — 学校, 校长', parts: '木 + 交', word: '学校', wordPinyin: 'xuéxiào', sentence: '我在学校交了一个中国朋友。', week: 15 },
+  { char: '走', pinyin: 'zǒu', fr: 'marcher ; partir', en: 'to walk; to leave', parts: '土 + 龰', word: '走路', wordPinyin: 'zǒulù', sentence: '走到楼下才发现，外面下着雨。', week: 15 },
+  { char: '起', pinyin: 'qǐ', fr: 'se lever — 起床, 一起', en: 'to rise — 起床, 一起', parts: '走 + 己', word: '起床', wordPinyin: 'qǐchuáng', sentence: '今天早上起床的时候已经八点了。', week: 15 },
+  { char: '离', pinyin: 'lí', fr: 'être éloigné de — 离开, A 离 B', en: 'away from — 离开, A 离 B', parts: '亠 + 乂 + 凵 + 冂 + 厶', word: '离开', wordPinyin: 'líkāi', sentence: '这个公园离这儿不远。', week: 15 },
+  { char: '商', pinyin: 'shāng', fr: 'commerce — 商店', en: 'trade — 商店', parts: '亠 + 丷 + 冂 + 八 + 口', word: '商店', wordPinyin: 'shāngdiàn', sentence: '我去商店买东西。', week: 15 },
+  { char: '店', pinyin: 'diàn', fr: 'boutique — 商店, 饭店', en: 'shop — 商店, 饭店', parts: '广 + 占', word: '商店', wordPinyin: 'shāngdiàn', sentence: '这家店的菜很好吃，而且很干净。', week: 15 },
+  { char: '钱', pinyin: 'qián', fr: 'argent — 钱包', en: 'money — 钱包', parts: '钅 + 戋', word: '钱包', wordPinyin: 'qiánbāo', sentence: '我的钱包也被人偷走了！', week: 15 },
+  { char: '父', pinyin: 'fù', fr: 'père — 父母, 祖父', en: 'father — 父母, 祖父', parts: null, word: '父母', wordPinyin: 'fùmǔ', sentence: '我的祖父今年八十岁了。', week: 15 },
+  { char: '母', pinyin: 'mǔ', fr: 'mère — 父母', en: 'mother — 父母', parts: null, word: '父母', wordPinyin: 'fùmǔ', sentence: '我父母都很喜欢旅游。', week: 15 },
 ];
 
 
@@ -1530,6 +1542,93 @@ for (const id of ['jiucai', 'bi', 'youyou']) {
   const t = TOPICS.find(x => x.id === id);
   if (t) delete t.tag;
 }
+
+// ---------- Semaine 15 (L15) : 被 / 让 / 叫, 越…越, 越来越, 而且, redoublement, 离合词 ----------
+
+GRAMMAR_FILLS.push(
+  F('bei', 'L15', '我的钱包___小偷偷走了。', '被', ['被', '把', '给', '对'],
+    'Le sujet subit l\'action → 被 + agent.', 'The subject undergoes the action → 被 + agent.', { accept: ['让', '叫'] }),
+  F('bei', 'L15', '小偷___我的钱包偷走了。', '把', ['把', '被', '让', '对'],
+    'Le sujet fait l\'action → 把.', 'The subject does the action → 把.'),
+  F('bei', 'L15', '我的帽子被风刮___了。', '跑', ['跑', '好', '完', '会'],
+    'Résultat après le verbe : 刮跑.', 'Result after the verb: 刮跑.'),
+  F('bei', 'L15', '他被那辆车撞___了。', '倒', ['倒', '完', '好', '懂'],
+    '撞倒 : renverser.', '撞倒: knock down.'),
+  F('bei', 'L15', '我的自行车___弄坏了。', '被', ['被', '让', '叫', '把'],
+    'Sans agent, seul 被 est possible (让 / 叫 exigent l\'agent).', 'Without an agent only 被 works (让 / 叫 need the agent).'),
+  F('bei', 'L15', '老师___学生们写汉字。', '让', ['让', '被', '把', '给'],
+    'A 让 B + V : faire faire.', 'A 让 B + V: have someone do something.', { accept: ['叫'] }),
+  F('bei', 'L15', '雨越下越___。', '大', ['大', '很大', '非常大', '太大'],
+    'Pas de 很 / 非常 après 越.', 'No 很 / 非常 after 越.'),
+  F('bei', 'L15', '你们的中文___好。', '越来越', ['越来越', '越', '很越', '越很'],
+    '越来越 + Adj : de plus en plus.', '越来越 + adj: more and more.'),
+  F('bei', 'L15', '这家店的菜很好吃，___很干净。', '而且', ['而且', '和', '又', '跟'],
+    '而且 relie deux propositions ; 和 ne relie que des noms.', '而且 joins clauses; 和 only joins nouns.'),
+  F('bei', 'L15', '你累不累？想休息___吗？', '休息', ['休息', '一休息', '了休息', '休'],
+    'ABAB : 休息休息.', 'ABAB: 休息休息.'),
+  F('bei', 'L15', '爷爷饭后经常散___步。', '散', ['散', '步', '一', '了'],
+    'Verbe sécable redoublé : AAB → 散散步.', 'Separable verb reduplicated: AAB → 散散步.'),
+  F('bei', 'L15', '我跟他见过一次___。', '面', ['面', '见面', '他', '了'],
+    '见 + 过 + nombre + 面.', '见 + 过 + number + 面.'),
+  F('bei', 'L15', '我刷了牙，洗了___，就去上班了。', '澡', ['澡', '洗澡', '一下', '过'],
+    '洗了澡 : 了 entre V et O.', '洗了澡: 了 between V and O.'),
+);
+
+GRAMMAR_MCQ.push(
+  M('bei', 'L15', 'Quelle phrase est correcte ?', '被', '我的蛋糕被小狗吃了。', ['我的蛋糕被小狗吃。', '小狗被我的蛋糕吃了。', '我的蛋糕小狗被吃了。'],
+    'S + 被 + agent + V + 了 / résultat.', 'S + 被 + agent + V + 了 / result.'),
+  M('bei', 'L15', 'Quelle phrase est correcte ?', '让 / 叫 passif', '我的自行车叫我弟弟弄坏了。', ['我的自行车叫弄坏了。', '我的自行车让弄坏了。', '我弟弟叫我的自行车弄坏了。'],
+    '让 / 叫 au passif exigent l\'agent.', 'Passive 让 / 叫 need the agent.'),
+  M('bei', 'L15', 'Quelle phrase est correcte ?', '越…越', '汉语越学越有意思。', ['汉语越学越很有意思。', '汉语越学越非常有意思。', '汉语越越学有意思。'],
+    'Pas de 很 après 越.', 'No 很 after 越.'),
+  M('bei', 'L15', 'Quelle phrase est correcte ?', '越来越', '我越来越喜欢学中文。', ['我越来越学习中文。', '我越来越很喜欢学中文。', '我越喜欢来越学中文。'],
+    '越来越 + Adj ou verbe de sentiment.', '越来越 + adj or verb of feeling.'),
+  M('bei', 'L15', 'Quelle phrase est correcte ?', '离合词', '我想跟他见面。', ['我想见面他。', '我想见他面面。', '我想见面跟他。'],
+    'Un verbe sécable ne prend pas d\'objet : 跟 + personne + 见面.', 'A separable verb takes no object: 跟 + person + 见面.'),
+  M('bei', 'L15', 'Quelle phrase est correcte ?', 'Redoublement', '中国的老人们经常在公园里跳跳舞。', ['中国的老人们经常在公园里跳舞跳舞。', '中国的老人们经常在公园里跳一跳舞舞。', '中国的老人们经常在公园里跳了跳舞了。'],
+    'Verbe sécable → AAB : 跳跳舞.', 'Separable verb → AAB: 跳跳舞.'),
+);
+
+ERROR_CORRECTIONS.push(
+  E('bei', 'L15', '最近的天气越来越很冷。', '最近的天气越来越冷。', 'Pas de 很 après 越来越.', 'No 很 after 越来越.'),
+  E('bei', 'L15', '老师越讲越我不明白。', '老师越讲，我越不明白。', 'Chaque sujet avant son 越.', 'Each subject before its 越.', ['老师越讲我越不明白']),
+  E('bei', 'L15', '他让打了。', '他被打了。', 'Sans agent → 被 seulement.', 'Without an agent → only 被.', ['他被人打了', '他让人打了', '他叫人打了']),
+  E('bei', 'L15', '爷爷饭后经常散步散步。', '爷爷饭后经常散散步。', 'Verbe sécable → AAB.', 'Separable verb → AAB.'),
+  E('bei', 'L15', '我昨天帮忙他。', '我昨天帮了他的忙。', '帮忙 ne prend pas d\'objet : 帮他的忙 / 帮他.', '帮忙 takes no object: 帮他的忙 / 帮他.', ['我昨天帮他了', '我昨天帮了他', '我昨天帮他的忙了']),
+  E('bei', 'L15', '我睡觉了八个小时。', '我睡了八个小时觉。', 'Durée entre 睡 et 觉.', 'Duration between 睡 and 觉.', ['我睡了八个小时的觉', '我睡了八个小时']),
+);
+
+TRANSLATIONS.push(
+  T2('L15', 'Mon vélo a été volé.', 'My bike was stolen.', '我的自行车被偷了。', '被', ['我的自行车被偷走了', '我的自行车被人偷了', '我的自行车被人偷走了', '自行车被偷了'], 'S + 被 + (agent) + V + 了.', 'S + 被 + (agent) + V + 了.'),
+  T2('L15', 'Il fait de plus en plus chaud.', 'It\'s getting hotter and hotter.', '天气越来越热。', '越来越', ['天气越来越热了', '越来越热了'], '越来越 + Adj.', '越来越 + adj.'),
+  T2('L15', 'Plus je le regarde, plus il me plaît.', 'The more I look at it, the more I like it.', '我越看越喜欢。', '越…越', ['越看越喜欢'], '越 V₁ 越 V₂.', '越 V₁ 越 V₂.'),
+  T2('L15', 'Nous avons nagé une heure.', 'We swam for an hour.', '我们游了一个小时泳。', '离合词', ['我们游了一个小时的泳', '我们游泳游了一个小时'], 'Durée entre 游 et 泳.', 'Duration between 游 and 泳.'),
+);
+
+OPEN_QUESTIONS.push(
+  Q2('L15', '你有没有过糟糕的一天？发生了什么？', 'Racontez avec 被 et 而且.', 'Tell it with 被 and 而且.',
+    [{ label: '被', label_en: '被', re: '被' }],
+    ['有。我的手机被弄坏了，而且钱包也被偷了。', '有一天下大雨，我的雨伞被风刮跑了，而且我还感冒了。'], 'S + 被 + (agent) + V + résultat.', 'S + 被 + (agent) + V + result.'),
+  Q2('L15', '你的中文怎么样？', 'Répondez avec 越来越 ou 越…越.', 'Answer with 越来越 or 越…越.',
+    [{ label: '越', label_en: '越', re: '越' }, { label: 'Pas de 很 après 越', label_en: 'No 很 after 越', re: '越(来越)?很', absent: true }],
+    ['我的中文越来越好了。', '中文越学越有意思，我越学越想学。'], '越来越 + Adj ; 越 V 越 Adj.', '越来越 + adj; 越 V 越 adj.'),
+);
+
+WORD_BANKS.push(
+  { id: 'lihe', l: 'L15', title: 'Verbes sécables (L15)', title_en: 'Separable verbs (L15)', items: [
+    W('明天我想跟老师___，不去上课。', '请假'),
+    W('考试以前很多学生都很___。', '着急'),
+    W('他每天工作到很晚，常常___。', '加班'),
+    W('这家商店的衣服都___，很便宜。', '打折'),
+    W('过马路的时候要___。', '注意'),
+    W('你说得太好了！大家都为你___。', '鼓掌'),
+  ] },
+);
+
+TOPICS.splice(0, 0,
+  { id: 'bei', title: '被 / 让, 越…越, 离合词', title_en: '被 / 让, 越…越, separable verbs', desc: 'Passif, 越来越, 而且, 散散步, 见过一次面', desc_en: 'Passive, 越来越, 而且, 散散步, 见过一次面', badge: '被', tag: 'Nouveau' },
+);
+delete TOPICS.find(x => x.id === 'dede').tag;
 
 // ---------- English versions (shown under the French) ----------
 

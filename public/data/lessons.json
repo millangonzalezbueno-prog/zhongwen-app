@@ -2391,21 +2391,21 @@
       ]
     },
     "vocab": [
-      { "word": "晚会", "pinyin": "wǎnhuì", "gloss_fr": "soirée, fête", "gloss_en": "evening party", "category": "生日", "example": "我们参加了新生晚会。" },
-      { "word": "蛋糕", "pinyin": "dàngāo", "gloss_fr": "gâteau", "gloss_en": "cake", "category": "生日", "example": "这是妈妈做的生日蛋糕。", "hsk": 2 },
-      { "word": "果汁", "pinyin": "guǒzhī", "gloss_fr": "jus de fruit", "gloss_en": "fruit juice", "category": "生日", "example": "服务员，请给我一杯新鲜的果汁。", "hsk": 2 },
-      { "word": "礼物", "pinyin": "lǐwù", "gloss_fr": "cadeau", "gloss_en": "present, gift", "category": "生日", "example": "这是我送给你的生日礼物。", "hsk": 3 },
-      { "word": "卡", "pinyin": "kǎ", "gloss_fr": "carte", "gloss_en": "card", "category": "生日", "example": "买东西的时候，你可以用现金，也可以刷卡。" },
-      { "word": "为", "pinyin": "wèi", "gloss_fr": "pour (but, bénéficiaire)", "gloss_en": "for (purpose, beneficiary)", "category": "生日", "example": "听说你通过了考试，我真为你高兴！", "hsk": 3 },
-      { "word": "搬", "pinyin": "bān", "gloss_fr": "déplacer, transporter ; déménager (搬家)", "gloss_en": "to move, carry; move house (搬家)", "category": "生日", "example": "我们先把桌子搬到教室里。", "hsk": 3 },
-      { "word": "送", "pinyin": "sòng", "gloss_fr": "offrir ; accompagner", "gloss_en": "to give (a gift); to see off, take", "category": "生日", "example": "我送妹妹去机场。", "hsk": 2 },
-      { "word": "上班", "pinyin": "shàngbān", "gloss_fr": "aller au travail", "gloss_en": "to go to work", "category": "生日", "example": "我爸爸每天骑自行车上班。", "hsk": 3 },
-      { "word": "发现", "pinyin": "fāxiàn", "gloss_fr": "découvrir, s'apercevoir", "gloss_en": "to discover, notice", "category": "生日", "example": "我发现她最近不高兴。", "hsk": 3 },
-      { "word": "弄坏", "pinyin": "nònghuài", "gloss_fr": "abîmer, casser", "gloss_en": "to break, damage", "category": "生日", "example": "弟弟把我的电脑弄坏了。" },
-      { "word": "关机", "pinyin": "guānjī", "gloss_fr": "éteindre (appareil)", "gloss_en": "to switch off (device)", "category": "生日", "example": "手机因为没电关机了。" },
-      { "word": "偷", "pinyin": "tōu", "gloss_fr": "voler, dérober", "gloss_en": "to steal", "category": "生日", "example": "小偷把他的钱包偷走了。" },
+      { "word": "晚会", "pinyin": "wǎnhuì", "gloss_fr": "soirée, fête", "gloss_en": "evening party", "category": "生日", "example": "我们参加了新生晚会。", "core": true },
+      { "word": "蛋糕", "pinyin": "dàngāo", "gloss_fr": "gâteau", "gloss_en": "cake", "category": "生日", "example": "这是妈妈做的生日蛋糕。", "hsk": 2, "core": true },
+      { "word": "果汁", "pinyin": "guǒzhī", "gloss_fr": "jus de fruit", "gloss_en": "fruit juice", "category": "生日", "example": "服务员，请给我一杯新鲜的果汁。", "hsk": 2, "core": true },
+      { "word": "礼物", "pinyin": "lǐwù", "gloss_fr": "cadeau", "gloss_en": "present, gift", "category": "生日", "example": "这是我送给你的生日礼物。", "hsk": 3, "core": true },
+      { "word": "卡", "pinyin": "kǎ", "gloss_fr": "carte", "gloss_en": "card", "category": "生日", "example": "买东西的时候，你可以用现金，也可以刷卡。", "core": true },
+      { "word": "为", "pinyin": "wèi", "gloss_fr": "pour (but, bénéficiaire)", "gloss_en": "for (purpose, beneficiary)", "category": "生日", "example": "听说你通过了考试，我真为你高兴！", "hsk": 3, "core": true },
+      { "word": "搬", "pinyin": "bān", "gloss_fr": "déplacer, transporter ; déménager (搬家)", "gloss_en": "to move, carry; move house (搬家)", "category": "生日", "example": "我们先把桌子搬到教室里。", "hsk": 3, "core": true },
+      { "word": "送", "pinyin": "sòng", "gloss_fr": "offrir ; accompagner", "gloss_en": "to give (a gift); to see off, take", "category": "生日", "example": "我送妹妹去机场。", "hsk": 2, "core": true },
+      { "word": "上班", "pinyin": "shàngbān", "gloss_fr": "aller au travail", "gloss_en": "to go to work", "category": "生日", "example": "我爸爸每天骑自行车上班。", "hsk": 3, "core": true },
+      { "word": "发现", "pinyin": "fāxiàn", "gloss_fr": "découvrir, s'apercevoir", "gloss_en": "to discover, notice", "category": "生日", "example": "我发现她最近不高兴。", "hsk": 3, "core": true },
+      { "word": "弄坏", "pinyin": "nònghuài", "gloss_fr": "abîmer, casser", "gloss_en": "to break, damage", "category": "生日", "example": "弟弟把我的电脑弄坏了。", "core": true },
+      { "word": "关机", "pinyin": "guānjī", "gloss_fr": "éteindre (appareil)", "gloss_en": "to switch off (device)", "category": "生日", "example": "手机因为没电关机了。", "core": true },
+      { "word": "偷", "pinyin": "tōu", "gloss_fr": "voler, dérober", "gloss_en": "to steal", "category": "生日", "example": "小偷把他的钱包偷走了。", "core": true },
       { "word": "小偷", "pinyin": "xiǎotōu", "gloss_fr": "voleur", "gloss_en": "thief", "category": "生日", "example": "地铁上有小偷，你要小心。" },
-      { "word": "糟糕", "pinyin": "zāogāo", "gloss_fr": "zut ! ; très mauvais", "gloss_en": "oh no!; terrible", "category": "生日", "example": "糟糕，我的手机没电了！" },
+      { "word": "糟糕", "pinyin": "zāogāo", "gloss_fr": "zut ! ; très mauvais", "gloss_en": "oh no!; terrible", "category": "生日", "example": "糟糕，我的手机没电了！", "core": true },
       { "word": "刷卡", "pinyin": "shuākǎ", "gloss_fr": "payer par carte", "gloss_en": "to pay by card", "category": "生日", "example": "这家商店可以刷卡吗？" },
       { "word": "现金", "pinyin": "xiànjīn", "gloss_fr": "espèces, liquide", "gloss_en": "cash", "category": "生日", "example": "我没带现金，可以刷卡吗？" },
       { "word": "放", "pinyin": "fàng", "gloss_fr": "poser, mettre", "gloss_en": "to put, place", "category": "把", "example": "请把书放在桌子上。", "hsk": 3 },
@@ -2746,5 +2746,197 @@
         ]
       }
     ]
+  },
+  {
+    "id": "L15",
+    "week": 15,
+    "title": "糟糕的一天",
+    "title_fr": "Une journée catastrophique",
+    "title_en": "A terrible day",
+    "theme": "被 / 让 / 叫, 越…越, 越来越, 而且 — Verbes sécables",
+    "date": "2026-12-08",
+    "reading": {
+      "title": "课文2 — 糟糕的一天",
+      "paragraphs": [
+        "因为昨晚去参加李园的生日晚会，睡得太晚，今天早上起床的时候已经八点了。我刷了牙，洗了澡，就去上班了。",
+        "走到楼下才发现，外面下着雨，而且越下越大。我想骑自行车去地铁站，可是自行车被人弄坏了！",
+        "我跑到地铁站的时候，手机没电了，关机了，钱包也被人偷走了！",
+        "晚上下班回到家，发现昨天买的蛋糕被小狗吃了！唉，真是糟糕的一天。",
+        "我叫大卫，今年20岁，来自美国。我很喜欢打球，也很喜欢看电影。",
+        "今天早上来巴黎政治学院的路上，看到一只小鸟，羽毛是蓝色的，很漂亮。但是我一走近，它就飞了！"
+      ],
+      "paragraphs_en": [
+        "Because I went to Li Yuan's birthday party last night and went to bed too late, it was already eight when I got up this morning. I brushed my teeth, showered and went to work.",
+        "Only when I got downstairs did I see it was raining — and harder and harder. I wanted to cycle to the metro station, but someone had broken my bike!",
+        "By the time I ran to the station, my phone was out of battery and had switched off, and my wallet had been stolen too!",
+        "Back home after work in the evening, I found that the cake I'd bought yesterday had been eaten by the puppy! Sigh — what a terrible day.",
+        "Subject left out once it is known: \"My name is David, I'm 20, I come from America. I love playing ball, and I also love films.\" (我 is said only once.)",
+        "\"On my way to Sciences Po this morning, I saw a little bird with blue feathers — very pretty. But as soon as I got close, it flew off!\" (Fill in the missing subjects: 我, 它.)"
+      ]
+    },
+    "vocab": [
+      { "word": "一般", "pinyin": "yìbān", "gloss_fr": "en général ; ordinaire", "gloss_en": "generally; ordinary", "category": "révision", "example": "我一般七点起床。", "hsk": 3, "core": true },
+      { "word": "参加", "pinyin": "cānjiā", "gloss_fr": "participer à", "gloss_en": "to take part in", "category": "texte", "example": "昨晚我去参加了李园的生日晚会。", "hsk": 3 },
+      { "word": "没电", "pinyin": "méi diàn", "gloss_fr": "plus de batterie", "gloss_en": "out of battery", "category": "texte", "example": "我的手机没电了。" },
+      { "word": "唉", "pinyin": "āi", "gloss_fr": "hélas (soupir)", "gloss_en": "sigh", "category": "texte", "example": "唉，真是糟糕的一天。" },
+      { "word": "而且", "pinyin": "érqiě", "gloss_fr": "en plus, de surcroît", "gloss_en": "moreover, and also", "category": "texte", "example": "这件衣服很漂亮，而且不贵。", "hsk": 3 },
+      { "word": "越…越…", "pinyin": "yuè… yuè…", "gloss_fr": "plus…, plus…", "gloss_en": "the more…, the more…", "category": "texte", "example": "雨越下越大。", "hsk": 3 },
+      { "word": "越来越", "pinyin": "yuèláiyuè", "gloss_fr": "de plus en plus", "gloss_en": "more and more", "category": "texte", "example": "最近的天气越来越热。" },
+      { "word": "来自", "pinyin": "láizì", "gloss_fr": "venir de", "gloss_en": "to come from", "category": "texte", "example": "我叫大卫，来自美国。" },
+      { "word": "羽毛", "pinyin": "yǔmáo", "gloss_fr": "plume", "gloss_en": "feather", "category": "texte", "example": "小鸟的羽毛是蓝色的。" },
+      { "word": "鸟", "pinyin": "niǎo", "gloss_fr": "oiseau", "gloss_en": "bird", "category": "texte", "example": "我看到一只小鸟。", "hsk": 3 },
+      { "word": "飞", "pinyin": "fēi", "gloss_fr": "voler (en l'air)", "gloss_en": "to fly", "category": "texte", "example": "我一走近，它就飞了。", "hsk": 1 },
+      { "word": "被", "pinyin": "bèi", "gloss_fr": "marque du passif (par)", "gloss_en": "passive marker (by)", "category": "被", "example": "我的钱包被小偷偷走了。", "hsk": 3 },
+      { "word": "撞", "pinyin": "zhuàng", "gloss_fr": "heurter, percuter", "gloss_en": "to bump into, hit", "category": "被", "example": "他被那辆车撞倒了。" },
+      { "word": "撞倒", "pinyin": "zhuàngdǎo", "gloss_fr": "renverser (en heurtant)", "gloss_en": "to knock down", "category": "被", "example": "老人被车撞倒了。" },
+      { "word": "刮跑", "pinyin": "guāpǎo", "gloss_fr": "emporter (le vent)", "gloss_en": "to blow away", "category": "被", "example": "我的帽子被风刮跑了。" },
+      { "word": "刮倒", "pinyin": "guādǎo", "gloss_fr": "abattre (le vent)", "gloss_en": "to blow down", "category": "被", "example": "这棵树被风刮倒了。" },
+      { "word": "抓住", "pinyin": "zhuāzhù", "gloss_fr": "attraper", "gloss_en": "to catch", "category": "被", "example": "小偷被抓住了。" },
+      { "word": "玻璃", "pinyin": "bōli", "gloss_fr": "verre, vitre", "gloss_en": "glass", "category": "被", "example": "玻璃被打碎了。" },
+      { "word": "打碎", "pinyin": "dǎsuì", "gloss_fr": "briser", "gloss_en": "to smash", "category": "被", "example": "谁把杯子打碎了？" },
+      { "word": "哭", "pinyin": "kū", "gloss_fr": "pleurer", "gloss_en": "to cry", "category": "被", "example": "他被打哭了。", "hsk": 3 },
+      { "word": "帽子", "pinyin": "màozi", "gloss_fr": "chapeau, bonnet", "gloss_en": "hat", "category": "被", "example": "我的帽子被风刮跑了。", "hsk": 3 },
+      { "word": "老人", "pinyin": "lǎorén", "gloss_fr": "personne âgée", "gloss_en": "elderly person", "category": "被", "example": "老人被车撞倒了。" },
+      { "word": "棵", "pinyin": "kē", "gloss_fr": "clf. des arbres", "gloss_en": "clf. for trees", "category": "被", "example": "这棵树被风刮倒了。" },
+      { "word": "猜", "pinyin": "cāi", "gloss_fr": "deviner", "gloss_en": "to guess", "category": "重叠", "example": "你猜猜，这是什么？" },
+      { "word": "摸", "pinyin": "mō", "gloss_fr": "toucher", "gloss_en": "to touch", "category": "重叠", "example": "你摸一摸，很软。" },
+      { "word": "尝", "pinyin": "cháng", "gloss_fr": "goûter", "gloss_en": "to taste", "category": "重叠", "example": "你尝尝我做的菜。" },
+      { "word": "重叠", "pinyin": "chóngdié", "gloss_fr": "redoublement", "gloss_en": "reduplication", "category": "重叠", "example": "动词重叠表示时间短、轻微和尝试。" },
+      { "word": "离合词", "pinyin": "líhécí", "gloss_fr": "verbe sécable (V + O)", "gloss_en": "separable verb (V + O)", "category": "重叠", "example": "散步是一个离合词：散散步，散了一会儿步。" },
+      { "word": "排队", "pinyin": "páiduì", "gloss_fr": "faire la queue", "gloss_en": "to queue", "category": "离合词", "example": "我们排了半个小时队。" },
+      { "word": "报名", "pinyin": "bàomíng", "gloss_fr": "s'inscrire", "gloss_en": "to sign up", "category": "离合词", "example": "我已经报了名了。" },
+      { "word": "考试", "pinyin": "kǎoshì", "gloss_fr": "passer un examen ; examen", "gloss_en": "to take an exam; exam", "category": "离合词", "example": "我们今天考了两个小时试。", "hsk": 2 },
+      { "word": "毕业", "pinyin": "bìyè", "gloss_fr": "obtenir son diplôme", "gloss_en": "to graduate", "category": "离合词", "example": "他大学毕业以后去了中国。" },
+      { "word": "照相", "pinyin": "zhàoxiàng", "gloss_fr": "prendre des photos", "gloss_en": "to take photos", "category": "离合词", "example": "我们在长城照了很多相。", "hsk": 3 },
+      { "word": "帮忙", "pinyin": "bāngmáng", "gloss_fr": "rendre service, aider", "gloss_en": "to help out", "category": "离合词", "example": "谢谢你帮了我一个大忙！", "hsk": 3 },
+      { "word": "上班", "pinyin": "shàngbān", "gloss_fr": "aller au travail", "gloss_en": "to go to work", "category": "离合词", "example": "他每天八点上班。", "hsk": 2 },
+      { "word": "加班", "pinyin": "jiābān", "gloss_fr": "faire des heures sup", "gloss_en": "to work overtime", "category": "离合词", "example": "昨天我加了三个小时班。" },
+      { "word": "出差", "pinyin": "chūchāi", "gloss_fr": "partir en mission", "gloss_en": "to go on a business trip", "category": "离合词", "example": "我爸爸去上海出差了。" },
+      { "word": "睡觉", "pinyin": "shuìjiào", "gloss_fr": "dormir, se coucher", "gloss_en": "to sleep", "category": "离合词", "example": "昨天晚上我只睡了五个小时觉。", "hsk": 1 },
+      { "word": "起床", "pinyin": "qǐchuáng", "gloss_fr": "se lever", "gloss_en": "to get up", "category": "离合词", "example": "他今天起床起得很晚。", "hsk": 2 },
+      { "word": "洗澡", "pinyin": "xǐzǎo", "gloss_fr": "se laver, prendre une douche", "gloss_en": "to shower, bathe", "category": "离合词", "example": "我洗了一个澡。", "hsk": 3 },
+      { "word": "刷牙", "pinyin": "shuāyá", "gloss_fr": "se brosser les dents", "gloss_en": "to brush one's teeth", "category": "离合词", "example": "我刷了牙，洗了澡，就去上班了。", "hsk": 3 },
+      { "word": "理发", "pinyin": "lǐfà", "gloss_fr": "se faire couper les cheveux", "gloss_en": "to get a haircut", "category": "离合词", "example": "我昨天去理了发。" },
+      { "word": "生病", "pinyin": "shēngbìng", "gloss_fr": "tomber malade", "gloss_en": "to fall ill", "category": "离合词", "example": "他生了一场大病。", "hsk": 2 },
+      { "word": "请假", "pinyin": "qǐngjià", "gloss_fr": "demander un congé", "gloss_en": "to ask for leave", "category": "离合词", "example": "我请了两天假。", "hsk": 3 },
+      { "word": "发烧", "pinyin": "fāshāo", "gloss_fr": "avoir de la fièvre", "gloss_en": "to have a fever", "category": "离合词", "example": "孩子发了三天烧。", "hsk": 3 },
+      { "word": "打针", "pinyin": "dǎzhēn", "gloss_fr": "faire une piqûre", "gloss_en": "to give/get an injection", "category": "离合词", "example": "医生给他打了一针。" },
+      { "word": "吃惊", "pinyin": "chījīng", "gloss_fr": "être surpris", "gloss_en": "to be surprised", "category": "离合词", "example": "听到这个消息，我吃了一惊。" },
+      { "word": "害怕", "pinyin": "hàipà", "gloss_fr": "avoir peur", "gloss_en": "to be afraid", "category": "离合词", "example": "别害怕，我在这儿。", "hsk": 3 },
+      { "word": "担心", "pinyin": "dānxīn", "gloss_fr": "s'inquiéter", "gloss_en": "to worry", "category": "离合词", "example": "别为我担心。", "hsk": 3 },
+      { "word": "生气", "pinyin": "shēngqì", "gloss_fr": "se fâcher", "gloss_en": "to get angry", "category": "离合词", "example": "她在生我的气。", "hsk": 3 },
+      { "word": "道歉", "pinyin": "dàoqiàn", "gloss_fr": "s'excuser", "gloss_en": "to apologise", "category": "离合词", "example": "你应该向他道个歉。" },
+      { "word": "着急", "pinyin": "zháojí", "gloss_fr": "s'inquiéter, être pressé", "gloss_en": "to be anxious", "category": "离合词", "example": "别着急，慢慢来。", "hsk": 3 },
+      { "word": "讨厌", "pinyin": "tǎoyàn", "gloss_fr": "détester ; agaçant", "gloss_en": "to hate; annoying", "category": "离合词", "example": "我讨厌下雨天。" },
+      { "word": "注意", "pinyin": "zhùyì", "gloss_fr": "faire attention", "gloss_en": "to pay attention", "category": "离合词", "example": "过马路的时候要注意。", "hsk": 3 },
+      { "word": "放心", "pinyin": "fàngxīn", "gloss_fr": "être rassuré", "gloss_en": "to be at ease", "category": "离合词", "example": "你放心吧，我会照顾自己。", "hsk": 3 },
+      { "word": "结婚", "pinyin": "jiéhūn", "gloss_fr": "se marier", "gloss_en": "to get married", "category": "离合词", "example": "他们结了婚以后才发现了问题。", "hsk": 3 },
+      { "word": "离婚", "pinyin": "líhūn", "gloss_fr": "divorcer", "gloss_en": "to divorce", "category": "离合词", "example": "他们离过一次婚。" },
+      { "word": "见面", "pinyin": "jiànmiàn", "gloss_fr": "se voir, se rencontrer", "gloss_en": "to meet", "category": "离合词", "example": "我跟他见过一次面。", "hsk": 3 },
+      { "word": "干杯", "pinyin": "gānbēi", "gloss_fr": "trinquer ; santé !", "gloss_en": "to toast; cheers!", "category": "离合词", "example": "为我们的友谊干杯！" },
+      { "word": "说话", "pinyin": "shuōhuà", "gloss_fr": "parler", "gloss_en": "to speak, talk", "category": "离合词", "example": "我们说了一会儿话。", "hsk": 1 },
+      { "word": "聊天", "pinyin": "liáotiān", "gloss_fr": "bavarder", "gloss_en": "to chat", "category": "离合词", "example": "我们聊了一个下午的天。", "hsk": 3 },
+      { "word": "打折", "pinyin": "dǎzhé", "gloss_fr": "faire une remise", "gloss_en": "to give a discount", "category": "离合词", "example": "这件衣服打八折。" },
+      { "word": "购物", "pinyin": "gòuwù", "gloss_fr": "faire les courses / du shopping", "gloss_en": "to go shopping", "category": "离合词", "example": "周末我喜欢去购物。" },
+      { "word": "减肥", "pinyin": "jiǎnféi", "gloss_fr": "maigrir, faire un régime", "gloss_en": "to lose weight", "category": "离合词", "example": "她在减肥，不吃蛋糕。" },
+      { "word": "提醒", "pinyin": "tíxǐng", "gloss_fr": "rappeler (à quelqu'un)", "gloss_en": "to remind", "category": "离合词", "example": "请你明天提醒我带护照。" },
+      { "word": "下雨", "pinyin": "xiàyǔ", "gloss_fr": "pleuvoir", "gloss_en": "to rain", "category": "离合词", "example": "昨天下了一场大雨。", "hsk": 1 },
+      { "word": "刮风", "pinyin": "guāfēng", "gloss_fr": "venter", "gloss_en": "to be windy", "category": "离合词", "example": "外边刮着大风。", "hsk": 3 },
+      { "word": "游泳", "pinyin": "yóuyǒng", "gloss_fr": "nager", "gloss_en": "to swim", "category": "离合词", "example": "我们去游游泳吧。", "hsk": 2 },
+      { "word": "跑步", "pinyin": "pǎobù", "gloss_fr": "courir (sport)", "gloss_en": "to run, jog", "category": "离合词", "example": "我每天早上跑半个小时步。", "hsk": 2 },
+      { "word": "散步", "pinyin": "sànbù", "gloss_fr": "se promener", "gloss_en": "to take a walk", "category": "离合词", "example": "爷爷饭后经常散散步。" },
+      { "word": "跳舞", "pinyin": "tiàowǔ", "gloss_fr": "danser", "gloss_en": "to dance", "category": "离合词", "example": "中国的老人们经常在公园里跳跳舞。", "hsk": 2 },
+      { "word": "唱歌", "pinyin": "chànggē", "gloss_fr": "chanter", "gloss_en": "to sing", "category": "离合词", "example": "我们唱了一首歌。", "hsk": 2 },
+      { "word": "鼓掌", "pinyin": "gǔzhǎng", "gloss_fr": "applaudir", "gloss_en": "to applaud", "category": "离合词", "example": "大家都为他鼓掌。" },
+      { "word": "交朋友", "pinyin": "jiāo péngyou", "gloss_fr": "se faire des amis", "gloss_en": "to make friends", "category": "汉字", "example": "我在学校交了一个中国朋友。" },
+      { "word": "父母", "pinyin": "fùmǔ", "gloss_fr": "les parents", "gloss_en": "parents", "category": "汉字", "example": "我父母都很喜欢旅游。" },
+      { "word": "祖父", "pinyin": "zǔfù", "gloss_fr": "grand-père (paternel)", "gloss_en": "grandfather (paternal)", "category": "汉字", "example": "我的祖父今年八十岁了。" },
+      { "word": "伯父", "pinyin": "bófù", "gloss_fr": "oncle (frère aîné du père)", "gloss_en": "uncle (father's elder brother)", "category": "汉字", "example": "伯父是爸爸的哥哥。" },
+      { "word": "叔父", "pinyin": "shūfù", "gloss_fr": "oncle (frère cadet du père)", "gloss_en": "uncle (father's younger brother)", "category": "汉字", "example": "叔父是爸爸的弟弟。" },
+      { "word": "商店", "pinyin": "shāngdiàn", "gloss_fr": "magasin", "gloss_en": "shop", "category": "汉字", "example": "我去商店买东西。", "hsk": 1 }
+    ],
+    "grammar": [
+      {
+        "pattern": "Le sujet omis (主语承上省略)",
+        "explanation_fr": "Quand le sujet ne change pas, on ne le répète pas : 我叫大卫，今年20岁，来自美国。我很喜欢打球，也很喜欢看电影 (我 n'apparaît qu'une fois par phrase). Quand le sujet change, il faut le dire : 但是我一走近，它就飞了 (我 → 它). Dans le texte : 我刷了牙，洗了澡，就去上班了.",
+        "explanation_en": "When the subject stays the same, it isn't repeated: 我叫大卫，今年20岁，来自美国。我很喜欢打球，也很喜欢看电影 (我 once per sentence). When the subject changes, say it: 但是我一走近，它就飞了 (我 → 它). In the text: 我刷了牙，洗了澡，就去上班了.",
+        "examples": [
+          { "zh": "我叫大卫，今年20岁，来自美国。", "pinyin": "Wǒ jiào Dàwèi, jīnnián èrshí suì, láizì Měiguó.", "fr": "Je m'appelle David, j'ai 20 ans et je viens des États-Unis.", "en": "My name is David, I'm 20 and I'm from the US." },
+          { "zh": "我刷了牙，洗了澡，就去上班了。", "pinyin": "Wǒ shuāle yá, xǐle zǎo, jiù qù shàngbān le.", "fr": "Je me suis brossé les dents, douché, puis je suis parti travailler.", "en": "I brushed my teeth, showered and went to work." },
+          { "zh": "但是我一走近，它就飞了！", "pinyin": "Dànshì wǒ yì zǒujìn, tā jiù fēi le!", "fr": "Mais dès que je me suis approché, il s'est envolé !", "en": "But as soon as I got close, it flew off!" }
+        ]
+      },
+      {
+        "pattern": "…，而且… : en plus, de surcroît",
+        "explanation_fr": "而且 ajoute un deuxième argument dans le même sens, après une virgule : 这件衣服很漂亮，而且不贵 ; 我的新家离地铁站很近，而且附近有很多超市. Le sujet peut être répété ou omis : 我的朋友会说英语，而且说得很好. Ne pas confondre avec 又…又 (deux qualités dans une même phrase courte) ni avec 和 (qui ne relie que des noms).",
+        "explanation_en": "而且 adds a second point in the same direction, after a comma: 这件衣服很漂亮，而且不贵; 我的新家离地铁站很近，而且附近有很多超市. The subject can be repeated or dropped: 我的朋友会说英语，而且说得很好. Different from 又…又 (two qualities in one short clause) and from 和 (which only links nouns).",
+        "examples": [
+          { "zh": "这件衣服很漂亮，而且不贵。", "pinyin": "Zhè jiàn yīfu hěn piàoliang, érqiě bú guì.", "fr": "Ce vêtement est très joli, et en plus pas cher.", "en": "This piece of clothing is pretty, and it's not expensive either." },
+          { "zh": "今天天气很好，而且不太热。", "pinyin": "Jīntiān tiānqì hěn hǎo, érqiě bú tài rè.", "fr": "Il fait beau aujourd'hui, et en plus pas trop chaud.", "en": "The weather is nice today, and not too hot either." },
+          { "zh": "外面下着雨，而且越下越大。", "pinyin": "Wàimiàn xiàzhe yǔ, érqiě yuè xià yuè dà.", "fr": "Il pleut dehors, et de plus en plus fort.", "en": "It's raining outside, and harder and harder." }
+        ]
+      },
+      {
+        "pattern": "越…越… / 越来越… : plus…, plus… ; de plus en plus",
+        "explanation_fr": "越 + V + 越 + Adj : la qualité augmente avec l'action — 雨越下越大, 他越跑越快, 中文越学越有意思. 越 + Adj + 越 + Adj : 认识的汉字越多越好. 越 + V₁ + 越 + V₂ : 我越吃越喜欢, 我越学越想学. 越来越 + Adj / V : évolution dans le temps — 天气越来越热, 我越来越喜欢吃中国菜. Pièges (diapositive du cours) : pas de 很 / 非常 après 越 (*越学越很有意思, *越来越很冷) ; le sujet se place avant 越 (*老师越讲越我不明白 → 老师越讲，我越不明白) ; 越来越 porte sur un adjectif ou un verbe de sentiment / volonté (*我越来越学习中文 → 我越来越喜欢学中文).",
+        "explanation_en": "越 + V + 越 + adj: the quality grows with the action — 雨越下越大, 他越跑越快, 中文越学越有意思. 越 + adj + 越 + adj: 认识的汉字越多越好. 越 + V₁ + 越 + V₂: 我越吃越喜欢, 我越学越想学. 越来越 + adj / V: change over time — 天气越来越热, 我越来越喜欢吃中国菜. Traps (class slide): no 很 / 非常 after 越 (*越学越很有意思, *越来越很冷); the subject goes before 越 (*老师越讲越我不明白 → 老师越讲，我越不明白); 越来越 goes with an adjective or a verb of feeling / wish (*我越来越学习中文 → 我越来越喜欢学中文).",
+        "examples": [
+          { "zh": "雨越下越大。", "pinyin": "Yǔ yuè xià yuè dà.", "fr": "Il pleut de plus en plus fort.", "en": "The rain is getting heavier and heavier." },
+          { "zh": "中文越学越有意思，我越学越想学。", "pinyin": "Zhōngwén yuè xué yuè yǒu yìsi, wǒ yuè xué yuè xiǎng xué.", "fr": "Plus on apprend le chinois, plus c'est intéressant ; plus j'apprends, plus j'ai envie d'apprendre.", "en": "The more you learn Chinese, the more interesting it gets; the more I learn, the more I want to." },
+          { "zh": "你们的中文越来越好。", "pinyin": "Nǐmen de Zhōngwén yuèláiyuè hǎo.", "fr": "Votre chinois est de mieux en mieux.", "en": "Your Chinese is getting better and better." }
+        ]
+      },
+      {
+        "pattern": "Le passif avec 被 : S + 被 + (agent) + V + résultat",
+        "explanation_fr": "被 (à l'origine « couvrir », puis « subir ») marque le passif. Le sujet subit l'action ; l'agent suit 被 et peut être omis ; le verbe est suivi d'un résultat, d'un complément ou de 了 : 我的蛋糕被我哥哥吃了 ; 他的钱包被小偷偷走了 ; 帽子被风刮跑了 ; 玻璃被打碎了 ; 他被送到医院了. 被 s'emploie surtout pour un événement désagréable pour le sujet : 自行车被人弄坏了, 这棵树被风刮倒了, 他被那辆车撞倒了. La négation et les adverbes se placent avant 被 : 我的自行车没被偷.",
+        "explanation_en": "被 (originally \"to cover\", then \"to suffer\") marks the passive. The subject undergoes the action; the agent follows 被 and can be dropped; the verb takes a result, a complement or 了: 我的蛋糕被我哥哥吃了; 他的钱包被小偷偷走了; 帽子被风刮跑了; 玻璃被打碎了; 他被送到医院了. 被 is used mostly for something unpleasant for the subject: 自行车被人弄坏了, 这棵树被风刮倒了, 他被那辆车撞倒了. Negation and adverbs go before 被: 我的自行车没被偷.",
+        "examples": [
+          { "zh": "他的钱包被小偷偷走了。", "pinyin": "Tā de qiánbāo bèi xiǎotōu tōuzǒu le.", "fr": "Son portefeuille a été volé par un voleur.", "en": "His wallet was stolen by a thief." },
+          { "zh": "这棵树被风刮倒了。", "pinyin": "Zhè kē shù bèi fēng guādǎo le.", "fr": "Cet arbre a été abattu par le vent.", "en": "This tree was blown down by the wind." },
+          { "zh": "自行车被撞坏了。", "pinyin": "Zìxíngchē bèi zhuànghuài le.", "fr": "Le vélo a été cassé dans une collision.", "en": "The bike was wrecked in a crash." }
+        ]
+      },
+      {
+        "pattern": "Le passif sans marqueur",
+        "explanation_fr": "Si le sens est clair, beaucoup de verbes s'emploient au passif sans 被, avec un sujet non humain : 作业做完了 ; 饺子吃完了 ; 衣服洗干净了 ; 这张画画得很美 ; 他的手机放在桌子上了. Comparer avec 被 (作业被她做完了), qui insiste sur l'agent ou sur le côté subi.",
+        "explanation_en": "When the meaning is clear, many verbs are passive without 被, with a non-human subject: 作业做完了; 饺子吃完了; 衣服洗干净了; 这张画画得很美; 他的手机放在桌子上了. Compare 被 (作业被她做完了), which stresses the agent or the fact of undergoing it.",
+        "examples": [
+          { "zh": "饺子吃完了。", "pinyin": "Jiǎozi chīwán le.", "fr": "Les raviolis ont été mangés (il n'y en a plus).", "en": "The dumplings are all eaten." },
+          { "zh": "衣服洗干净了。", "pinyin": "Yīfu xǐ gānjìng le.", "fr": "Les vêtements sont lavés et propres.", "en": "The clothes have been washed clean." },
+          { "zh": "他的手机放在桌子上了。", "pinyin": "Tā de shǒujī fàng zài zhuōzi shang le.", "fr": "Son portable a été posé sur la table.", "en": "His phone has been put on the table." }
+        ]
+      },
+      {
+        "pattern": "让 / 叫 : faire faire, et passif à l'oral",
+        "explanation_fr": "A + 让 / 叫 + B + V : demander à quelqu'un de faire, ou le laisser faire — 妈妈叫我去北京 ; 老师让学生们写汉字. Les mêmes mots introduisent aussi l'agent d'un passif, à la place de 被 : 电脑叫他弄坏了 ; 这些字让他们写错了 ; 我的自行车叫我弟弟弄坏了 ; 你做的菜都让我吃完了. Différences : 被 est plutôt écrit, 让 / 叫 plutôt oraux ; 被 peut s'employer sans agent (他被打了), 让 / 叫 exigent l'agent (*他让打了).",
+        "explanation_en": "A + 让 / 叫 + B + V: ask someone to do something, or let them — 妈妈叫我去北京; 老师让学生们写汉字. The same words also introduce the agent of a passive, in place of 被: 电脑叫他弄坏了; 这些字让他们写错了; 我的自行车叫我弟弟弄坏了; 你做的菜都让我吃完了. Differences: 被 is more written, 让 / 叫 more spoken; 被 can stand without an agent (他被打了), 让 / 叫 need the agent (*他让打了).",
+        "examples": [
+          { "zh": "老师让学生们写汉字。", "pinyin": "Lǎoshī ràng xuéshengmen xiě Hànzì.", "fr": "Le professeur fait écrire des caractères aux élèves.", "en": "The teacher has the students write characters." },
+          { "zh": "我的自行车叫我弟弟弄坏了。", "pinyin": "Wǒ de zìxíngchē jiào wǒ dìdi nònghuài le.", "fr": "Mon vélo a été cassé par mon petit frère.", "en": "My bike was broken by my little brother." },
+          { "zh": "他被打了。", "pinyin": "Tā bèi dǎ le.", "fr": "Il a été frappé.", "en": "He was hit." }
+        ]
+      },
+      {
+        "pattern": "Le redoublement du verbe : 看看, 看一看, 看了看, 休息休息",
+        "explanation_fr": "Le verbe redoublé exprime une action brève, légère, un essai ; c'est un trait de l'oral. Verbe d'une syllabe : AA (看看, 尝尝, 猜猜, 摸摸), A一A (看一看, 尝一尝), au passé A了A (看了看, 尝了尝). Verbe de deux syllabes : ABAB (休息休息, 复习复习). Verbe sécable : AAB (散散步, 游游泳, 跳跳舞) — jamais *散步散步, *跳舞跳舞. Question : 累不累？想休息休息吗？",
+        "explanation_en": "A reduplicated verb means a short, light action or a try; it belongs to speech. One-syllable verb: AA (看看, 尝尝, 猜猜, 摸摸), A一A (看一看, 尝一尝), past A了A (看了看, 尝了尝). Two-syllable verb: ABAB (休息休息, 复习复习). Separable verb: AAB (散散步, 游游泳, 跳跳舞) — never *散步散步, *跳舞跳舞. Question: 累不累？想休息休息吗？",
+        "examples": [
+          { "zh": "你尝尝我做的菜。", "pinyin": "Nǐ chángchang wǒ zuò de cài.", "fr": "Goûte un peu ce que j'ai cuisiné.", "en": "Have a taste of what I cooked." },
+          { "zh": "累不累？想休息休息吗？", "pinyin": "Lèi bu lèi? Xiǎng xiūxi xiūxi ma?", "fr": "Tu es fatigué ? Tu veux te reposer un peu ?", "en": "Tired? Want to rest a bit?" },
+          { "zh": "爷爷饭后经常散散步。", "pinyin": "Yéye fàn hòu jīngcháng sànsan bù.", "fr": "Après le repas, grand-père fait souvent un petit tour.", "en": "Grandpa often takes a little walk after meals." }
+        ]
+      },
+      {
+        "pattern": "Les verbes sécables (离合词) : V // N",
+        "explanation_fr": "Beaucoup de verbes « verbe + objet » se séparent : 教书, 说话, 吃饭, 睡觉, 游泳, 上班, 开会… Entre les deux parties viennent 了 / 过, la durée, le nombre, le classificateur ou un possessif : 洗了一个澡, 睡了五个小时觉, 见过一次面, 帮了我一个大忙, 生我的气, 请了两天假, 打了一针, 吃了一惊. Ils ne prennent pas d'objet derrière eux : *见面他 → 跟他见面 ; *帮忙我 → 帮我的忙 / 帮我 ; *结婚她 → 跟她结婚. Redoublement en AAB : 散散步, 聊聊天.",
+        "explanation_en": "Many \"verb + object\" verbs split: 教书, 说话, 吃饭, 睡觉, 游泳, 上班, 开会… Between the two parts go 了 / 过, duration, number, classifier or a possessive: 洗了一个澡, 睡了五个小时觉, 见过一次面, 帮了我一个大忙, 生我的气, 请了两天假, 打了一针, 吃了一惊. They take no object after them: *见面他 → 跟他见面; *帮忙我 → 帮我的忙 / 帮我; *结婚她 → 跟她结婚. Reduplication is AAB: 散散步, 聊聊天.",
+        "examples": [
+          { "zh": "我跟他见过一次面。", "pinyin": "Wǒ gēn tā jiànguo yí cì miàn.", "fr": "Je l'ai rencontré une fois.", "en": "I've met him once." },
+          { "zh": "昨天晚上我只睡了五个小时觉。", "pinyin": "Zuótiān wǎnshang wǒ zhǐ shuìle wǔ ge xiǎoshí jiào.", "fr": "Hier soir, je n'ai dormi que cinq heures.", "en": "Last night I only slept five hours." },
+          { "zh": "谢谢你帮了我一个大忙！", "pinyin": "Xièxie nǐ bāngle wǒ yí ge dà máng!", "fr": "Merci de m'avoir rendu un grand service !", "en": "Thanks for doing me a big favour!" }
+        ]
+      }
+    ],
+    "hanzi": ["交", "饺", "校", "走", "起", "离", "商", "店", "钱", "父", "母"]
   }
 ]

@@ -4,7 +4,7 @@ import Zh from './Zh';
 import HanziStudio from './HanziStudio';
 import { EXAM_DATE, HANZI, TOPICS } from '../data/examPrep';
 import { mockExam, topicSession, mistakesSession, shuffle, finalExam, finalDrill, FINAL_DRILLS } from '../lib/examSessions';
-import { FINAL_FORMAT, FINAL_WEIGHTS } from '../data/finalExam';
+import { FINAL_FORMAT, FINAL_WEIGHTS, CONNECTORS } from '../data/finalExam';
 import { HSK3 } from '../data/hsk3';
 
 const CHECK_KEY = 'zw-exam-checklist-v1';
@@ -107,7 +107,7 @@ export default function ExamPrepView({ data }) {
 
 // ---------- Examen final (format donné en cours) ----------
 
-const NEW_TOPICS = ['dede', 'ba', 'chule'];
+const NEW_TOPICS = ['bei', 'dede', 'ba', 'chule'];
 
 function FinalExamTab({ onResult, onTopic }) {
   const [mode, setMode] = useState(null); // null | 'exam' | drill id
@@ -149,8 +149,8 @@ function FinalExamTab({ onResult, onTopic }) {
         <p className="text-xs font-semibold text-primary uppercase tracking-wider mb-1">期末考试 · Test de fin de semestre · 30 %</p>
         <h3 className="font-semibold text-lg mb-1">Sujet blanc au format de l'examen final</h3>
         <p className="text-sm text-muted/70 italic mb-3">Mock paper in the final-exam format</p>
-        <p className="text-sm text-muted mb-1">Cinq sections, 20 points, comme sur la diapositive « 期末考试 » du cours. Toutes les leçons (L01 à L14) ; les phrases sont tirées au hasard d'une banque inspirée du vocabulaire du semestre.</p>
-        <p className="text-sm text-muted/70 italic mb-4">Five sections, 20 points, as on the 期末考试 slide from class. All lessons (L01 to L14); sentences are drawn at random from a bank built on the term's vocabulary.</p>
+        <p className="text-sm text-muted mb-1">Cinq sections, 20 points, comme sur la diapositive « 期末考试 » du cours. Toutes les leçons (L01 à L15) ; les phrases sont tirées au hasard d'une banque inspirée du vocabulaire du semestre.</p>
+        <p className="text-sm text-muted/70 italic mb-4">Five sections, 20 points, as on the 期末考试 slide from class. All lessons (L01 to L15); sentences are drawn at random from a bank built on the term's vocabulary.</p>
         <table className="w-full text-sm mb-4">
           <thead>
             <tr className="text-xs text-muted uppercase tracking-wider">
@@ -199,8 +199,8 @@ function FinalExamTab({ onResult, onTopic }) {
 
       <div className="bg-surface-alt border border-border rounded-2xl p-5">
         <h3 className="font-semibold mb-1 text-sm">Grammaire des dernières semaines <span className="font-normal text-muted italic opacity-70">· Latest grammar</span></h3>
-        <p className="text-xs text-muted mb-3">Semaines 12 à 14 : 的/地/得, 把, 除了, pronoms indéfinis. <span className="italic opacity-70">Weeks 12 to 14.</span></p>
-        <div className="grid gap-2 sm:grid-cols-3">
+        <p className="text-xs text-muted mb-3">Semaines 12 à 15 : 被 et 越…越, 的/地/得, 把, 除了, pronoms indéfinis. <span className="italic opacity-70">Weeks 12 to 15.</span></p>
+        <div className="grid gap-2 sm:grid-cols-2">
           {TOPICS.filter(t => NEW_TOPICS.includes(t.id)).map(t => (
             <button key={t.id} onClick={() => onTopic(t.id)}
               className="rounded-xl border border-border bg-white/60 p-3 text-left hover:border-accent/50 hover:shadow-sm transition-all flex items-center gap-3">
@@ -212,6 +212,19 @@ function FinalExamTab({ onResult, onTopic }) {
             </button>
           ))}
         </div>
+      </div>
+
+      <div className="bg-surface-alt border border-border rounded-2xl p-5">
+        <h3 className="font-semibold mb-1 text-sm">Mots de liaison — section 4 <span className="font-normal text-muted italic opacity-70">· Connectors for section 4</span></h3>
+        <p className="text-xs text-muted mb-3">La liste distribuée pour l'examen. <span className="italic opacity-70">The list handed out for the exam.</span></p>
+        <ul className="grid gap-x-4 gap-y-1.5 sm:grid-cols-2">
+          {CONNECTORS.map(c => (
+            <li key={c.id} className="text-sm flex gap-2">
+              <span className="text-xs text-muted w-24 shrink-0 pt-0.5">{c.group}</span>
+              <span className="min-w-0"><span className="hanzi-display font-medium">{c.label}</span> <span className="text-muted text-xs">{c.fr}</span> <span className="text-muted/70 italic text-xs">· {c.en}</span></span>
+            </li>
+          ))}
+        </ul>
       </div>
 
       {history.length > 0 && (
